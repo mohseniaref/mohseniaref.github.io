@@ -1,80 +1,79 @@
 ---
-title: "Mapping the 2026 Mw 7.0 Nagqu, Tibet Earthquake with NISAR L-Band: A 4-Product Geodetic Suite in PayaSAR"
+title: "Mapping the 2026 Mw 7.0 Nagqu, Tibet Earthquake with NISAR L-Band: InSAR, Complex Phase Gradients, Multi-Aperture MAI, and Offsets"
 date: 2026-12-28
-description: "Combining wrapped/unwrapped L-band InSAR, GMTSAR Ridgecrest-style complex phase gradients, K=4 Circular MLE MAI, and subpixel offsets on a mixed-CRID (P05023 to P05036) NISAR pair, with open GeoTIFFs ready for Zenodo."
-categories: [NISAR, InSAR, MAI, Earthquake, Phase Gradient, PayaSAR, Open Data]
+description: "Combining wrapped/unwrapped L-band InSAR, unwrapping-free complex phase gradients, K=4 circular-MLE MAI, and subpixel azimuth offsets on a mixed-CRID (P05023 to P05036) NISAR pair, with open GeoTIFFs on Zenodo."
+categories: [NISAR, InSAR, MAI, Earthquake, Phase Gradient, Open Data]
 image: images/fig7_nagqu_4product_eq_suite.png
 ---
 
-On **22 October 2026**, a shallow **Mw 7.0 strike-slip earthquake** struck northeastern Nagqu, Tibet (USGS [`us6000u43g`](https://earthquake.usgs.gov/earthquakes/eventpage/us6000u43g), `32.3805°N, 93.7900°E`, depth `18 km`, fault strike `192°`, peak slip `5.53 m`). NASA–ISRO's L-band **NISAR** mission acquired a 12-day coseismic Descending pair (`T091D / F072`, `2026-10-18` to `2026-10-30`) right over the rupture zone—providing an ideal real-world benchmark for NISAR earthquake geodesy across high-relief Tibetan terrain (`4,500–6,000 m` elevation).
+On **22 October 2026**, a shallow **Mw 7.0 oblique normal-faulting earthquake** struck northeastern Nagqu, Tibet (USGS [`us6000u43g`](https://earthquake.usgs.gov/earthquakes/eventpage/us6000u43g), `32.3805°N, 93.7900°E`, depth `18 km`, fault strike `192°`, rake `−118.7°`, peak slip `5.53 m`). Because the fault strikes nearly parallel to NISAR's descending flight track (`196.4°`, only `4.4°` apart), conventional LOS InSAR primarily captures the dominant normal dip-slip component while remaining nearly blind (`< 5%` sensitivity) to fault-parallel strike-slip motion—whereas MAI directly captures **`~99.7%`** ($\cos 4.4^\circ$) of the horizontal strike-slip component.
 
-Using the open-source [**PayaSAR**](https://github.com/mohseniaref/PayaSAR) framework (`payasar.azimuth` and the new `payasar earthquake` rapid-response CLI), I processed the full **4-product coseismic geodetic suite**:
+From this single 12-day pair, we generated four complementary coseismic products:
 
 1. **InSAR Wrapped & Ionosphere-Corrected Unwrapped LOS Displacement** (`12.2 cm/fringe`),
-2. **GMTSAR Ridgecrest-Style Complex Phase Gradients** ($\partial\phi/\partial x$ and $\partial\phi/\partial y$, computed directly on wrapped complex data with **zero phase unwrapping**),
-3. **Multi-Sub-Aperture ($K=4$) Circular MLE Multiple Aperture Interferometry (MAI)** for high-resolution along-track fault slip, and
+2. **Complex Phase Gradients** ($\partial\phi/\partial x$ and $\partial\phi/\partial y$, computed directly on wrapped complex data with **zero phase unwrapping**),
+3. **Multi-Sub-Aperture ($K=4$) Circular-MLE Multiple Aperture Interferometry (MAI)** for high-resolution along-track fault slip, and
 4. **Subpixel Azimuth Offsets** cross-validated directly against NASA/JPL's official Validated `P05036` `GUNW alongTrackOffset` product.
 
-![PayaSAR 4-product earthquake suite for the 2026-10-22 Mw 7.0 Nagqu, Tibet earthquake from NISAR T091D/F072.](images/fig7_nagqu_4product_eq_suite.png){fig-alt="Six-panel DEM-illuminated GMT 6 map showing wrapped InSAR phase, unwrapped LOS displacement, E-W and N-S complex phase gradients, K=4 Circular MLE MAI azimuth displacement, and subpixel azimuth offset."}
+![Four-product NISAR L-band coseismic suite for the 2026-10-22 Mw 7.0 Nagqu, Tibet earthquake (T091D/F072, 12-day pair).](images/fig7_nagqu_4product_eq_suite.png){fig-alt="Six-panel DEM-illuminated GMT 6 map showing wrapped InSAR phase, unwrapped LOS displacement, E-W and N-S complex phase gradients, K=4 circular-MLE MAI azimuth displacement, and subpixel azimuth offset."}
 
 ## Why four complementary SAR products?
 
 Conventional line-of-sight (LOS) InSAR provides high precision across the far field, yet near-field decorrelation, steep displacement gradients, and near-insensitivity to north–south fault slip often leave key rupture features obscured. Pairing four complementary observables resolves all three blind spots:
 
 - **Wrapped & Unwrapped L-Band InSAR (Panels a–b):** NISAR's `24.4 cm` L-band wavelength (`12.2 cm/fringe`) preserves crisp butterfly fringes right up to the high-strain fault core, capturing the `±0.8 m` ionosphere-corrected LOS step across the rupture.
-- **GMTSAR Ridgecrest-Style Complex Phase Gradients (Panels c–d):** Following Sandwell & Price (1998) and Xu et al. (2020, *Science*), we differentiate the Gaussian-smoothed real and imaginary components $(R_f, I_f)$ of the wrapped complex interferogram directly via the chain rule:
+- **Unwrapping-Free Complex Phase Gradients (Panels c–d):** Following Sandwell & Price (1998) and Xu et al. (2020, *Science*), we differentiate the Gaussian-smoothed real and imaginary components $(R_f, I_f)$ of the wrapped complex interferogram directly via the chain rule:
 
 $$g_x = \frac{R_f I_x - I_f R_x}{R_f^2 + I_f^2}, \qquad g_y = \frac{R_f I_y - I_f R_y}{R_f^2 + I_f^2}$$
 
 Because this operates purely on wrapped complex numbers, it is **completely immune to $2\pi$ unwrapping errors**. High-pass background removal (`detrend = 3.5 km`, `sigma = 100 m`, `40 m` posting) acts as a spatial strain filter that illuminates not only the main NNE-striking rupture trace in Panel (c), but also a razor-sharp **ENE/E–W conjugate surface fracture** south of the epicenter in Panel (d) that is barely visible in unwrapped LOS alone.
-- **Multi-Sub-Aperture $K=4$ Circular MLE MAI (Panel e):** Splitting NISAR's `1273.6 Hz` common azimuth bandwidth into $K=4$ overlapping sub-apertures and solving in the complex circular domain cuts far-field azimuth noise by **`16.3%`** relative to conventional $K=2$ common-band MAI (`11.09 → 9.28 cm` raw MAD; **`2.80 cm`** at `0.8 km` posting) while preserving the sharp `0.91 m` near-field fault step.
-- **Subpixel Azimuth Offsets (Panel f):** Independent pixel tracking (`NASA/JPL Validated GUNW alongTrackOffset` and PayaSAR Stage 6 GPU ZNCC offsets) provides an unwrapping-free cross-check confirming the exact same red-north / blue-south along-track slip lobes.
+- **Multi-Sub-Aperture $K=4$ Circular-MLE MAI (Panel e):** Splitting NISAR's `1273.6 Hz` common azimuth bandwidth into $K=4$ overlapping sub-apertures and solving in the complex circular domain cuts far-field azimuth noise by **`16.3%`** relative to conventional $K=2$ common-band MAI (`11.09 → 9.28 cm` raw MAD; **`2.80 cm`** at `0.8 km` posting) while preserving the sharp `0.91 m` near-field fault step.
+- **Subpixel Azimuth Offsets (Panel f):** Independent pixel tracking (`NASA/JPL Validated GUNW alongTrackOffset` and GPU ZNCC offsets) provides an unwrapping-free cross-check confirming the exact same red-north / blue-south along-track slip lobes.
 
 ## Cross-validation against NASA/JPL Validated GUNW & USGS Finite-Fault Model
 
-To verify both sign and scale independently, we compared PayaSAR's `K=2` and `K=4` MAI maps directly against NASA/JPL's official Validated `P05036` `GUNW alongTrackOffset` and the USGS finite-fault surface deformation model projected into NISAR's descending flight azimuth (`196.4°`).
+To verify both sign and scale independently, we compared the `K=2` and `K=4` MAI maps directly against NASA/JPL's official Validated `P05036` `GUNW alongTrackOffset` and the USGS finite-fault surface deformation model projected into NISAR's descending flight azimuth (`196.4°`).
 
-![Comparison of K=2 Common-Band MAI, K=4 Circular MLE MAI, NASA/JPL Validated GUNW alongTrackOffset, GUNW LOS, USGS Finite-Fault Model, and 12-day MAI coherence.](images/fig5_nagqu_mai_vs_gunw_usgs.png){fig-alt="Six-panel GMT 6 comparison of PayaSAR K=2 and K=4 MAI against NASA/JPL GUNW azimuth offset, LOS displacement, USGS finite-fault model, and MAI coherence."}
+![Comparison of K=2 Common-Band MAI, K=4 Circular-MLE MAI, NASA/JPL Validated GUNW alongTrackOffset, GUNW LOS, USGS Finite-Fault Model, and 12-day MAI coherence.](images/fig5_nagqu_mai_vs_gunw_usgs.png){fig-alt="Six-panel GMT 6 comparison of K=2 and K=4 MAI against NASA/JPL GUNW azimuth offset, LOS displacement, USGS finite-fault model, and MAI coherence."}
 
-![Across-fault swath profile A-A' and near-field hexbin validation of PayaSAR K=4 Circular MLE MAI versus NASA/JPL Validated GUNW alongTrackOffset.](images/fig6_nagqu_fault_profile.png){fig-alt="Two-panel plot showing across-fault azimuth displacement profiles and a near-field scatter comparison with r = 0.868 and RMSE = 12.7 cm."}
+![Across-fault swath profile A-A' and near-field hexbin validation of K=4 Circular-MLE MAI versus NASA/JPL Validated GUNW alongTrackOffset.](images/fig6_nagqu_fault_profile.png){fig-alt="Two-panel plot showing across-fault azimuth displacement profiles and a near-field scatter comparison with r = 0.868 and RMSE = 12.7 cm."}
 
 | Product / Estimator (`T091D/F072`, Clean Interior) | Far-Field MAD (`lat > 32.65°N`) | Near-Field `p99 − p01` | Corr. vs. NASA `GUNW` Az |
 | :--- | :---: | :---: | :---: |
-| PayaSAR `K=2` Common-Band MAI (`142 m`) | `11.09 cm` | `1.04 m` | — |
-| **PayaSAR `K=4` Circular MLE MAI (`142 m` raw)** | **`9.28 cm`** (`−16.3%`) | **`0.910 m`** | `0.500` (unsmoothed) |
-| **PayaSAR `K=4` Circular MLE MAI (`0.8 km` matched)** | **`2.80 cm`** | **`0.596 m`** | **`+0.868`** (`RMSE = 12.7 cm`) |
+| `K=2` Common-Band MAI (`142 m`) | `11.09 cm` | `1.04 m` | — |
+| **`K=4` Circular-MLE MAI (`142 m` raw)** | **`9.28 cm`** (`−16.3%`) | **`0.910 m`** | `0.500` (unsmoothed) |
+| **`K=4` Circular-MLE MAI (`0.8 km` matched)** | **`2.80 cm`** | **`0.596 m`** | **`+0.868`** (`RMSE = 12.7 cm`) |
 | NASA/JPL Official Validated `GUNW alongTrackOffset` | `3.17 cm` | `0.591 m` | `1.000` (benchmark) |
-| PayaSAR Stage 6 GPU ZNCC Azimuth Offset | `8.72 cm` | `0.365 m` | — |
+| GPU ZNCC Azimuth Offset | `8.72 cm` | `0.365 m` | — |
 | USGS Finite-Fault Model (projected to azimuth) | — | `0.545 m` | `+0.548` (`+0.496` vs `K=4`) |
 
-At matched `0.8 km` spatial resolution, **PayaSAR `K=4` Circular MLE MAI is slightly quieter than NASA/JPL's official pixel-tracking offset (`2.80 cm` vs. `3.17 cm` far-field MAD)** and agrees with it to **`0.8%` in peak-to-peak near-field rupture amplitude (`0.596 m` vs. `0.591 m`)** with **`r = +0.868`**.
+At matched `0.8 km` spatial resolution, **$K=4$ circular-MLE MAI is slightly quieter than NASA/JPL's official pixel-tracking offset (`2.80 cm` vs. `3.17 cm` far-field MAD)** and agrees with it to **`0.8%` in peak-to-peak near-field rupture amplitude (`0.596 m` vs. `0.591 m`)** with **`r = +0.868`**.
+
+## Comparison with High-Resolution NASA/JPL `GOFF` (Layers 1–3)
+
+Because the `pixelOffsets` layer inside `GUNW` is computed with coarse windows to aid coregistration, we also benchmarked $K=4$ circular-MLE MAI directly against NASA/JPL's dedicated high-resolution Validated `P05036` **Geocoded Offsets (`GOFF`)** product (`80 m` posting) across all three multi-window layers (`layer1: 32×32`, `layer2: 64×32`, `layer3: 128×64`).
+
+![Direct comparison of K=4 Circular-MLE MAI against NASA/JPL Validated GOFF Layers 1-3, across-fault swath profile, and near-field scatter.](images/fig8_nagqu_mai_vs_goff.png){fig-alt="Six-panel comparison showing K=4 MAI, GOFF Layers 1-3, across-fault profiles, and near-field scatter with r = 0.829."}
+
+| Product / Layer | Window / Posting | Far-Field MAD | Blunders (`\|d\| ≥ 1.5 m`) | Near-Field `p99 − p01` | Corr. vs `K=4` MAI (`0.5 km`) |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **`K=4` Circular-MLE MAI (raw / 0.5 km)** | `~142 m` / `0.5 km` | **`9.28 cm` / `3.52 cm`** | **`0.00%`** | **`0.910 m`** | `1.000` |
+| **NASA `GOFF` Layer 1** | `32 × 32 px` (`80 m`) | `9.36 cm` | `5.51%` | `1.131 m` | `+0.581` (`RMSE 20.7 cm`) |
+| **NASA `GOFF` Layer 2** | `64 × 32 px` (`80 m`) | `7.55 cm` | `1.33%` | `0.965 m` | `+0.681` (`RMSE 17.5 cm`) |
+| **NASA `GOFF` Layer 3** | `128 × 64 px` (`80 m`) | `6.26 cm` | `0.03%` | `0.829 m` | **`+0.829`** (`RMSE 14.6 cm`) |
+
+`GOFF` Layer 3 (`128×64`) and $K=4$ MAI complement each other well: `GOFF` fills in completely decorrelated near-fault zones, while phase-based MAI avoids the `~5.5%` gross correlation blunders seen in `GOFF` Layer 1 on steep Tibetan ridges and delivers lower far-field noise at matched `0.5 km` resolution (`3.52 cm` vs. `6.26 cm` MAD).
 
 ## Practical NISAR lessons: Mixed CRID, ionosphere, and truncated frame edges
 
 Three engineering details proved essential for clean L-band results on this pair:
 
-1. **Mixed-CRID (`P05023 → P05036`) Range/Azimuth Coregistration:** The pre-earthquake RSLC (`2026-10-18`, Provisional `P05023`) and post-earthquake RSLC (`2026-10-30`, Validated `P05036`) had a large geometric shift (`rshift = −71.30 px`, `ashift = −94.25 px` plus affine stretch). PayaSAR's GPU multiscale ZNCC matcher (`xcorr-gpu`) solved the 2D affine alignment across `330/480` forward–backward consistent far-field chips in **`1.05 s`** on a Tesla V100 to **`0.0307 px` range / `0.0571 px` azimuth held-out NMAD**, followed by Doppler-aware 8-tap resampling (`fdd1 = −554.2 Hz`, `5.69 s`). Frequency-A azimuth spectra retained **`99.8%` common bandwidth (`1273.6 Hz`)**, and because MAI is formed strictly within Frequency A, it is unaffected by the `P05023 ↔ P05036` Frequency-B phase offset.
-2. **Honest Ionospheric Correction Policy:** Unwrapped InSAR LOS (`Panel b`) is ionosphere-corrected using NASA's `GUNW ionospherePhaseScreen`. For along-track MAI (`Panel e`), mid-latitude Tibet (`32.4°N`) was ionospherically quiet (`9.28 cm` raw MAD), whereas differentiating the mixed-CRID `GUNW ionospherePhaseScreen` introduced `61.3 cm` RMS derivative noise (attributable to the mixed-CRID Frequency-B offset and near-field unwrapping breaks). Rather than degrading a quiet scene, the clean `K=4` MAI is kept as the primary product while the experimental iono-differentiated grid is archived separately in the dataset for transparency.
-3. **Truncated POST Frame-Edge Guardrail:** `POST 2026-10-30` terminated `4 s` earlier than `PRE 2026-10-18` (`123237` vs `123241`), producing an `~8 km` partial-aperture azimuth ramp along the southern border (`−1.75 m` in PayaSAR MAI and **`−1.91 m` in NASA/JPL's official Validated `GUNW alongTrackOffset`**). Masking `8–10 km` from truncated frame borders is now an explicit quality-control guard in PayaSAR.
+1. **Mixed-CRID (`P05023 → P05036`) Range/Azimuth Coregistration:** The pre-earthquake RSLC (`2026-10-18`, Provisional `P05023`) and post-earthquake RSLC (`2026-10-30`, Validated `P05036`) had a large geometric shift (`rshift = −71.30 px`, `ashift = −94.25 px` plus affine stretch). Multiscale GPU ZNCC matching solved the 2D affine alignment across `330/480` forward–backward consistent far-field chips in **`1.05 s`** on a Tesla V100 to **`0.0307 px` range / `0.0571 px` azimuth held-out NMAD**, followed by Doppler-aware 8-tap resampling (`fdd1 = −554.2 Hz`, `5.69 s`). Frequency-A azimuth spectra retained **`99.8%` common bandwidth (`1273.6 Hz`)**, and because MAI is formed strictly within Frequency A, it is unaffected by the `P05023 ↔ P05036` Frequency-B phase offset.
+2. **Ionospheric Correction Policy:** Unwrapped InSAR LOS (`Panel b`) is ionosphere-corrected using NASA's `GUNW ionospherePhaseScreen`. For along-track MAI (`Panel e`), mid-latitude Tibet (`32.4°N`) was ionospherically quiet (`9.28 cm` raw MAD), whereas differentiating the mixed-CRID `GUNW ionospherePhaseScreen` introduced `61.3 cm` RMS derivative noise (attributable to the mixed-CRID Frequency-B offset and near-field unwrapping breaks). Rather than degrading a quiet scene, the clean `K=4` MAI is kept as the primary product while the experimental iono-differentiated grid is archived separately in the dataset for transparency.
+3. **Truncated POST Frame-Edge Guardrail:** `POST 2026-10-30` terminated `4 s` earlier than `PRE 2026-10-18` (`123237` vs `123241`), producing an `~8 km` partial-aperture azimuth ramp along the southern border (`−1.75 m` in MAI and **`−1.91 m` in NASA/JPL's official Validated `GUNW alongTrackOffset`**). Masking `8–10 km` from truncated frame borders is essential when interpreting L-band azimuth products.
 
-## Open Data (Zenodo) & Reproducible CLI
+## Open Data (Zenodo)
 
-All GIS-ready GeoTIFFs (`EPSG:4326` and `40 m` `EPSG:32646`), unified HDF5 cubes, validation metrics, and 300-DPI GMT 6 figures are packaged as an open CC-BY-4.0 dataset (`nagqu_M70_20261022_nisar_4product_v1.0.zip`) prepared for **Zenodo** *(DOI link to be added upon publication)*.
+All GIS-ready GeoTIFFs (`EPSG:4326` and `40 m` `EPSG:32646`), unified HDF5 cubes, validation metrics, and 300-DPI GMT 6 figures are packaged as an open CC-BY-4.0 dataset prepared for **Zenodo** *(DOI link to be added upon publication)*.
 
-You can reproduce the phase-gradient and rapid-response earthquake workflow for any recent event directly from the **PayaSAR** CLI:
-
-```bash
-# Scan USGS + NASA ASF CMR for recent M>=6.5 shallow earthquakes with NISAR coverage
-payasar earthquake scan --start 2026-01-01 --min-mag 6.5 --max-depth 35
-
-# Compute GMTSAR Ridgecrest-style phase gradients directly from a 20 m NISAR GUNW file
-payasar earthquake phase-gradient \
-  --gunw GUNW_20261018_20261030_P05036.h5 \
-  --bbox 93.22,94.36,31.85,32.90 --sigma-m 100 --detrend-m 3500 --decimate 2 \
-  --out-dir ./pg_out --prefix nagqu_M70_pg
-
-# Run automated rapid-response suite for any USGS earthquake ID
-payasar earthquake run --event us6000u43g --radius-km 65 --out-dir ./eq_out
-```
-
-Source code, formal Lean 4 proofs of the MAI estimators, and full validation reports are available on [GitHub (`mohseniaref/PayaSAR`)](https://github.com/mohseniaref/PayaSAR).
+*(NISAR L1 RSLC and L2 GUNW data courtesy of NASA/ISRO/ASF DAAC.)*
