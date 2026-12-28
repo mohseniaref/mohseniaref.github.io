@@ -74,6 +74,6 @@ Three engineering details proved essential for clean L-band results on this pair
 
 ## Open Data (Zenodo)
 
-All GIS-ready GeoTIFFs (`EPSG:4326` and `40 m` `EPSG:32646`), unified HDF5 cubes, validation metrics, and 300-DPI GMT 6 figures are packaged as an open CC-BY-4.0 dataset prepared for **Zenodo** *(DOI link to be added upon publication)*.
+All GIS-ready GeoTIFFs (`EPSG:4326` and `40 m` `EPSG:32646`), unified HDF5 cubes, validation metrics, and 300-DPI GMT 6 figures are archived as an open CC-BY-4.0 dataset on **Zenodo**: [`https://zenodo.org/records/25703972`](https://zenodo.org/records/25703972) (DOI: [`10.5281/zenodo.25703972`](https://doi.org/10.5281/zenodo.25703972)).
 
 *(NISAR L1 RSLC and L2 GUNW data courtesy of NASA/ISRO/ASF DAAC.)*
