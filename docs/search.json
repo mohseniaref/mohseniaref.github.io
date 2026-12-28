@@ -1,159 +1,5 @@
 [
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About Me",
-    "section": "",
-    "text": "Mohammad Mohseni Aref"
-  },
-  {
-    "objectID": "about.html#professional-background",
-    "href": "about.html#professional-background",
-    "title": "About Me",
-    "section": "Professional Background",
-    "text": "Professional Background\nI am a Ph.D. candidate at the University of Potsdam, specializing in remote sensing engineering, InSAR time-series analysis, and geospatial data science. My work sits at the intersection of geodesy, geophysics, and data science, where I develop scalable workflows to extract meaningful insights from satellite observations of Earth’s surface.\nWith expertise spanning radar remote sensing, photogrammetry, GIS analysis, and high-performance computing, I transform complex multi-temporal satellite datasets into actionable information for understanding natural hazards, environmental change, and tectonic processes."
-  },
-  {
-    "objectID": "about.html#what-i-do",
-    "href": "about.html#what-i-do",
-    "title": "About Me",
-    "section": "What I Do",
-    "text": "What I Do\n\nRemote Sensing & InSAR Analysis\nI specialize in processing and analyzing Synthetic Aperture Radar (SAR) data to monitor ground deformation at millimeter-scale precision. My work involves:\n\nDeveloping automated Python workflows for InSAR time-series processing\nImplementing advanced atmospheric correction techniques (tropospheric and ionospheric)\nApplying phase-linking and covariance-based methods for signal enhancement\nProcessing multi-terabyte datasets using HPC clusters\n\n\n\nGeospatial Data Science\nI bridge the gap between raw satellite data and interpretable geospatial insights:\n\nBuilding reproducible analysis pipelines with Python (NumPy, pandas, GeoPandas, xarray)\nApplying spatial statistics and machine learning for deformation pattern recognition\nCreating GIS-ready products for environmental and engineering applications\nDeveloping CLI tools for data quality control and validation\n\n\n\nApplied Earth Observation\nMy research has practical applications in:\n\nLandslide monitoring: Characterizing slow-moving bedrock landslides in mountainous terrain\nLand subsidence: Quantifying groundwater depletion impacts on coastal plains\nSeismic deformation: Analyzing earthquake and fault system dynamics\nInfrastructure monitoring: Supporting engineering assessments through automated deformation detection"
-  },
-  {
-    "objectID": "about.html#current-position",
-    "href": "about.html#current-position",
-    "title": "About Me",
-    "section": "Current Position",
-    "text": "Current Position\nPh.D. Candidate in Remote Sensing\nUniversity of Potsdam, Germany (Expected 2026)\nSupervised by Prof. Dr. Bodo Bookhagen\nMy dissertation focuses on understanding landslide dynamics in the south-central Andes through advanced InSAR time-series analysis, with emphasis on atmospheric correction methods and multi-sensor geodetic integration.\nData Science Analytics (Student Position)\nStatista Strategy, Berlin (Apr 2025 - Aug 2025)\nDeveloping Python pipelines for automated data quality control, validation workflows, and reproducible analytics."
-  },
-  {
-    "objectID": "about.html#background-experience",
-    "href": "about.html#background-experience",
-    "title": "About Me",
-    "section": "Background & Experience",
-    "text": "Background & Experience\n\nAcademic Journey\n\nPh.D. Candidate in Remote Sensing - University of Potsdam, Germany\nM.Sc. in Water Resources Engineering - Azad University, Shiraz, Iran (2011)\nB.Sc. in Water Engineering - Bahonar University, Kerman, Iran (2007)\n\n\n\nProfessional Experience\n\nStudent Research Assistant - University of Potsdam (2020-2024)\nScientific Researcher - EFTAS Remote Sensing Technology, Münster, Germany (2020)\nVisiting Researcher - University of Potsdam (2018-2019)\nGeospatial Research Assistant - Istanbul Technical University (2015-2018)"
-  },
-  {
-    "objectID": "about.html#research-philosophy",
-    "href": "about.html#research-philosophy",
-    "title": "About Me",
-    "section": "Research Philosophy",
-    "text": "Research Philosophy\nI believe in:\n\nOpen Science: Developing reproducible workflows and sharing methodologies\nInterdisciplinary Collaboration: Combining geodesy, geophysics, data science, and environmental science\nPractical Impact: Translating research into tools that support hazard assessment and environmental monitoring\nContinuous Learning: Staying current with emerging technologies in remote sensing, ML, and HPC"
-  },
-  {
-    "objectID": "about.html#technical-skills",
-    "href": "about.html#technical-skills",
-    "title": "About Me",
-    "section": "Technical Skills",
-    "text": "Technical Skills\nInSAR & SAR Processing: ISCE, MintPy, MiaplPy, Dolphin, StaMPS, SARscape, SNAP, GMTSAR, TRAIN\nProgramming: Python (expert), MATLAB, R, IDL, C/C++, Bash\nPython Ecosystem: NumPy, pandas, GeoPandas, scikit-learn, xarray, rioxarray, Dask, PyTorch\nGIS & Mapping: ArcGIS Pro, QGIS, ENVI, GMT, PostgreSQL/PostGIS\nGeodetic Tools: GAMIT/GLOBK, GNSSRef, GNSS-IR\nGeophysics: Pyrocko, Kite, Grond, ObsPy\nSoftware Engineering: Git/GitHub, Linux, pytest, CLI development, API integration"
-  },
-  {
-    "objectID": "about.html#languages",
-    "href": "about.html#languages",
-    "title": "About Me",
-    "section": "Languages",
-    "text": "Languages\n\nPersian: Native\nEnglish: Professional proficiency (C1)\nArabic: Intermediate (B1)\nGerman: Elementary (A2)"
-  },
-  {
-    "objectID": "about.html#professional-development",
-    "href": "about.html#professional-development",
-    "title": "About Me",
-    "section": "Professional Development",
-    "text": "Professional Development\nI continuously expand my expertise through specialized training:\n\nGNSS Data Processing and Analysis - EarthScope (2024)\nComputer Vision for Earth Observation - IEEE GRSS IADF (2022)\nGNSS Interferometric Reflectometry - UNAVCO (2021)\nMachine Learning with AMD GPUs/ROCm - HLRS Stuttgart (2021)\nTechniques to Study Surface Deformation - RWTH Aachen (2020)\nHPC for Computational Seismology - HLRS Stuttgart (2020)\nAdvanced Workshop on Earthquake Fault Mechanics - ICTP Trieste (2019)\nEarth Surface Dynamics Summer School - University of Potsdam (2018)"
-  },
-  {
-    "objectID": "about.html#beyond-research",
-    "href": "about.html#beyond-research",
-    "title": "About Me",
-    "section": "Beyond Research",
-    "text": "Beyond Research\nWhen I’m not processing satellite data or writing Python code, I enjoy:\n\nExploring new developments in machine learning and computer vision\nContributing to open-source geospatial tools\nMentoring students in remote sensing and data science\nHiking and outdoor photography (especially in mountainous regions)"
-  },
-  {
-    "objectID": "about.html#location-availability",
-    "href": "about.html#location-availability",
-    "title": "About Me",
-    "section": "Location & Availability",
-    "text": "Location & Availability\n📍 Based in: Berlin, Germany\n🌍 Open to: Relocation and international collaborations\n💼 Seeking: Opportunities in remote sensing, geospatial data science, and Earth observation\n\n“The best way to understand Earth’s dynamic processes is to observe them from space, process them with code, and interpret them with scientific rigor.”"
-  },
-  {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "Contact",
-    "section": "",
-    "text": "I’m always happy to discuss research collaborations, consulting opportunities, or answer questions about InSAR, remote sensing, and geospatial data science."
-  },
-  {
-    "objectID": "contact.html#get-in-touch",
-    "href": "contact.html#get-in-touch",
-    "title": "Contact",
-    "section": "",
-    "text": "I’m always happy to discuss research collaborations, consulting opportunities, or answer questions about InSAR, remote sensing, and geospatial data science."
-  },
-  {
-    "objectID": "contact.html#professional-inquiries",
-    "href": "contact.html#professional-inquiries",
-    "title": "Contact",
-    "section": "Professional Inquiries",
-    "text": "Professional Inquiries\n📧 Email: mohseniaref@uni-potsdam.de\n📞 Phone: +49 1520 5241256\n📍 Location: Berlin, Germany"
-  },
-  {
-    "objectID": "contact.html#academic-affiliation",
-    "href": "contact.html#academic-affiliation",
-    "title": "Contact",
-    "section": "Academic Affiliation",
-    "text": "Academic Affiliation\nUniversity of Potsdam\nInstitute of Geosciences\nKarl-Liebknecht-Str. 24-25\n14476 Potsdam, Germany\nSupervisor: Prof. Dr. Bodo Bookhagen\n📧 bodo.bookhagen@uni-potsdam.de\n☎️ +49 331 977 5779"
-  },
-  {
-    "objectID": "contact.html#connect-on-social-media",
-    "href": "contact.html#connect-on-social-media",
-    "title": "Contact",
-    "section": "Connect on Social Media",
-    "text": "Connect on Social Media\n\n🐦 Twitter: @mohseniaref\n🦋 Bluesky: @mohseniaref\n💼 LinkedIn: Mohammad Mohseni Aref\n💻 GitHub: mohseniaref\n🎓 Google Scholar: Profile"
-  },
-  {
-    "objectID": "contact.html#collaboration-interests",
-    "href": "contact.html#collaboration-interests",
-    "title": "Contact",
-    "section": "Collaboration Interests",
-    "text": "Collaboration Interests\nI’m particularly interested in collaborating on:\n\nInSAR Applications: Deformation monitoring, atmospheric corrections, time-series analysis\nGeospatial Data Science: Large-scale satellite data processing, machine learning for Earth observation\nNatural Hazard Assessment: Landslide monitoring, subsidence analysis, earthquake deformation\nOpen Science: Reproducible workflows, open-source tool development, tutorials and training\nApplied Projects: Infrastructure monitoring, environmental assessment, climate change impacts"
-  },
-  {
-    "objectID": "contact.html#consulting-services",
-    "href": "contact.html#consulting-services",
-    "title": "Contact",
-    "section": "Consulting & Services",
-    "text": "Consulting & Services\nAvailable for:\n\nInSAR time-series analysis and interpretation\nGeospatial data processing and automation\nPython workflow development for remote sensing applications\nTechnical training and workshops on SAR interferometry\nData quality control and validation pipelines\nHPC optimization for satellite data processing"
-  },
-  {
-    "objectID": "contact.html#response-time",
-    "href": "contact.html#response-time",
-    "title": "Contact",
-    "section": "Response Time",
-    "text": "Response Time\nI typically respond to emails within 1-2 business days. For urgent matters, please indicate this in your subject line."
-  },
-  {
-    "objectID": "contact.html#office-hours",
-    "href": "contact.html#office-hours",
-    "title": "Contact",
-    "section": "Office Hours",
-    "text": "Office Hours\nFor students and collaborators at University of Potsdam:\n\nBy appointment - Please email to schedule a meeting\nVirtual meetings available via Zoom or Google Meet"
-  },
-  {
-    "objectID": "contact.html#mailing-address",
-    "href": "contact.html#mailing-address",
-    "title": "Contact",
-    "section": "Mailing Address",
-    "text": "Mailing Address\nMohammad Mohseni Aref\nInstitute of Geosciences\nUniversity of Potsdam\nKarl-Liebknecht-Str. 24-25\n14476 Potsdam\nGermany"
-  },
-  {
-    "objectID": "contact.html#open-to-opportunities",
-    "href": "contact.html#open-to-opportunities",
-    "title": "Contact",
-    "section": "Open to Opportunities",
-    "text": "Open to Opportunities\nI am actively seeking positions in:\n\nRemote sensing and Earth observation\nGeospatial data science and analytics\nResearch and development (R&D) in geodesy and geophysics\nData engineering for environmental monitoring\nAcademic and industry positions worldwide\n\n📄 View my CV | 🔬 Research Overview | 💼 Projects & Tools\n\nLooking forward to hearing from you!"
-  },
-  {
     "objectID": "blog/introducing-navasar/index.html",
     "href": "blog/introducing-navasar/index.html",
     "title": "Introducing NavaSAR: An Open Alpha for Physics-Based SAR Modeling",
@@ -189,88 +35,67 @@
     "text": "Try it\ngit clone https://github.com/mohseniaref/NavaSAR.git\ncd NavaSAR\npython -m pip install -e \".[notebooks,test]\"\npython -m pytest\nThe source code and documentation are available on GitHub. Feedback, reproducible test cases, and carefully scoped contributions are welcome."
   },
   {
-    "objectID": "blog/index.html",
-    "href": "blog/index.html",
-    "title": "The Notebook",
+    "objectID": "blog/nisar-nagqu-m70-earthquake-4product-suite/index.html",
+    "href": "blog/nisar-nagqu-m70-earthquake-4product-suite/index.html",
+    "title": "Mapping the 2026 Mw 7.0 Nagqu, Tibet Earthquake with NISAR L-Band: A 4-Product Geodetic Suite in PayaSAR",
     "section": "",
-    "text": "From Fuzzy Strings to Reliable Geographic Entity Resolution\n\n\n\nPython\n\nData Quality\n\nEntity Resolution\n\nGeospatial\n\n\n\nAn example of combining string similarity, uncertainty, language-model review, and geographic proximity.\n\n\n\n\n\nSep 23, 2026\n\n\nMohammad Mohseni Aref\n\n\n\n\n\n\n\n\n\n\n\n\nPhase Unwrapping from the Ground Up: Residues, Reliability, and Network Consistency\n\n\n\nInSAR\n\nPhase Unwrapping\n\nMathematics\n\nPython\n\n\n\nA mathematical and visual introduction to phase unwrapping using Parvaneh notebooks.\n\n\n\n\n\nSep 23, 2026\n\n\nMohammad Mohseni Aref\n\n\n\n\n\n\n\n\n\n\n\n\nIntroducing NavaSAR: An Open Alpha for Physics-Based SAR Modeling\n\n\n\nSAR\n\nInSAR\n\nPython\n\nOpen Source\n\nRemote Sensing\n\n\n\nNavaSAR 0.1.0a1 brings dielectric models, SAR simulation, InSAR closure phase, polarimetry, and soil-moisture retrieval into one tested Python research library.\n\n\n\n\n\nSep 11, 2026\n\n\nMohammad Mohseni Aref\n\n\n\n\n\nNo matching items\nCitationBibTeX citation:@misc{mohseni_aref,\n  author = {{Mohammad Mohseni Aref}},\n  title = {The {Notebook}},\n  url = {https://mohseniaref.github.io/blog/},\n  langid = {en}\n}\nFor attribution, please cite this work as:\nMohammad Mohseni Aref. n.d. “The Notebook.” Preprint. https://mohseniaref.github.io/blog/."
+    "text": "On 22 October 2026, a shallow Mw 7.0 strike-slip earthquake struck northeastern Nagqu, Tibet (USGS us6000u43g, 32.3805°N, 93.7900°E, depth 18 km, fault strike 192°, peak slip 5.53 m). NASA–ISRO’s L-band NISAR mission acquired a 12-day coseismic Descending pair (T091D / F072, 2026-10-18 to 2026-10-30) right over the rupture zone—providing an ideal real-world benchmark for NISAR earthquake geodesy across high-relief Tibetan terrain (4,500–6,000 m elevation).\nUsing the open-source PayaSAR framework (payasar.azimuth and the new payasar earthquake rapid-response CLI), I processed the full 4-product coseismic geodetic suite:"
   },
   {
-    "objectID": "projects.html",
-    "href": "projects.html",
-    "title": "Projects & Tools",
+    "objectID": "blog/nisar-nagqu-m70-earthquake-4product-suite/index.html#why-four-complementary-sar-products",
+    "href": "blog/nisar-nagqu-m70-earthquake-4product-suite/index.html#why-four-complementary-sar-products",
+    "title": "Mapping the 2026 Mw 7.0 Nagqu, Tibet Earthquake with NISAR L-Band: A 4-Product Geodetic Suite in PayaSAR",
+    "section": "Why four complementary SAR products?",
+    "text": "Why four complementary SAR products?\nConventional line-of-sight (LOS) InSAR provides high precision across the far field, yet near-field decorrelation, steep displacement gradients, and near-insensitivity to north–south fault slip often leave key rupture features obscured. Pairing four complementary observables resolves all three blind spots:\n\nWrapped & Unwrapped L-Band InSAR (Panels a–b): NISAR’s 24.4 cm L-band wavelength (12.2 cm/fringe) preserves crisp butterfly fringes right up to the high-strain fault core, capturing the ±0.8 m ionosphere-corrected LOS step across the rupture.\nGMTSAR Ridgecrest-Style Complex Phase Gradients (Panels c–d): Following Sandwell & Price (1998) and Xu et al. (2020, Science), we differentiate the Gaussian-smoothed real and imaginary components \\((R_f, I_f)\\) of the wrapped complex interferogram directly via the chain rule:\n\n\\[g_x = \\frac{R_f I_x - I_f R_x}{R_f^2 + I_f^2}, \\qquad g_y = \\frac{R_f I_y - I_f R_y}{R_f^2 + I_f^2}\\]\nBecause this operates purely on wrapped complex numbers, it is completely immune to \\(2\\pi\\) unwrapping errors. High-pass background removal (detrend = 3.5 km, sigma = 100 m, 40 m posting) acts as a spatial strain filter that illuminates not only the main NNE-striking rupture trace in Panel (c), but also a razor-sharp ENE/E–W conjugate surface fracture south of the epicenter in Panel (d) that is barely visible in unwrapped LOS alone. - Multi-Sub-Aperture \\(K=4\\) Circular MLE MAI (Panel e): Splitting NISAR’s 1273.6 Hz common azimuth bandwidth into \\(K=4\\) overlapping sub-apertures and solving in the complex circular domain cuts far-field azimuth noise by 16.3% relative to conventional \\(K=2\\) common-band MAI (11.09 → 9.28 cm raw MAD; 2.80 cm at 0.8 km posting) while preserving the sharp 0.91 m near-field fault step. - Subpixel Azimuth Offsets (Panel f): Independent pixel tracking (NASA/JPL Validated GUNW alongTrackOffset and PayaSAR Stage 6 GPU ZNCC offsets) provides an unwrapping-free cross-check confirming the exact same red-north / blue-south along-track slip lobes."
+  },
+  {
+    "objectID": "blog/nisar-nagqu-m70-earthquake-4product-suite/index.html#cross-validation-against-nasajpl-validated-gunw-usgs-finite-fault-model",
+    "href": "blog/nisar-nagqu-m70-earthquake-4product-suite/index.html#cross-validation-against-nasajpl-validated-gunw-usgs-finite-fault-model",
+    "title": "Mapping the 2026 Mw 7.0 Nagqu, Tibet Earthquake with NISAR L-Band: A 4-Product Geodetic Suite in PayaSAR",
+    "section": "Cross-validation against NASA/JPL Validated GUNW & USGS Finite-Fault Model",
+    "text": "Cross-validation against NASA/JPL Validated GUNW & USGS Finite-Fault Model\nTo verify both sign and scale independently, we compared PayaSAR’s K=2 and K=4 MAI maps directly against NASA/JPL’s official Validated P05036 GUNW alongTrackOffset and the USGS finite-fault surface deformation model projected into NISAR’s descending flight azimuth (196.4°).\n\n\n\nComparison of K=2 Common-Band MAI, K=4 Circular MLE MAI, NASA/JPL Validated GUNW alongTrackOffset, GUNW LOS, USGS Finite-Fault Model, and 12-day MAI coherence.\n\n\n\n\n\nAcross-fault swath profile A-A’ and near-field hexbin validation of PayaSAR K=4 Circular MLE MAI versus NASA/JPL Validated GUNW alongTrackOffset.\n\n\n\n\n\n\n\n\n\n\n\nProduct / Estimator (T091D/F072, Clean Interior)\nFar-Field MAD (lat &gt; 32.65°N)\nNear-Field p99 − p01\nCorr. vs. NASA GUNW Az\n\n\n\n\nPayaSAR K=2 Common-Band MAI (142 m)\n11.09 cm\n1.04 m\n—\n\n\nPayaSAR K=4 Circular MLE MAI (142 m raw)\n9.28 cm (−16.3%)\n0.910 m\n0.500 (unsmoothed)\n\n\nPayaSAR K=4 Circular MLE MAI (0.8 km matched)\n2.80 cm\n0.596 m\n+0.868 (RMSE = 12.7 cm)\n\n\nNASA/JPL Official Validated GUNW alongTrackOffset\n3.17 cm\n0.591 m\n1.000 (benchmark)\n\n\nPayaSAR Stage 6 GPU ZNCC Azimuth Offset\n8.72 cm\n0.365 m\n—\n\n\nUSGS Finite-Fault Model (projected to azimuth)\n—\n0.545 m\n+0.548 (+0.496 vs K=4)\n\n\n\nAt matched 0.8 km spatial resolution, PayaSAR K=4 Circular MLE MAI is slightly quieter than NASA/JPL’s official pixel-tracking offset (2.80 cm vs. 3.17 cm far-field MAD) and agrees with it to 0.8% in peak-to-peak near-field rupture amplitude (0.596 m vs. 0.591 m) with r = +0.868."
+  },
+  {
+    "objectID": "blog/nisar-nagqu-m70-earthquake-4product-suite/index.html#practical-nisar-lessons-mixed-crid-ionosphere-and-truncated-frame-edges",
+    "href": "blog/nisar-nagqu-m70-earthquake-4product-suite/index.html#practical-nisar-lessons-mixed-crid-ionosphere-and-truncated-frame-edges",
+    "title": "Mapping the 2026 Mw 7.0 Nagqu, Tibet Earthquake with NISAR L-Band: A 4-Product Geodetic Suite in PayaSAR",
+    "section": "Practical NISAR lessons: Mixed CRID, ionosphere, and truncated frame edges",
+    "text": "Practical NISAR lessons: Mixed CRID, ionosphere, and truncated frame edges\nThree engineering details proved essential for clean L-band results on this pair:\n\nMixed-CRID (P05023 → P05036) Range/Azimuth Coregistration: The pre-earthquake RSLC (2026-10-18, Provisional P05023) and post-earthquake RSLC (2026-10-30, Validated P05036) had a large geometric shift (rshift = −71.30 px, ashift = −94.25 px plus affine stretch). PayaSAR’s GPU multiscale ZNCC matcher (xcorr-gpu) solved the 2D affine alignment across 330/480 forward–backward consistent far-field chips in 1.05 s on a Tesla V100 to 0.0307 px range / 0.0571 px azimuth held-out NMAD, followed by Doppler-aware 8-tap resampling (fdd1 = −554.2 Hz, 5.69 s). Frequency-A azimuth spectra retained 99.8% common bandwidth (1273.6 Hz), and because MAI is formed strictly within Frequency A, it is unaffected by the P05023 ↔︎ P05036 Frequency-B phase offset.\nHonest Ionospheric Correction Policy: Unwrapped InSAR LOS (Panel b) is ionosphere-corrected using NASA’s GUNW ionospherePhaseScreen. For along-track MAI (Panel e), mid-latitude Tibet (32.4°N) was ionospherically quiet (9.28 cm raw MAD), whereas differentiating the mixed-CRID GUNW ionospherePhaseScreen introduced 61.3 cm RMS derivative noise (attributable to the mixed-CRID Frequency-B offset and near-field unwrapping breaks). Rather than degrading a quiet scene, the clean K=4 MAI is kept as the primary product while the experimental iono-differentiated grid is archived separately in the dataset for transparency.\nTruncated POST Frame-Edge Guardrail: POST 2026-10-30 terminated 4 s earlier than PRE 2026-10-18 (123237 vs 123241), producing an ~8 km partial-aperture azimuth ramp along the southern border (−1.75 m in PayaSAR MAI and −1.91 m in NASA/JPL’s official Validated GUNW alongTrackOffset). Masking 8–10 km from truncated frame borders is now an explicit quality-control guard in PayaSAR."
+  },
+  {
+    "objectID": "blog/nisar-nagqu-m70-earthquake-4product-suite/index.html#open-data-zenodo-reproducible-cli",
+    "href": "blog/nisar-nagqu-m70-earthquake-4product-suite/index.html#open-data-zenodo-reproducible-cli",
+    "title": "Mapping the 2026 Mw 7.0 Nagqu, Tibet Earthquake with NISAR L-Band: A 4-Product Geodetic Suite in PayaSAR",
+    "section": "Open Data (Zenodo) & Reproducible CLI",
+    "text": "Open Data (Zenodo) & Reproducible CLI\nAll GIS-ready GeoTIFFs (EPSG:4326 and 40 m EPSG:32646), unified HDF5 cubes, validation metrics, and 300-DPI GMT 6 figures are packaged as an open CC-BY-4.0 dataset (nagqu_M70_20261022_nisar_4product_v1.0.zip) prepared for Zenodo (DOI link to be added upon publication).\nYou can reproduce the phase-gradient and rapid-response earthquake workflow for any recent event directly from the PayaSAR CLI:\n# Scan USGS + NASA ASF CMR for recent M&gt;=6.5 shallow earthquakes with NISAR coverage\npayasar earthquake scan --start 2026-01-01 --min-mag 6.5 --max-depth 35\n\n# Compute GMTSAR Ridgecrest-style phase gradients directly from a 20 m NISAR GUNW file\npayasar earthquake phase-gradient \\\n  --gunw GUNW_20261018_20261030_P05036.h5 \\\n  --bbox 93.22,94.36,31.85,32.90 --sigma-m 100 --detrend-m 3500 --decimate 2 \\\n  --out-dir ./pg_out --prefix nagqu_M70_pg\n\n# Run automated rapid-response suite for any USGS earthquake ID\npayasar earthquake run --event us6000u43g --radius-km 65 --out-dir ./eq_out\nSource code, formal Lean 4 proofs of the MAI estimators, and full validation reports are available on GitHub (mohseniaref/PayaSAR)."
+  },
+  {
+    "objectID": "blog/fuzzy-matching-with-geographic-context/index.html",
+    "href": "blog/fuzzy-matching-with-geographic-context/index.html",
+    "title": "From Fuzzy Strings to Reliable Geographic Entity Resolution",
     "section": "",
-    "text": "This page showcases computational tools, workflows, and research projects I’ve developed for InSAR analysis, geospatial data processing, and Earth observation applications."
+    "text": "Two records can refer to the same place even when spelling, transliteration, punctuation, or administrative naming differs. The challenge is that a high string score is not proof of identity. fuzzy_llm_matcher treats matching as a confidence problem rather than a single similarity calculation."
   },
   {
-    "objectID": "projects.html#overview",
-    "href": "projects.html#overview",
-    "title": "Projects & Tools",
-    "section": "",
-    "text": "This page showcases computational tools, workflows, and research projects I’ve developed for InSAR analysis, geospatial data processing, and Earth observation applications."
+    "objectID": "blog/fuzzy-matching-with-geographic-context/index.html#a-small-example",
+    "href": "blog/fuzzy-matching-with-geographic-context/index.html#a-small-example",
+    "title": "From Fuzzy Strings to Reliable Geographic Entity Resolution",
+    "section": "A small example",
+    "text": "A small example\nSuppose a reference table contains Berlin Hauptbahnhof, while an incoming table contains Berlin Hbf. A token-based fuzzy score may identify the right candidate. But for two records named Springfield, the best text match can still be wrong if the coordinates are thousands of kilometres apart.\nThe matcher therefore combines several signals:\n\\[S_{\\mathrm{text}}=\\operatorname{WRatio}(x,y),\\]\nand, when coordinates are available, a distance score that declines to zero at a chosen maximum distance \\(d_{\\max}\\):\n\\[S_{\\mathrm{geo}}=100\\max\\left(0,1-\\frac{d(x,y)}{d_{\\max}}\\right).\\]\nThe final decision is supported by the score margin to the second-best candidate, reliability rules, and—only for ambiguous cases—an optional LLM review. This separation is important: the language model can explain an uncertain pair, but deterministic scores and coordinates keep the bulk workflow inspectable."
   },
   {
-    "objectID": "projects.html#insar-processing-workflows",
-    "href": "projects.html#insar-processing-workflows",
-    "title": "Projects & Tools",
-    "section": "InSAR Processing Workflows",
-    "text": "InSAR Processing Workflows\n\nHPC-Scale InSAR Time-Series Processing Pipeline\nTechnologies: Python, ISCE, MintPy, SLURM, Dask\nDeveloped a scalable workflow for processing multi-terabyte SAR datasets on high-performance computing clusters:\n\nAutomated ISCE processing for Sentinel-1 and ALOS-2 data stacks\nParallel processing using SLURM job arrays for efficient compute resource utilization\nIntegration with MintPy/MiaplPy for advanced time-series analysis\nCovariance-aware phase linking for signal enhancement in challenging terrain\nAutomated quality control and validation pipelines\n\nApplications: Landslide monitoring in the Andes, subsidence studies, tectonic deformation analysis\n\n\n\nTropospheric Correction Framework\nTechnologies: Python, ERA5, MERRA-2, PyAPS, NumPy\nImplemented multiple atmospheric correction strategies for InSAR:\n\nStatistical approaches using empirical phase-elevation relationships\nPhysics-based ray-tracing with global weather models (ERA5, MERRA-2)\nComparative analysis of correction methods for different climate zones\nAutomated integration into time-series workflows\n\nImpact: Significantly improved deformation signal quality in high-relief mountainous terrain"
+    "objectID": "blog/fuzzy-matching-with-geographic-context/index.html#why-the-reliability-layer-matters",
+    "href": "blog/fuzzy-matching-with-geographic-context/index.html#why-the-reliability-layer-matters",
+    "title": "From Fuzzy Strings to Reliable Geographic Entity Resolution",
+    "section": "Why the reliability layer matters",
+    "text": "Why the reliability layer matters\nFor each left-hand record, the package returns the best candidates, fuzzy_score, the margin to the next candidate, geographic proximity, and a label such as high, medium_review, low, or reject. A match with score 96 and a large margin is different from a score 96 where three alternatives score 95.5.\nThe notebooks include synthetic benchmarks, company-name matching, multilingual place names, OpenStreetMap/Wikidata examples, and Iran administrative divisions. They also produce maps and reports so that accepted matches can be audited spatially instead of being trusted as an opaque join."
   },
   {
-    "objectID": "projects.html#geospatial-data-science-tools",
-    "href": "projects.html#geospatial-data-science-tools",
-    "title": "Projects & Tools",
-    "section": "Geospatial Data Science Tools",
-    "text": "Geospatial Data Science Tools\n\nInSAR Deformation Classification Pipeline\nTechnologies: Python, scikit-learn, GeoPandas, xarray\nDeveloped machine learning workflows for automated deformation pattern recognition:\n\nSpatial clustering of InSAR time-series velocities\nK-means and DBSCAN-based deformation regime classification\nAutomated landslide boundary detection and mapping\nGIS-ready output generation for ArcGIS Pro and QGIS\n\n\n\n\nData Quality Control & Validation Tools\nTechnologies: Python, pandas, pytest, CLI development\nBuilt automated pipelines for geospatial data validation:\n\nSchema and content consistency checks\nEncoding normalization and format validation\nFuzzy matching using TF-IDF and text similarity methods\nStructured logging and reproducible run reporting\nCLI tools for indexing and reliability scoring\n\nDeveloped at: Statista Strategy (2025)"
-  },
-  {
-    "objectID": "projects.html#multi-sensor-integration-projects",
-    "href": "projects.html#multi-sensor-integration-projects",
-    "title": "Projects & Tools",
-    "section": "Multi-Sensor Integration Projects",
-    "text": "Multi-Sensor Integration Projects\n\nMulti-Temporal LiDAR Differencing\nTechnologies: LAStools, Python, GDAL, CloudCompare\nImplemented workflows for terrain change detection:\n\nLiDAR point cloud processing and DEM generation\nMulti-temporal DEM differencing for displacement quantification\nIntegration with InSAR results for cross-validation\nAutomated change detection and volume calculations\n\n\n\n\nGNSS + InSAR Integration\nTechnologies: GAMIT/GLOBK, Python, NumPy\nDeveloped workflows for combining geodetic datasets:\n\nGNSS time-series processing and quality control\nCo-registration of GNSS and InSAR measurements\nJoint inversion for earthquake deformation modeling\nUncertainty propagation and error analysis"
-  },
-  {
-    "objectID": "projects.html#research-software-contributions",
-    "href": "projects.html#research-software-contributions",
-    "title": "Projects & Tools",
-    "section": "Research Software Contributions",
-    "text": "Research Software Contributions\n\nNavaSAR\nTechnologies: Python, NumPy, SciPy, Matplotlib, pytest\nNavaSAR is an open-source physics library for reproducible radar remote-sensing experiments:\n\nNatural-material dielectric and mixture models\nComplex SAR, multilook, speckle, and polarimetric simulation\nInSAR coherence, phase triplets, and closure-phase time series\nExperimental soil-moisture inversion and retrieval workflows\nCurated notebooks, API documentation, and automated tests\n\nStatus: Public alpha 0.1.0a1\nLinks: Source code · Launch post\n\n\n\nInSAR Processing Optimization\nContributed to improved processing efficiency for community tools:\n\nOptimized StaMPS and TRAIN workflows for parallel computing\nDeveloped Python wrappers for automated batch processing\nCreated documentation and tutorials for reproducible analysis\n\n\n\n\nOptical Offset Tracking\nTechnologies: COSI-Corr, Python, GDAL\nImplemented fast displacement mapping for rapid deformation events:\n\nAutomated offset tracking for landslide and glacier studies\nIntegration with optical satellite data (Sentinel-2, Landsat)\nMulti-scale analysis for different deformation rates"
-  },
-  {
-    "objectID": "projects.html#specialized-applications",
-    "href": "projects.html#specialized-applications",
-    "title": "Projects & Tools",
-    "section": "Specialized Applications",
-    "text": "Specialized Applications\n\nGroundwater Depletion Monitoring\nProject: Minab Coastal Plain, Iran\nTechnologies: InSAR, GRACE data, aquifer modeling, Python\nIntegrated satellite observations with hydrological modeling:\n\nInSAR-derived subsidence time series\nGRACE-based groundwater storage change analysis\nAquifer parameter estimation through inverse modeling\nSpatiotemporal correlation analysis\n\nStatus: Published at ICCC Workshop 2025\n\n\n\nEarthquake Sequence Analysis\nProject: 2022 Zagros Mountains, Iran\nTechnologies: InSAR, Pyrocko, Kite, Grond, ObsPy\nContributed to multi-sensor geodetic analysis:\n\nCo-seismic deformation mapping with Sentinel-1\nFault parameter inversion using InSAR observations\nIntegration with seismological data\nPublished in Seismica (2023)\n\n\n\n\nLandslide Kinematics Characterization\nProject: Central Andes, Argentina\nTechnologies: InSAR time-series, spatial statistics, Python\nComprehensive study of slow-moving landslides:\n\nMulti-temporal deformation analysis (2014-2024)\nSeasonal pattern recognition and hydrological correlation\n2D/3D decomposition of displacement fields\nLandslide classification based on kinematics\n\nStatus: Ph.D. dissertation research (ongoing)"
-  },
-  {
-    "objectID": "projects.html#open-source-community-contributions",
-    "href": "projects.html#open-source-community-contributions",
-    "title": "Projects & Tools",
-    "section": "Open Source & Community Contributions",
-    "text": "Open Source & Community Contributions\n\nGitHub Projects\nVisit my GitHub profile for code repositories and tutorials:\n\nInSAR processing scripts and workflows\nPython utilities for geospatial analysis\nTutorial notebooks for remote sensing applications\nDocumentation and best practices\n\n\n\n\nKnowledge Sharing\nBlog Posts: Technical tutorials on InSAR processing, atmospheric corrections, and Python workflows\nPresentations: Conference talks and workshop materials on InSAR analysis\nMentoring: Supporting students and early-career researchers in remote sensing"
-  },
-  {
-    "objectID": "projects.html#technical-stack",
-    "href": "projects.html#technical-stack",
-    "title": "Projects & Tools",
-    "section": "Technical Stack",
-    "text": "Technical Stack\n\nPrimary Tools\n\nInSAR Processing: ISCE, MintPy, MiaplPy, Dolphin, StaMPS, SARscape\nProgramming: Python, MATLAB, R, Bash\nData Science: NumPy, pandas, GeoPandas, scikit-learn, xarray, Dask\nGIS: ArcGIS Pro, QGIS, PostgreSQL/PostGIS\nVersion Control: Git, GitHub\nHPC: SLURM, parallel computing workflows\n\n\n\nDevelopment Practices\n\nReproducible research workflows\nTest-driven development (pytest)\nCLI tool development\nDocumentation and code commenting\nContinuous integration for data pipelines"
-  },
-  {
-    "objectID": "projects.html#future-projects",
-    "href": "projects.html#future-projects",
-    "title": "Projects & Tools",
-    "section": "Future Projects",
-    "text": "Future Projects\nI’m currently exploring:\n\nDeep Learning for InSAR: Applying CNNs for automated deformation detection and phase unwrapping\nCloud-Based Processing: Migrating workflows to Google Earth Engine and AWS for scalability\nReal-Time Monitoring: Developing near-real-time landslide warning systems\nMulti-Temporal Fusion: Combining SAR, optical, and LiDAR for comprehensive change detection"
-  },
-  {
-    "objectID": "projects.html#collaboration-opportunities",
-    "href": "projects.html#collaboration-opportunities",
-    "title": "Projects & Tools",
-    "section": "Collaboration Opportunities",
-    "text": "Collaboration Opportunities\nI’m interested in collaborating on:\n\nInSAR applications for natural hazard monitoring\nMachine learning for Earth observation\nGeospatial data science projects\nOpen-source tool development\n\n📧 Get in touch: mohseniaref@uni-potsdam.de"
+    "objectID": "blog/fuzzy-matching-with-geographic-context/index.html#a-useful-application",
+    "href": "blog/fuzzy-matching-with-geographic-context/index.html#a-useful-application",
+    "title": "From Fuzzy Strings to Reliable Geographic Entity Resolution",
+    "section": "A useful application",
+    "text": "A useful application\nHistorical gazetteers often contain inconsistent names across years: abbreviations, Persian/Latin transliterations, renamed districts, and changed administrative boundaries. A practical workflow is to generate a small candidate set with fuzzy text matching, block candidates spatially, use distance and score margins to assign reliability, and send only the ambiguous remainder for review. This makes the expensive part proportional to uncertainty rather than to the size of the whole table.\nThe broader principle is simple: similarity proposes; evidence decides."
   },
   {
     "objectID": "publications.html",
@@ -362,6 +187,244 @@
     "title": "Publications",
     "section": "",
     "text": "M. Mohseni Aref and M. Motagh, “InSAR time series analysis of land deformation: northwest of Iran,” International on Advances in the Science and Applications of SAR Interferometry, Frascati (Rome), Italy, Sep. 2011."
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects & Tools",
+    "section": "",
+    "text": "This page showcases computational tools, workflows, and research projects I’ve developed for InSAR analysis, geospatial data processing, and Earth observation applications."
+  },
+  {
+    "objectID": "projects.html#overview",
+    "href": "projects.html#overview",
+    "title": "Projects & Tools",
+    "section": "",
+    "text": "This page showcases computational tools, workflows, and research projects I’ve developed for InSAR analysis, geospatial data processing, and Earth observation applications."
+  },
+  {
+    "objectID": "projects.html#insar-processing-workflows",
+    "href": "projects.html#insar-processing-workflows",
+    "title": "Projects & Tools",
+    "section": "InSAR Processing Workflows",
+    "text": "InSAR Processing Workflows\n\nHPC-Scale InSAR Time-Series Processing Pipeline\nTechnologies: Python, ISCE, MintPy, SLURM, Dask\nDeveloped a scalable workflow for processing multi-terabyte SAR datasets on high-performance computing clusters:\n\nAutomated ISCE processing for Sentinel-1 and ALOS-2 data stacks\nParallel processing using SLURM job arrays for efficient compute resource utilization\nIntegration with MintPy/MiaplPy for advanced time-series analysis\nCovariance-aware phase linking for signal enhancement in challenging terrain\nAutomated quality control and validation pipelines\n\nApplications: Landslide monitoring in the Andes, subsidence studies, tectonic deformation analysis\n\n\n\nTropospheric Correction Framework\nTechnologies: Python, ERA5, MERRA-2, PyAPS, NumPy\nImplemented multiple atmospheric correction strategies for InSAR:\n\nStatistical approaches using empirical phase-elevation relationships\nPhysics-based ray-tracing with global weather models (ERA5, MERRA-2)\nComparative analysis of correction methods for different climate zones\nAutomated integration into time-series workflows\n\nImpact: Significantly improved deformation signal quality in high-relief mountainous terrain"
+  },
+  {
+    "objectID": "projects.html#geospatial-data-science-tools",
+    "href": "projects.html#geospatial-data-science-tools",
+    "title": "Projects & Tools",
+    "section": "Geospatial Data Science Tools",
+    "text": "Geospatial Data Science Tools\n\nInSAR Deformation Classification Pipeline\nTechnologies: Python, scikit-learn, GeoPandas, xarray\nDeveloped machine learning workflows for automated deformation pattern recognition:\n\nSpatial clustering of InSAR time-series velocities\nK-means and DBSCAN-based deformation regime classification\nAutomated landslide boundary detection and mapping\nGIS-ready output generation for ArcGIS Pro and QGIS\n\n\n\n\nData Quality Control & Validation Tools\nTechnologies: Python, pandas, pytest, CLI development\nBuilt automated pipelines for geospatial data validation:\n\nSchema and content consistency checks\nEncoding normalization and format validation\nFuzzy matching using TF-IDF and text similarity methods\nStructured logging and reproducible run reporting\nCLI tools for indexing and reliability scoring\n\nDeveloped at: Statista Strategy (2025)"
+  },
+  {
+    "objectID": "projects.html#multi-sensor-integration-projects",
+    "href": "projects.html#multi-sensor-integration-projects",
+    "title": "Projects & Tools",
+    "section": "Multi-Sensor Integration Projects",
+    "text": "Multi-Sensor Integration Projects\n\nMulti-Temporal LiDAR Differencing\nTechnologies: LAStools, Python, GDAL, CloudCompare\nImplemented workflows for terrain change detection:\n\nLiDAR point cloud processing and DEM generation\nMulti-temporal DEM differencing for displacement quantification\nIntegration with InSAR results for cross-validation\nAutomated change detection and volume calculations\n\n\n\n\nGNSS + InSAR Integration\nTechnologies: GAMIT/GLOBK, Python, NumPy\nDeveloped workflows for combining geodetic datasets:\n\nGNSS time-series processing and quality control\nCo-registration of GNSS and InSAR measurements\nJoint inversion for earthquake deformation modeling\nUncertainty propagation and error analysis"
+  },
+  {
+    "objectID": "projects.html#research-software-contributions",
+    "href": "projects.html#research-software-contributions",
+    "title": "Projects & Tools",
+    "section": "Research Software Contributions",
+    "text": "Research Software Contributions\n\nNavaSAR\nTechnologies: Python, NumPy, SciPy, Matplotlib, pytest\nNavaSAR is an open-source physics library for reproducible radar remote-sensing experiments:\n\nNatural-material dielectric and mixture models\nComplex SAR, multilook, speckle, and polarimetric simulation\nInSAR coherence, phase triplets, and closure-phase time series\nExperimental soil-moisture inversion and retrieval workflows\nCurated notebooks, API documentation, and automated tests\n\nStatus: Public alpha 0.1.0a1\nLinks: Source code · Launch post\n\n\n\nInSAR Processing Optimization\nContributed to improved processing efficiency for community tools:\n\nOptimized StaMPS and TRAIN workflows for parallel computing\nDeveloped Python wrappers for automated batch processing\nCreated documentation and tutorials for reproducible analysis\n\n\n\n\nOptical Offset Tracking\nTechnologies: COSI-Corr, Python, GDAL\nImplemented fast displacement mapping for rapid deformation events:\n\nAutomated offset tracking for landslide and glacier studies\nIntegration with optical satellite data (Sentinel-2, Landsat)\nMulti-scale analysis for different deformation rates"
+  },
+  {
+    "objectID": "projects.html#specialized-applications",
+    "href": "projects.html#specialized-applications",
+    "title": "Projects & Tools",
+    "section": "Specialized Applications",
+    "text": "Specialized Applications\n\nGroundwater Depletion Monitoring\nProject: Minab Coastal Plain, Iran\nTechnologies: InSAR, GRACE data, aquifer modeling, Python\nIntegrated satellite observations with hydrological modeling:\n\nInSAR-derived subsidence time series\nGRACE-based groundwater storage change analysis\nAquifer parameter estimation through inverse modeling\nSpatiotemporal correlation analysis\n\nStatus: Published at ICCC Workshop 2025\n\n\n\nEarthquake Sequence Analysis\nProject: 2022 Zagros Mountains, Iran\nTechnologies: InSAR, Pyrocko, Kite, Grond, ObsPy\nContributed to multi-sensor geodetic analysis:\n\nCo-seismic deformation mapping with Sentinel-1\nFault parameter inversion using InSAR observations\nIntegration with seismological data\nPublished in Seismica (2023)\n\n\n\n\nLandslide Kinematics Characterization\nProject: Central Andes, Argentina\nTechnologies: InSAR time-series, spatial statistics, Python\nComprehensive study of slow-moving landslides:\n\nMulti-temporal deformation analysis (2014-2024)\nSeasonal pattern recognition and hydrological correlation\n2D/3D decomposition of displacement fields\nLandslide classification based on kinematics\n\nStatus: Ph.D. dissertation research (ongoing)"
+  },
+  {
+    "objectID": "projects.html#open-source-community-contributions",
+    "href": "projects.html#open-source-community-contributions",
+    "title": "Projects & Tools",
+    "section": "Open Source & Community Contributions",
+    "text": "Open Source & Community Contributions\n\nGitHub Projects\nVisit my GitHub profile for code repositories and tutorials:\n\nInSAR processing scripts and workflows\nPython utilities for geospatial analysis\nTutorial notebooks for remote sensing applications\nDocumentation and best practices\n\n\n\n\nKnowledge Sharing\nBlog Posts: Technical tutorials on InSAR processing, atmospheric corrections, and Python workflows\nPresentations: Conference talks and workshop materials on InSAR analysis\nMentoring: Supporting students and early-career researchers in remote sensing"
+  },
+  {
+    "objectID": "projects.html#technical-stack",
+    "href": "projects.html#technical-stack",
+    "title": "Projects & Tools",
+    "section": "Technical Stack",
+    "text": "Technical Stack\n\nPrimary Tools\n\nInSAR Processing: ISCE, MintPy, MiaplPy, Dolphin, StaMPS, SARscape\nProgramming: Python, MATLAB, R, Bash\nData Science: NumPy, pandas, GeoPandas, scikit-learn, xarray, Dask\nGIS: ArcGIS Pro, QGIS, PostgreSQL/PostGIS\nVersion Control: Git, GitHub\nHPC: SLURM, parallel computing workflows\n\n\n\nDevelopment Practices\n\nReproducible research workflows\nTest-driven development (pytest)\nCLI tool development\nDocumentation and code commenting\nContinuous integration for data pipelines"
+  },
+  {
+    "objectID": "projects.html#future-projects",
+    "href": "projects.html#future-projects",
+    "title": "Projects & Tools",
+    "section": "Future Projects",
+    "text": "Future Projects\nI’m currently exploring:\n\nDeep Learning for InSAR: Applying CNNs for automated deformation detection and phase unwrapping\nCloud-Based Processing: Migrating workflows to Google Earth Engine and AWS for scalability\nReal-Time Monitoring: Developing near-real-time landslide warning systems\nMulti-Temporal Fusion: Combining SAR, optical, and LiDAR for comprehensive change detection"
+  },
+  {
+    "objectID": "projects.html#collaboration-opportunities",
+    "href": "projects.html#collaboration-opportunities",
+    "title": "Projects & Tools",
+    "section": "Collaboration Opportunities",
+    "text": "Collaboration Opportunities\nI’m interested in collaborating on:\n\nInSAR applications for natural hazard monitoring\nMachine learning for Earth observation\nGeospatial data science projects\nOpen-source tool development\n\n📧 Get in touch: mohseniaref@uni-potsdam.de"
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "Education\n\nPh.D. student in Remote Sensing , Potsdam University, Germany\nM.Sc. in Water Resources Engineering, Azad University, Iran (2011)\nB.Sc. in Water and Irrigation Engineering, Bahoonar University, Iran (2007)"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "I’m always happy to discuss research collaborations, consulting opportunities, or answer questions about InSAR, remote sensing, and geospatial data science."
+  },
+  {
+    "objectID": "contact.html#get-in-touch",
+    "href": "contact.html#get-in-touch",
+    "title": "Contact",
+    "section": "",
+    "text": "I’m always happy to discuss research collaborations, consulting opportunities, or answer questions about InSAR, remote sensing, and geospatial data science."
+  },
+  {
+    "objectID": "contact.html#professional-inquiries",
+    "href": "contact.html#professional-inquiries",
+    "title": "Contact",
+    "section": "Professional Inquiries",
+    "text": "Professional Inquiries\n📧 Email: mohseniaref@uni-potsdam.de\n📞 Phone: +49 1520 5241256\n📍 Location: Berlin, Germany"
+  },
+  {
+    "objectID": "contact.html#academic-affiliation",
+    "href": "contact.html#academic-affiliation",
+    "title": "Contact",
+    "section": "Academic Affiliation",
+    "text": "Academic Affiliation\nUniversity of Potsdam\nInstitute of Geosciences\nKarl-Liebknecht-Str. 24-25\n14476 Potsdam, Germany\nSupervisor: Prof. Dr. Bodo Bookhagen\n📧 bodo.bookhagen@uni-potsdam.de\n☎️ +49 331 977 5779"
+  },
+  {
+    "objectID": "contact.html#connect-on-social-media",
+    "href": "contact.html#connect-on-social-media",
+    "title": "Contact",
+    "section": "Connect on Social Media",
+    "text": "Connect on Social Media\n\n🐦 Twitter: @mohseniaref\n🦋 Bluesky: @mohseniaref\n💼 LinkedIn: Mohammad Mohseni Aref\n💻 GitHub: mohseniaref\n🎓 Google Scholar: Profile"
+  },
+  {
+    "objectID": "contact.html#collaboration-interests",
+    "href": "contact.html#collaboration-interests",
+    "title": "Contact",
+    "section": "Collaboration Interests",
+    "text": "Collaboration Interests\nI’m particularly interested in collaborating on:\n\nInSAR Applications: Deformation monitoring, atmospheric corrections, time-series analysis\nGeospatial Data Science: Large-scale satellite data processing, machine learning for Earth observation\nNatural Hazard Assessment: Landslide monitoring, subsidence analysis, earthquake deformation\nOpen Science: Reproducible workflows, open-source tool development, tutorials and training\nApplied Projects: Infrastructure monitoring, environmental assessment, climate change impacts"
+  },
+  {
+    "objectID": "contact.html#consulting-services",
+    "href": "contact.html#consulting-services",
+    "title": "Contact",
+    "section": "Consulting & Services",
+    "text": "Consulting & Services\nAvailable for:\n\nInSAR time-series analysis and interpretation\nGeospatial data processing and automation\nPython workflow development for remote sensing applications\nTechnical training and workshops on SAR interferometry\nData quality control and validation pipelines\nHPC optimization for satellite data processing"
+  },
+  {
+    "objectID": "contact.html#response-time",
+    "href": "contact.html#response-time",
+    "title": "Contact",
+    "section": "Response Time",
+    "text": "Response Time\nI typically respond to emails within 1-2 business days. For urgent matters, please indicate this in your subject line."
+  },
+  {
+    "objectID": "contact.html#office-hours",
+    "href": "contact.html#office-hours",
+    "title": "Contact",
+    "section": "Office Hours",
+    "text": "Office Hours\nFor students and collaborators at University of Potsdam:\n\nBy appointment - Please email to schedule a meeting\nVirtual meetings available via Zoom or Google Meet"
+  },
+  {
+    "objectID": "contact.html#mailing-address",
+    "href": "contact.html#mailing-address",
+    "title": "Contact",
+    "section": "Mailing Address",
+    "text": "Mailing Address\nMohammad Mohseni Aref\nInstitute of Geosciences\nUniversity of Potsdam\nKarl-Liebknecht-Str. 24-25\n14476 Potsdam\nGermany"
+  },
+  {
+    "objectID": "contact.html#open-to-opportunities",
+    "href": "contact.html#open-to-opportunities",
+    "title": "Contact",
+    "section": "Open to Opportunities",
+    "text": "Open to Opportunities\nI am actively seeking positions in:\n\nRemote sensing and Earth observation\nGeospatial data science and analytics\nResearch and development (R&D) in geodesy and geophysics\nData engineering for environmental monitoring\nAcademic and industry positions worldwide\n\n📄 View my CV | 🔬 Research Overview | 💼 Projects & Tools\n\nLooking forward to hearing from you!"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About Me",
+    "section": "",
+    "text": "Mohammad Mohseni Aref"
+  },
+  {
+    "objectID": "about.html#professional-background",
+    "href": "about.html#professional-background",
+    "title": "About Me",
+    "section": "Professional Background",
+    "text": "Professional Background\nI am a Ph.D. candidate at the University of Potsdam, specializing in remote sensing engineering, InSAR time-series analysis, and geospatial data science. My work sits at the intersection of geodesy, geophysics, and data science, where I develop scalable workflows to extract meaningful insights from satellite observations of Earth’s surface.\nWith expertise spanning radar remote sensing, photogrammetry, GIS analysis, and high-performance computing, I transform complex multi-temporal satellite datasets into actionable information for understanding natural hazards, environmental change, and tectonic processes."
+  },
+  {
+    "objectID": "about.html#what-i-do",
+    "href": "about.html#what-i-do",
+    "title": "About Me",
+    "section": "What I Do",
+    "text": "What I Do\n\nRemote Sensing & InSAR Analysis\nI specialize in processing and analyzing Synthetic Aperture Radar (SAR) data to monitor ground deformation at millimeter-scale precision. My work involves:\n\nDeveloping automated Python workflows for InSAR time-series processing\nImplementing advanced atmospheric correction techniques (tropospheric and ionospheric)\nApplying phase-linking and covariance-based methods for signal enhancement\nProcessing multi-terabyte datasets using HPC clusters\n\n\n\nGeospatial Data Science\nI bridge the gap between raw satellite data and interpretable geospatial insights:\n\nBuilding reproducible analysis pipelines with Python (NumPy, pandas, GeoPandas, xarray)\nApplying spatial statistics and machine learning for deformation pattern recognition\nCreating GIS-ready products for environmental and engineering applications\nDeveloping CLI tools for data quality control and validation\n\n\n\nApplied Earth Observation\nMy research has practical applications in:\n\nLandslide monitoring: Characterizing slow-moving bedrock landslides in mountainous terrain\nLand subsidence: Quantifying groundwater depletion impacts on coastal plains\nSeismic deformation: Analyzing earthquake and fault system dynamics\nInfrastructure monitoring: Supporting engineering assessments through automated deformation detection"
+  },
+  {
+    "objectID": "about.html#current-position",
+    "href": "about.html#current-position",
+    "title": "About Me",
+    "section": "Current Position",
+    "text": "Current Position\nPh.D. Candidate in Remote Sensing\nUniversity of Potsdam, Germany (Expected 2026)\nSupervised by Prof. Dr. Bodo Bookhagen\nMy dissertation focuses on understanding landslide dynamics in the south-central Andes through advanced InSAR time-series analysis, with emphasis on atmospheric correction methods and multi-sensor geodetic integration.\nData Science Analytics (Student Position)\nStatista Strategy, Berlin (Apr 2025 - Aug 2025)\nDeveloping Python pipelines for automated data quality control, validation workflows, and reproducible analytics."
+  },
+  {
+    "objectID": "about.html#background-experience",
+    "href": "about.html#background-experience",
+    "title": "About Me",
+    "section": "Background & Experience",
+    "text": "Background & Experience\n\nAcademic Journey\n\nPh.D. Candidate in Remote Sensing - University of Potsdam, Germany\nM.Sc. in Water Resources Engineering - Azad University, Shiraz, Iran (2011)\nB.Sc. in Water Engineering - Bahonar University, Kerman, Iran (2007)\n\n\n\nProfessional Experience\n\nStudent Research Assistant - University of Potsdam (2020-2024)\nScientific Researcher - EFTAS Remote Sensing Technology, Münster, Germany (2020)\nVisiting Researcher - University of Potsdam (2018-2019)\nGeospatial Research Assistant - Istanbul Technical University (2015-2018)"
+  },
+  {
+    "objectID": "about.html#research-philosophy",
+    "href": "about.html#research-philosophy",
+    "title": "About Me",
+    "section": "Research Philosophy",
+    "text": "Research Philosophy\nI believe in:\n\nOpen Science: Developing reproducible workflows and sharing methodologies\nInterdisciplinary Collaboration: Combining geodesy, geophysics, data science, and environmental science\nPractical Impact: Translating research into tools that support hazard assessment and environmental monitoring\nContinuous Learning: Staying current with emerging technologies in remote sensing, ML, and HPC"
+  },
+  {
+    "objectID": "about.html#technical-skills",
+    "href": "about.html#technical-skills",
+    "title": "About Me",
+    "section": "Technical Skills",
+    "text": "Technical Skills\nInSAR & SAR Processing: ISCE, MintPy, MiaplPy, Dolphin, StaMPS, SARscape, SNAP, GMTSAR, TRAIN\nProgramming: Python (expert), MATLAB, R, IDL, C/C++, Bash\nPython Ecosystem: NumPy, pandas, GeoPandas, scikit-learn, xarray, rioxarray, Dask, PyTorch\nGIS & Mapping: ArcGIS Pro, QGIS, ENVI, GMT, PostgreSQL/PostGIS\nGeodetic Tools: GAMIT/GLOBK, GNSSRef, GNSS-IR\nGeophysics: Pyrocko, Kite, Grond, ObsPy\nSoftware Engineering: Git/GitHub, Linux, pytest, CLI development, API integration"
+  },
+  {
+    "objectID": "about.html#languages",
+    "href": "about.html#languages",
+    "title": "About Me",
+    "section": "Languages",
+    "text": "Languages\n\nPersian: Native\nEnglish: Professional proficiency (C1)\nArabic: Intermediate (B1)\nGerman: Elementary (A2)"
+  },
+  {
+    "objectID": "about.html#professional-development",
+    "href": "about.html#professional-development",
+    "title": "About Me",
+    "section": "Professional Development",
+    "text": "Professional Development\nI continuously expand my expertise through specialized training:\n\nGNSS Data Processing and Analysis - EarthScope (2024)\nComputer Vision for Earth Observation - IEEE GRSS IADF (2022)\nGNSS Interferometric Reflectometry - UNAVCO (2021)\nMachine Learning with AMD GPUs/ROCm - HLRS Stuttgart (2021)\nTechniques to Study Surface Deformation - RWTH Aachen (2020)\nHPC for Computational Seismology - HLRS Stuttgart (2020)\nAdvanced Workshop on Earthquake Fault Mechanics - ICTP Trieste (2019)\nEarth Surface Dynamics Summer School - University of Potsdam (2018)"
+  },
+  {
+    "objectID": "about.html#beyond-research",
+    "href": "about.html#beyond-research",
+    "title": "About Me",
+    "section": "Beyond Research",
+    "text": "Beyond Research\nWhen I’m not processing satellite data or writing Python code, I enjoy:\n\nExploring new developments in machine learning and computer vision\nContributing to open-source geospatial tools\nMentoring students in remote sensing and data science\nHiking and outdoor photography (especially in mountainous regions)"
+  },
+  {
+    "objectID": "about.html#location-availability",
+    "href": "about.html#location-availability",
+    "title": "About Me",
+    "section": "Location & Availability",
+    "text": "Location & Availability\n📍 Based in: Berlin, Germany\n🌍 Open to: Relocation and international collaborations\n💼 Seeking: Opportunities in remote sensing, geospatial data science, and Earth observation\n\n“The best way to understand Earth’s dynamic processes is to observe them from space, process them with code, and interpret them with scientific rigor.”"
   },
   {
     "objectID": "index.html",
@@ -511,34 +574,6 @@
     "text": "Research Impact\nMy work contributes to: - Natural Hazard Assessment: Improved landslide and subsidence monitoring for risk evaluation - Climate Change Research: Understanding permafrost dynamics and hydrological changes - Methodological Advances: Enhanced InSAR processing techniques for challenging environments - Open Science: Development of reproducible Python workflows for the remote sensing community"
   },
   {
-    "objectID": "blog/fuzzy-matching-with-geographic-context/index.html",
-    "href": "blog/fuzzy-matching-with-geographic-context/index.html",
-    "title": "From Fuzzy Strings to Reliable Geographic Entity Resolution",
-    "section": "",
-    "text": "Two records can refer to the same place even when spelling, transliteration, punctuation, or administrative naming differs. The challenge is that a high string score is not proof of identity. fuzzy_llm_matcher treats matching as a confidence problem rather than a single similarity calculation."
-  },
-  {
-    "objectID": "blog/fuzzy-matching-with-geographic-context/index.html#a-small-example",
-    "href": "blog/fuzzy-matching-with-geographic-context/index.html#a-small-example",
-    "title": "From Fuzzy Strings to Reliable Geographic Entity Resolution",
-    "section": "A small example",
-    "text": "A small example\nSuppose a reference table contains Berlin Hauptbahnhof, while an incoming table contains Berlin Hbf. A token-based fuzzy score may identify the right candidate. But for two records named Springfield, the best text match can still be wrong if the coordinates are thousands of kilometres apart.\nThe matcher therefore combines several signals:\n\\[S_{\\mathrm{text}}=\\operatorname{WRatio}(x,y),\\]\nand, when coordinates are available, a distance score that declines to zero at a chosen maximum distance \\(d_{\\max}\\):\n\\[S_{\\mathrm{geo}}=100\\max\\left(0,1-\\frac{d(x,y)}{d_{\\max}}\\right).\\]\nThe final decision is supported by the score margin to the second-best candidate, reliability rules, and—only for ambiguous cases—an optional LLM review. This separation is important: the language model can explain an uncertain pair, but deterministic scores and coordinates keep the bulk workflow inspectable."
-  },
-  {
-    "objectID": "blog/fuzzy-matching-with-geographic-context/index.html#why-the-reliability-layer-matters",
-    "href": "blog/fuzzy-matching-with-geographic-context/index.html#why-the-reliability-layer-matters",
-    "title": "From Fuzzy Strings to Reliable Geographic Entity Resolution",
-    "section": "Why the reliability layer matters",
-    "text": "Why the reliability layer matters\nFor each left-hand record, the package returns the best candidates, fuzzy_score, the margin to the next candidate, geographic proximity, and a label such as high, medium_review, low, or reject. A match with score 96 and a large margin is different from a score 96 where three alternatives score 95.5.\nThe notebooks include synthetic benchmarks, company-name matching, multilingual place names, OpenStreetMap/Wikidata examples, and Iran administrative divisions. They also produce maps and reports so that accepted matches can be audited spatially instead of being trusted as an opaque join."
-  },
-  {
-    "objectID": "blog/fuzzy-matching-with-geographic-context/index.html#a-useful-application",
-    "href": "blog/fuzzy-matching-with-geographic-context/index.html#a-useful-application",
-    "title": "From Fuzzy Strings to Reliable Geographic Entity Resolution",
-    "section": "A useful application",
-    "text": "A useful application\nHistorical gazetteers often contain inconsistent names across years: abbreviations, Persian/Latin transliterations, renamed districts, and changed administrative boundaries. A practical workflow is to generate a small candidate set with fuzzy text matching, block candidates spatially, use distance and score margins to assign reliability, and send only the ambiguous remainder for review. This makes the expensive part proportional to uncertainty rather than to the size of the whole table.\nThe broader principle is simple: similarity proposes; evidence decides."
-  },
-  {
     "objectID": "blog/phase-unwrapping-from-the-ground-up/index.html",
     "href": "blog/phase-unwrapping-from-the-ground-up/index.html",
     "title": "Phase Unwrapping from the Ground Up: Residues, Reliability, and Network Consistency",
@@ -567,10 +602,10 @@
     "text": "Reliability is part of the solution\nParvaneh also demonstrates why edge ordering matters. A simple pixel reliability score is\n\\[S_p=\\sum_{q\\in N(p)}\\left|W(w_q-w_p)\\right|,\\qquad R_p=\\frac{1}{1+S_p}.\\]\nSmooth neighborhoods have larger reliability, so a quality-guided method expands from trustworthy pixels first. The reliability_sorting notebook then shows a four-pixel example where two paths imply incompatible integer choices. The lesson is practical: phase unwrapping is not only “adding multiples of \\(2\\pi\\)”; it is deciding which observations deserve influence and how contradictions should be paid for.\nThe companion notebooks cover branch cuts, graph cuts, robust \\(L_p\\) fitting, multigrid correction, space-time priors, and three-dimensional cycle flows. Together they connect the geometry of wrapped angles to reproducible numerical experiments."
   },
   {
-    "objectID": "cv.html",
-    "href": "cv.html",
-    "title": "Curriculum Vitae",
+    "objectID": "blog/index.html",
+    "href": "blog/index.html",
+    "title": "The Notebook",
     "section": "",
-    "text": "Education\n\nPh.D. student in Remote Sensing , Potsdam University, Germany\nM.Sc. in Water Resources Engineering, Azad University, Iran (2011)\nB.Sc. in Water and Irrigation Engineering, Bahoonar University, Iran (2007)"
+    "text": "Mapping the 2026 Mw 7.0 Nagqu, Tibet Earthquake with NISAR L-Band: A 4-Product Geodetic Suite in PayaSAR\n\n\n\nNISAR\n\nInSAR\n\nMAI\n\nEarthquake\n\nPhase Gradient\n\nPayaSAR\n\nOpen Data\n\n\n\n\nCombining wrapped/unwrapped L-band InSAR, GMTSAR Ridgecrest-style complex phase gradients, K=4 Circular MLE MAI, and subpixel offsets on a mixed-CRID (P05023 to P05036) NISAR pair, with open GeoTIFFs ready for Zenodo.\n\n\n\n\n\n\nDec 28, 2026\n\n\nMohammad Mohseni Aref\n\n\n\n\n\n\n\n\n\n\n\n\nFrom Fuzzy Strings to Reliable Geographic Entity Resolution\n\n\n\nPython\n\nData Quality\n\nEntity Resolution\n\nGeospatial\n\n\n\n\nAn example of combining string similarity, uncertainty, language-model review, and geographic proximity.\n\n\n\n\n\n\nSep 23, 2026\n\n\nMohammad Mohseni Aref\n\n\n\n\n\n\n\n\n\n\n\n\nPhase Unwrapping from the Ground Up: Residues, Reliability, and Network Consistency\n\n\n\nInSAR\n\nPhase Unwrapping\n\nMathematics\n\nPython\n\n\n\n\nA mathematical and visual introduction to phase unwrapping using Parvaneh notebooks.\n\n\n\n\n\n\nSep 23, 2026\n\n\nMohammad Mohseni Aref\n\n\n\n\n\n\n\n\n\n\n\n\nIntroducing NavaSAR: An Open Alpha for Physics-Based SAR Modeling\n\n\n\nSAR\n\nInSAR\n\nPython\n\nOpen Source\n\nRemote Sensing\n\n\n\n\nNavaSAR 0.1.0a1 brings dielectric models, SAR simulation, InSAR closure phase, polarimetry, and soil-moisture retrieval into one tested Python research library.\n\n\n\n\n\n\nSep 11, 2026\n\n\nMohammad Mohseni Aref\n\n\n\n\n\nNo matching items\nCitationBibTeX citation:@misc{mohseni_aref,\n  author = {{Mohammad Mohseni Aref}},\n  title = {The {Notebook}},\n  url = {https://mohseniaref.github.io/blog/},\n  langid = {en}\n}\nFor attribution, please cite this work as:\nMohammad Mohseni Aref. n.d. “The Notebook.” Preprint. https://mohseniaref.github.io/blog/."
   }
 ]
