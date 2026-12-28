@@ -191,7 +191,7 @@
 </section>
 <section id="open-data-zenodo" class="level2">
 <h2 class="anchored" data-anchor-id="open-data-zenodo">Open Data (Zenodo)</h2>
-<p>All GIS-ready GeoTIFFs (<code>EPSG:4326</code> and <code>40 m</code> <code>EPSG:32646</code>), unified HDF5 cubes, validation metrics, and 300-DPI GMT 6 figures are packaged as an open CC-BY-4.0 dataset prepared for <strong>Zenodo</strong> <em>(DOI link to be added upon publication)</em>.</p>
+<p>All GIS-ready GeoTIFFs (<code>EPSG:4326</code> and <code>40 m</code> <code>EPSG:32646</code>), unified HDF5 cubes, validation metrics, and 300-DPI GMT 6 figures are archived as an open CC-BY-4.0 dataset on <strong>Zenodo</strong>: <a href="https://zenodo.org/records/25703972"><code>https://zenodo.org/records/25703972</code></a> (DOI: <a href="https://doi.org/10.5281/zenodo.25703972"><code>10.5281/zenodo.25703972</code></a>).</p>
 <p><em>(NISAR L1 RSLC and L2 GUNW data courtesy of NASA/ISRO/ASF DAAC.)</em></p>
 
 
