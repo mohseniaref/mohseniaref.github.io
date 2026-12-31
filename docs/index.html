@@ -30,22 +30,27 @@ ul.task-list li input[type="checkbox"] {
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="site_libs/quarto-nav/headroom.min.js"></script>
 <script src="site_libs/clipboard/clipboard.min.js"></script>
 <script src="site_libs/quarto-search/autocomplete.umd.js"></script>
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-listing/list.min.js"></script>
+<script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-76fa0636f8f0471db87466b1bb44c0ae.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-73c53d3c45b53e7e96e97bfad55135f0.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-d78dbe4b1f97aa68e0001992f34336a0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-9b5942856f2fa0c36b6a7be33541d45e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-d78dbe4b1f97aa68e0001992f34336a0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -58,7 +63,6 @@ ul.task-list li input[type="checkbox"] {
     "/",
     "s"
   ],
-  "show-item-context": false,
   "language": {
     "search-no-results-text": "No results",
     "search-matching-documents-text": "matching documents",
@@ -74,17 +78,252 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <script>
-  console.log("Custom script loaded.");
-</script>
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-recent-posts .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-image','listing-date','listing-title','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      
+      searchColumns: ["listing-title","listing-author","listing-date","listing-image","listing-description"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-recent-posts'] = new List('listing-recent-posts', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  </script>
+<style>html{ scroll-behavior: smooth; }</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&amp;display=swap" rel="stylesheet">
 <!-- Cloudflare Web Analytics -->
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon="{&quot;token&quot;: &quot;77ab1328fe434b648cedce00c25a2d22&quot;}"></script>
 <!-- End Cloudflare Web Analytics -->
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="styles.css">
+<meta property="og:title" content="Mohammad Mohseni Aref">
+<meta property="og:description" content="Radar Remote Sensing · InSAR Geodesy · Geospatial Data Science">
+<meta property="og:image" content="https://mohseniaref.github.io/blog/nisar-nagqu-m70-earthquake-4product-suite/images/fig7_nagqu_4product_eq_suite.png">
+<meta property="og:site_name" content="Mohammad Mohseni Aref">
+<meta property="og:locale" content="en_US">
+<meta property="og:image:height" content="2163">
+<meta property="og:image:width" content="3332">
+<meta name="twitter:title" content="Mohammad Mohseni Aref">
+<meta name="twitter:description" content="Radar Remote Sensing · InSAR Geodesy · Geospatial Data Science">
+<meta name="twitter:image" content="https://mohseniaref.github.io/blog/nisar-nagqu-m70-earthquake-4product-suite/images/fig7_nagqu_4product_eq_suite.png">
+<meta name="twitter:creator" content="@mohseniaref">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -114,7 +353,7 @@ ul.task-list li input[type="checkbox"] {
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./projects.html"> 
-<span class="menu-text">Projects &amp; Tools</span></a>
+<span class="menu-text">Projects &amp; Software</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./publications.html"> 
@@ -133,59 +372,70 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Contact</span></a>
   </li>  
 </ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/mohseniaref"> <i class="bi bi-github" role="img" aria-label="GitHub">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://scholar.google.com.tr/citations?user=9_00Dy8AAAAJ&amp;hl=en"> <i class="bi bi-mortarboard-fill" role="img" aria-label="Google Scholar">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://orcid.org/0000-0003-3735-178X"> 
+<span class="menu-text">ORCID</span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/mohseniaref/"> <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="./blog/index.xml"> <i class="bi bi-rss" role="img" aria-label="RSS Feed">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
 </div>
             <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-  <ul>
-  <li><a href="#welcome" id="toc-welcome" class="nav-link active" data-scroll-target="#welcome">Welcome!</a></li>
-  <li><a href="#what-i-do" id="toc-what-i-do" class="nav-link" data-scroll-target="#what-i-do">What I Do</a></li>
-  <li><a href="#research-highlights" id="toc-research-highlights" class="nav-link" data-scroll-target="#research-highlights">Research Highlights</a></li>
-  <li><a href="#current-research" id="toc-current-research" class="nav-link" data-scroll-target="#current-research">Current Research</a>
-  <ul class="collapse">
-  <li><a href="#ph.d.-dissertation-landslide-dynamics-in-the-central-andes" id="toc-ph.d.-dissertation-landslide-dynamics-in-the-central-andes" class="nav-link" data-scroll-target="#ph.d.-dissertation-landslide-dynamics-in-the-central-andes">Ph.D.&nbsp;Dissertation: Landslide Dynamics in the Central Andes</a></li>
-  <li><a href="#recent-projects" id="toc-recent-projects" class="nav-link" data-scroll-target="#recent-projects">Recent Projects</a></li>
-  </ul></li>
-  <li><a href="#technical-expertise" id="toc-technical-expertise" class="nav-link" data-scroll-target="#technical-expertise">Technical Expertise</a></li>
-  <li><a href="#recent-publications" id="toc-recent-publications" class="nav-link" data-scroll-target="#recent-publications">Recent Publications</a></li>
-  <li><a href="#latest-from-the-blog" id="toc-latest-from-the-blog" class="nav-link" data-scroll-target="#latest-from-the-blog">Latest from the Blog</a></li>
-  <li><a href="#professional-experience" id="toc-professional-experience" class="nav-link" data-scroll-target="#professional-experience">Professional Experience</a></li>
-  <li><a href="#news-updates" id="toc-news-updates" class="nav-link" data-scroll-target="#news-updates">News &amp; Updates</a></li>
-  <li><a href="#get-in-touch" id="toc-get-in-touch" class="nav-link" data-scroll-target="#get-in-touch">Get in Touch</a></li>
-  <li><a href="#connect" id="toc-connect" class="nav-link" data-scroll-target="#connect">Connect</a></li>
-  </ul>
-</nav>
-    </div>
+    
 <!-- main -->
-<div class="quarto-about-trestles">
+<div class="quarto-about-trestles column-page">
   <div class="about-entity">
-    <img src="images/CV_photo_alternative_3.jpg" class="about-image
-  rounded " style="width: 20em;">
+    <img src="images/profile.jpg" class="about-image
+  rounded " style="width: 14em;">
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Mohammad Mohseni Aref</h1>
+<p class="subtitle lead">Radar Remote Sensing · InSAR Geodesy · Geospatial Data Science</p>
 </div>
-<div class="quarto-title-meta">
+<div class="quarto-title-meta column-page">
   </div>
 </header>
     <div class="about-links">
-  <a href="https://twitter.com/mohseniaref" class="about-link" rel="" target="">
-    <i class="bi bi-twitter"></i>
-     <span class="about-link-text">Twitter</span>
-  </a>
   <a href="https://github.com/mohseniaref" class="about-link" rel="" target="">
     <i class="bi bi-github"></i>
      <span class="about-link-text">GitHub</span>
+  </a>
+  <a href="https://scholar.google.com.tr/citations?user=9_00Dy8AAAAJ&amp;hl=en" class="about-link" rel="" target="">
+    <i class="bi bi-mortarboard-fill"></i>
+     <span class="about-link-text">Google Scholar</span>
+  </a>
+  <a href="https://orcid.org/0000-0003-3735-178X" class="about-link" rel="" target="">
+    <i class="bi bi-person-badge"></i>
+     <span class="about-link-text">ORCID</span>
   </a>
   <a href="https://www.linkedin.com/in/mohseniaref/" class="about-link" rel="" target="">
     <i class="bi bi-linkedin"></i>
@@ -195,126 +445,283 @@ ul.task-list li input[type="checkbox"] {
     <i class="bi bi-bluesky"></i>
      <span class="about-link-text">Bluesky</span>
   </a>
+  <a href="https://x.com/mohseniaref" class="about-link" rel="" target="">
+    <i class="bi bi-twitter-x"></i>
+     <span class="about-link-text">X / Twitter</span>
+  </a>
   <a href="mailto:mohseniaref@uni-potsdam.de" class="about-link" rel="" target="">
     <i class="bi bi-envelope"></i>
      <span class="about-link-text">Email</span>
   </a>
-  <a href="https://scholar.google.com.tr/citations?user=9_00Dy8AAAAJ&amp;hl=en" class="about-link" rel="" target="">
-    <i class="bi bi-graduation-cap"></i>
-     <span class="about-link-text">Google Scholar</span>
-  </a>
 </div>
   </div>
-  <div class="about-contents"><main class="content" id="quarto-document-content" tabindex="-1">
+  <div class="about-contents"><main class="content column-page" id="quarto-document-content" tabindex="-1">
 
-<section id="welcome" class="level2">
-<h2 data-anchor-id="welcome">Welcome!</h2>
-<p>I am a <strong>Ph.D.&nbsp;candidate</strong> at the University of Potsdam specializing in <strong>radar remote sensing</strong>, <strong>InSAR time-series analysis</strong>, and <strong>geospatial data science</strong>. My research focuses on understanding and monitoring slow-moving landslides, land subsidence, and tectonic deformation using advanced geodetic techniques.</p>
-<p>I develop scalable Python workflows and high-performance computing pipelines to extract meaningful insights from satellite observations, transforming complex radar and optical datasets into actionable information for natural hazard assessment and environmental monitoring.</p>
+<p><span class="hero-kicker">Institute of Geosciences · University of Potsdam</span></p>
+<p class="hero-lead">
+I am a <strong>Ph.D.&nbsp;candidate in Remote Sensing</strong> at the <strong>University of Potsdam</strong> (Berlin/Potsdam, Germany), working at the intersection of <strong>radar interferometry (InSAR &amp; MAI)</strong>, <strong>atmospheric delay modeling</strong>, and <strong>scalable geospatial data science</strong>.
+</p>
+<p>My research extracts millimeter-scale ground deformation from noisy multi-temporal radar observations (Sentinel-1, NISAR L-band, ALOS-2) to understand slow-moving bedrock landslides, earthquake kinematics, and aquifer-driven land subsidence—paired with open, well-tested scientific Python software and reproducible HPC/GPU workflows.</p>
+<div class="focus-pills">
+<p><span class="focus-pill">🛰️ Multi-Temporal InSAR &amp; MAI</span> <span class="focus-pill">🌦️ Tropospheric &amp; Ionospheric Corrections</span> <span class="focus-pill">🐍 Scientific Python &amp; xarray/Dask</span> <span class="focus-pill">⚡ HPC &amp; GPU SAR Processing</span> <span class="focus-pill">🗺️ Scientific Cartography (GMT 6 / PyGMT)</span></p>
+</div>
+<div style="display:flex; flex-wrap:wrap; gap:0.65rem; margin-bottom:0.5rem;">
+<p><a class="mma-btn mma-btn-primary" href="projects.html">Explore Open-Source Software →</a> <a class="mma-btn" href="research.html">Research Overview</a> <a class="mma-btn" href="publications.html">Publications &amp; Datasets</a> <a class="mma-btn" href="cv.html">Curriculum Vitae</a></p>
+</div>
+<hr>
+<section id="research-engineering-pillars" class="level2">
+<h2 data-anchor-id="research-engineering-pillars">Research &amp; Engineering Pillars</h2>
+<div class="mma-grid-2">
+<div class="mma-card">
+<pre><code>&lt;div&gt;
+  &lt;span class="mma-badge"&gt;Radar Geodesy&lt;/span&gt;
+  &lt;h3&gt;Multi-Observable SAR &amp;amp; InSAR Kinematics&lt;/h3&gt;
+  &lt;p&gt;Combining wrapped/unwrapped InSAR, unwrapping-free complex phase gradients, multi-sub-aperture circular-MLE MAI, and subpixel offsets to resolve 3D tectonic rupture, slow landslides, and coastal subsidence.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="tech-tags"&gt;
+  &lt;span class="tech-tag"&gt;Sentinel-1&lt;/span&gt;
+  &lt;span class="tech-tag"&gt;NISAR L-Band&lt;/span&gt;
+  &lt;span class="tech-tag"&gt;ALOS-2&lt;/span&gt;
+  &lt;span class="tech-tag"&gt;ISCE2/3&lt;/span&gt;
+  &lt;span class="tech-tag"&gt;MintPy&lt;/span&gt;
+&lt;/div&gt;</code></pre>
+</div>
+<div class="mma-card">
+<pre><code>&lt;div&gt;
+  &lt;span class="mma-badge"&gt;Atmospheric Physics&lt;/span&gt;
+  &lt;h3&gt;Tropospheric Delay Mitigation&lt;/h3&gt;
+  &lt;p&gt;Benchmarking empirical, statistical, and physics-based weather-model ray-tracing approaches (ERA5, credential-free ARCO-ERA5, MERRA-2) to separate subtle deformation from stratified topography-correlated delays.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="tech-tags"&gt;
+  &lt;span class="tech-tag"&gt;ERA5 / ARCO-ERA5&lt;/span&gt;
+  &lt;span class="tech-tag"&gt;PyAPS&lt;/span&gt;
+  &lt;span class="tech-tag"&gt;TRAIN&lt;/span&gt;
+  &lt;span class="tech-tag"&gt;GNSS + InSAR&lt;/span&gt;
+&lt;/div&gt;</code></pre>
+</div>
+<div class="mma-card">
+<pre><code>&lt;div&gt;
+  &lt;span class="mma-badge mma-badge-indigo"&gt;Open Science&lt;/span&gt;
+  &lt;h3&gt;Scientific Software &amp;amp; Cartography&lt;/h3&gt;
+  &lt;p&gt;Authoring modular, pytest-verified Python libraries for SAR physics simulation, phase unwrapping, geodetic spectral analysis, and publication-grade cartographic automation.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="tech-tags"&gt;
+  &lt;span class="tech-tag"&gt;NavaSAR&lt;/span&gt;
+  &lt;span class="tech-tag"&gt;Parvaneh&lt;/span&gt;
+  &lt;span class="tech-tag"&gt;Tanin&lt;/span&gt;
+  &lt;span class="tech-tag"&gt;GMT-Farsi&lt;/span&gt;
+&lt;/div&gt;</code></pre>
+</div>
+<div class="mma-card">
+<pre><code>&lt;div&gt;
+  &lt;span class="mma-badge"&gt;Data Engineering&lt;/span&gt;
+  &lt;h3&gt;HPC Workflows &amp;amp; Geospatial QA&lt;/h3&gt;
+  &lt;p&gt;Designing SLURM/GPU processing pipelines for multi-terabyte satellite archives alongside deterministic + ML/LLM entity-resolution and data-quality frameworks.&lt;/p&gt;
+&lt;/div&gt;
+&lt;div class="tech-tags"&gt;
+  &lt;span class="tech-tag"&gt;Python&lt;/span&gt;
+  &lt;span class="tech-tag"&gt;xarray / Dask&lt;/span&gt;
+  &lt;span class="tech-tag"&gt;SLURM / CUDA&lt;/span&gt;
+  &lt;span class="tech-tag"&gt;GeoPandas&lt;/span&gt;
+&lt;/div&gt;</code></pre>
+</div>
+</div>
 <hr>
 </section>
-<section id="what-i-do" class="level2">
-<h2 data-anchor-id="what-i-do">What I Do</h2>
-<p>🛰️ <strong>InSAR &amp; Remote Sensing</strong>: Processing multi-temporal SAR data to monitor ground deformation at millimeter precision</p>
-<p>📊 <strong>Geospatial Data Science</strong>: Building automated Python pipelines for large-scale satellite data analysis</p>
-<p>🗺️ <strong>Geodetic Analysis</strong>: Integrating InSAR, GNSS, and LiDAR for comprehensive deformation studies</p>
-<p>🔬 <strong>Applied Research</strong>: Landslide monitoring, subsidence mapping, earthquake analysis, and atmospheric correction</p>
+<section id="featured-open-source-software-platforms" class="level2">
+<h2 data-anchor-id="featured-open-source-software-platforms">Featured Open-Source Software &amp; Platforms</h2>
+<div class="mma-grid">
+<div class="mma-card">
+<pre><code>&lt;div&gt;
+  &lt;span class="mma-badge"&gt;SAR Physics Library&lt;/span&gt;
+  &lt;h3&gt;NavaSAR&lt;/h3&gt;
+  &lt;p&gt;Tested Python research library for dielectric mixture models, complex SLC &amp;amp; polarimetric SAR simulation, interferometric closure-phase triplets, and soil-moisture retrieval.&lt;/p&gt;
+  &lt;div class="tech-tags"&gt;
+    &lt;span class="tech-tag"&gt;Python&lt;/span&gt;
+    &lt;span class="tech-tag"&gt;NumPy / SciPy&lt;/span&gt;
+    &lt;span class="tech-tag"&gt;MIT License&lt;/span&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="card-actions"&gt;
+  &lt;a class="mma-btn" href="https://github.com/mohseniaref/NavaSAR"&gt;GitHub&lt;/a&gt;
+  &lt;a class="mma-btn" href="blog/introducing-navasar/index.html"&gt;Launch Post&lt;/a&gt;
+&lt;/div&gt;</code></pre>
+</div>
+<div class="mma-card">
+<pre><code>&lt;div&gt;
+  &lt;span class="mma-badge"&gt;Cartography &amp;amp; Geoscience Atlas&lt;/span&gt;
+  &lt;h3&gt;GMT-Farsi (جی‌ام‌تی فارسی)&lt;/h3&gt;
+  &lt;p&gt;Open-source Persian GMT 6 &amp;amp; PyGMT learning platform, Digital Geoscience &amp;amp; Historical GIS Atlas of Iran (34 validated maps), plus upstream GMT Persian vector shaping (&lt;code&gt;gmt_persian.py&lt;/code&gt;).&lt;/p&gt;
+  &lt;div class="tech-tags"&gt;
+    &lt;span class="tech-tag"&gt;GMT 6.8&lt;/span&gt;
+    &lt;span class="tech-tag"&gt;PyGMT&lt;/span&gt;
+    &lt;span class="tech-tag"&gt;Pango / Cairo&lt;/span&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="card-actions"&gt;
+  &lt;a class="mma-btn mma-btn-primary" href="https://gmt-farsi.github.io/"&gt;Live Atlas&lt;/a&gt;
+  &lt;a class="mma-btn" href="https://github.com/gmt-farsi/gmt-farsi.github.io"&gt;GitHub&lt;/a&gt;
+&lt;/div&gt;</code></pre>
+</div>
+<div class="mma-card">
+<pre><code>&lt;div&gt;
+  &lt;span class="mma-badge"&gt;Interferometry&lt;/span&gt;
+  &lt;h3&gt;Parvaneh&lt;/h3&gt;
+  &lt;p&gt;Accelerated and reproducible 2D/3D interferometric phase unwrapping—connecting residues, branch cuts, minimum-cost flow, graph cuts, robust $L_p$ norms, and multigrid solvers.&lt;/p&gt;
+  &lt;div class="tech-tags"&gt;
+    &lt;span class="tech-tag"&gt;Phase Unwrapping&lt;/span&gt;
+    &lt;span class="tech-tag"&gt;Optimization&lt;/span&gt;
+    &lt;span class="tech-tag"&gt;Notebooks&lt;/span&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="card-actions"&gt;
+  &lt;a class="mma-btn" href="https://github.com/mohseniaref/Parvaneh"&gt;GitHub&lt;/a&gt;
+  &lt;a class="mma-btn" href="blog/phase-unwrapping-from-the-ground-up/index.html"&gt;Technical Post&lt;/a&gt;
+&lt;/div&gt;</code></pre>
+</div>
+<div class="mma-card">
+<pre><code>&lt;div&gt;
+  &lt;span class="mma-badge"&gt;Time-Series &amp;amp; Data Quality&lt;/span&gt;
+  &lt;h3&gt;Tanin &amp;amp; fuzzy_llm_matcher&lt;/h3&gt;
+  &lt;p&gt;&lt;strong&gt;Tanin&lt;/strong&gt; brings &lt;code&gt;xarray&lt;/code&gt;-native spectral analysis to unevenly/evenly sampled geodetic time series; &lt;strong&gt;fuzzy_llm_matcher&lt;/strong&gt; pairs fuzzy string margins, spatial distance, and optional LLM review.&lt;/p&gt;
+  &lt;div class="tech-tags"&gt;
+    &lt;span class="tech-tag"&gt;xarray&lt;/span&gt;
+    &lt;span class="tech-tag"&gt;Spectral Analysis&lt;/span&gt;
+    &lt;span class="tech-tag"&gt;Entity Resolution&lt;/span&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="card-actions"&gt;
+  &lt;a class="mma-btn" href="https://github.com/mohseniaref/Tanin"&gt;Tanin&lt;/a&gt;
+  &lt;a class="mma-btn" href="https://github.com/mohseniaref/fuzzy_llm_matcher"&gt;fuzzy_llm_matcher&lt;/a&gt;
+&lt;/div&gt;</code></pre>
+</div>
+</div>
 <hr>
 </section>
-<section id="research-highlights" class="level2">
-<h2 data-anchor-id="research-highlights">Research Highlights</h2>
-<p>My work sits at the intersection of <strong>geodesy</strong>, <strong>geophysics</strong>, and <strong>data science</strong>:</p>
-<ul>
-<li><p><strong>Advanced InSAR Processing</strong>: Implementing phase-linking and covariance-based methods for signal enhancement in challenging mountainous terrain</p></li>
-<li><p><strong>Atmospheric Corrections</strong>: Developing tropospheric delay mitigation techniques using global weather models to improve InSAR accuracy</p></li>
-<li><p><strong>Machine Learning Applications</strong>: Applying spatial clustering and pattern recognition for automated deformation classification</p></li>
-<li><p><strong>HPC Workflows</strong>: Processing multi-terabyte SAR datasets using SLURM-based parallel computing on supercomputers</p></li>
-</ul>
+<section id="latest-from-the-notebook" class="level2">
+<h2 data-anchor-id="latest-from-the-notebook">Latest from the Notebook</h2>
+<div id="listing-recent-posts" class="quarto-listing quarto-listing-container-grid">
+<div class="list grid quarto-listing-cols-3">
+<div class="g-col-1" data-index="0" data-categories="TklTQVIlMkNJblNBUiUyQ01BSSUyQ0VhcnRocXVha2UlMkNQaGFzZSUyMEdyYWRpZW50JTJDT3BlbiUyMERhdGE=" data-listing-date-sort="1798416000000" data-listing-file-modified-sort="1798686967191" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="7" data-listing-word-count-sort="1339">
+<a href="./blog/nisar-nagqu-m70-earthquake-4product-suite/index.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="./blog/nisar-nagqu-m70-earthquake-4product-suite/images/fig7_nagqu_4product_eq_suite.png" class="thumbnail-image card-img" style="height: 175px;">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Mapping the 2026 Mw 7.0 Nagqu, Tibet Earthquake with NISAR L-Band: InSAR, Complex Phase Gradients, Multi-Aperture MAI, and Offsets
+</h5>
+<div class="card-text listing-description">
+<p>Combining wrapped/unwrapped L-band InSAR, unwrapping-free complex phase gradients, K=4 circular-MLE MAI, and subpixel azimuth offsets on a mixed-CRID (P05023 to P05036)…</p>
+</div>
+<div class="card-attribution card-text-small end">
+<div class="listing-date">
+Dec 28, 2026
+</div>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="1" data-categories="UHl0aG9uJTJDRGF0YSUyMFF1YWxpdHklMkNFbnRpdHklMjBSZXNvbHV0aW9uJTJDR2Vvc3BhdGlhbA==" data-listing-date-sort="1790121600000" data-listing-file-modified-sort="1798686967117" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="319">
+<a href="./blog/fuzzy-matching-with-geographic-context/index.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<div class="listing-item-img-placeholder card-img-top" style="height: 175px;">&nbsp;</div>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+From Fuzzy Strings to Reliable Geographic Entity Resolution
+</h5>
+<div class="card-text listing-description">
+<p>An example of combining string similarity, uncertainty, language-model review, and geographic proximity.</p>
+</div>
+<div class="card-attribution card-text-small end">
+<div class="listing-date">
+Sep 23, 2026
+</div>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="2" data-categories="SW5TQVIlMkNQaGFzZSUyMFVud3JhcHBpbmclMkNNYXRoZW1hdGljcyUyQ1B5dGhvbg==" data-listing-date-sort="1790121600000" data-listing-file-modified-sort="1798686967191" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="323">
+<a href="./blog/phase-unwrapping-from-the-ground-up/index.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<div class="listing-item-img-placeholder card-img-top" style="height: 175px;">&nbsp;</div>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Phase Unwrapping from the Ground Up: Residues, Reliability, and Network Consistency
+</h5>
+<div class="card-text listing-description">
+<p>A mathematical and visual introduction to phase unwrapping using Parvaneh notebooks.</p>
+</div>
+<div class="card-attribution card-text-small end">
+<div class="listing-date">
+Sep 23, 2026
+</div>
+</div>
+</div>
+</div></a>
+</div>
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+<div style="margin-top:0.5rem;">
+<p><a class="mma-btn" href="blog/index.html">Read all technical articles →</a></p>
+</div>
 <hr>
 </section>
-<section id="current-research" class="level2">
-<h2 data-anchor-id="current-research">Current Research</h2>
-<section id="ph.d.-dissertation-landslide-dynamics-in-the-central-andes" class="level3">
-<h3 data-anchor-id="ph.d.-dissertation-landslide-dynamics-in-the-central-andes">Ph.D.&nbsp;Dissertation: Landslide Dynamics in the Central Andes</h3>
-<p><em>University of Potsdam, supervised by Prof.&nbsp;Dr.&nbsp;Bodo Bookhagen</em></p>
-<p>Investigating slow-moving bedrock landslides in northwestern Argentina through multi-temporal InSAR analysis (2014-2026), with emphasis on: - Seasonal deformation patterns and hydrological controls - Tropospheric correction method evaluation - Multi-sensor geodetic integration - Scalable processing workflows for continental-scale monitoring</p>
-</section>
-<section id="recent-projects" class="level3">
-<h3 data-anchor-id="recent-projects">Recent Projects</h3>
-<ul>
-<li><strong>Groundwater Depletion Monitoring</strong>: InSAR-based subsidence analysis in coastal Iran</li>
-<li><strong>Earthquake Sequence Analysis</strong>: Geodetic investigation of the 2022 Zagros earthquakes (published in <em>Seismica</em>)</li>
-<li><strong>Data Quality Pipelines</strong>: Automated validation tools at Statista Strategy</li>
-</ul>
-<p><a href="./research.html">Learn more about my research →</a></p>
+<section id="recent-highlights-updates" class="level2">
+<h2 data-anchor-id="recent-highlights-updates">Recent Highlights &amp; Updates</h2>
+<div class="mma-timeline">
+<div class="mma-timeline-item">
+<pre><code>&lt;span class="mma-timeline-date"&gt;Dec 2026&lt;/span&gt;
+&lt;strong&gt;NISAR L-Band Mw 7.0 Nagqu 4-Product Suite &amp;amp; GMT-Farsi Launch&lt;/strong&gt; — Published open Zenodo geodetic dataset (&lt;a href="https://doi.org/10.5281/zenodo.25703972"&gt;&lt;code&gt;10.5281/zenodo.25703972&lt;/code&gt;&lt;/a&gt;) comparing $K=4$ circular-MLE MAI against NASA/JPL &lt;code&gt;GUNW&lt;/code&gt; &amp;amp; &lt;code&gt;GOFF&lt;/code&gt;, and launched &lt;a href="https://gmt-farsi.github.io/"&gt;GMT-Farsi&lt;/a&gt;.</code></pre>
+</div>
+<div class="mma-timeline-item">
+<pre><code>&lt;span class="mma-timeline-date"&gt;Sep 2026&lt;/span&gt;
+&lt;strong&gt;Open-Source Releases: NavaSAR &amp;amp; Parvaneh&lt;/strong&gt; — Released public alpha of &lt;a href="https://github.com/mohseniaref/NavaSAR"&gt;NavaSAR&lt;/a&gt; (physics-based SAR modeling) and reproducible phase-unwrapping suite &lt;a href="https://github.com/mohseniaref/Parvaneh"&gt;Parvaneh&lt;/a&gt;.</code></pre>
+</div>
+<div class="mma-timeline-item">
+<pre><code>&lt;span class="mma-timeline-date"&gt;Jun–Jul 2026&lt;/span&gt;
+&lt;strong&gt;ESA FRINGE 2026 &amp;amp; Ph.D. Dissertation Research&lt;/strong&gt; — Completed multi-year InSAR research on slow-moving landslide dynamics in the Central Andes (University of Potsdam, Prof. Dr. Bodo Bookhagen) and presented tropospheric delay benchmarks at &lt;em&gt;ESA FRINGE 2026&lt;/em&gt; in Kraków.</code></pre>
+</div>
+<div class="mma-timeline-item">
+<pre><code>&lt;span class="mma-timeline-date"&gt;2025&lt;/span&gt;
+&lt;strong&gt;Statista Strategy &amp;amp; IAG ICCC Workshop&lt;/strong&gt; — Built automated Python data-validation pipelines at Statista Strategy (Berlin) and presented InSAR + aquifer modeling of coastal subsidence in the Minab Plain at the &lt;em&gt;3rd ICCC Workshop&lt;/em&gt;.</code></pre>
+</div>
+</div>
 <hr>
 </section>
-</section>
-<section id="technical-expertise" class="level2">
-<h2 data-anchor-id="technical-expertise">Technical Expertise</h2>
-<p><strong>InSAR Tools</strong>: ISCE, MintPy, MiaplPy, Dolphin, StaMPS, SARscape, SNAP, GMTSAR</p>
-<p><strong>Programming</strong>: Python (NumPy, pandas, GeoPandas, scikit-learn, xarray, Dask), MATLAB, R, Bash</p>
-<p><strong>GIS &amp; Mapping</strong>: ArcGIS Pro, QGIS, ENVI, PostgreSQL/PostGIS</p>
-<p><strong>Geodetic Analysis</strong>: GAMIT/GLOBK, GNSS-IR, Pyrocko, ObsPy</p>
-<p><strong>Computing</strong>: High-Performance Computing (HPC), Linux, Git/GitHub, pytest</p>
-<p><a href="./projects.html">View my projects &amp; tools →</a></p>
-<hr>
-</section>
-<section id="recent-publications" class="level2">
-<h2 data-anchor-id="recent-publications">Recent Publications</h2>
-<p><strong>2026</strong> - Evaluation of Tropospheric Delay Correction Methods for InSAR Time-Series Analysis. <em>FRINGE 2026</em>, Kraków</p>
-<p><strong>2025</strong> - Groundwater depletion and land subsidence in the Minab Coastal Plain. <em>ICCC Workshop</em>, IAG</p>
-<p><strong>2024</strong> - Impact of Tropospheric Delay Correction on Landslide Mapping. <em>EGU General Assembly</em>, DOI: <a href="https://doi.org/10.5194/egusphere-egu24-12522">10.5194/egusphere-egu24-12522</a></p>
-<p><strong>2023</strong> - The July-December 2022 earthquake sequence in Zagros mountains. <em>Seismica</em>, DOI: <a href="https://doi.org/10.26443/seismica.v2i2.953">10.26443/seismica.v2i2.953</a></p>
-<p><a href="./publications.html">View all publications →</a></p>
-<hr>
-</section>
-<section id="latest-from-the-blog" class="level2">
-<h2 data-anchor-id="latest-from-the-blog">Latest from the Blog</h2>
-<p>Explore tutorials, research updates, and insights on radar remote sensing, InSAR processing, and academic life.</p>
-<ul>
-<li><strong><a href="./blog/introducing-navasar/index.html">Introducing NavaSAR</a></strong>: The first public alpha of my physics-based Python library for SAR and InSAR modeling</li>
-<li><strong>InSAR Time-Series Analysis</strong>: Processing workflows and best practices</li>
-<li><strong>Atmospheric Corrections</strong>: Tropospheric delay mitigation techniques</li>
-<li><strong>Python for Remote Sensing</strong>: Code examples and tutorials</li>
-<li><strong>Academic Tips</strong>: Research strategies and career development</li>
-</ul>
-<p><a href="./blog/index.html">Visit the blog →</a></p>
-<hr>
-</section>
-<section id="professional-experience" class="level2">
-<h2 data-anchor-id="professional-experience">Professional Experience</h2>
-<p><strong>Current Positions</strong> - Ph.D.&nbsp;Candidate, University of Potsdam (2020-2026) - Data Science Analytics, Statista Strategy, Berlin (2025)</p>
-<p><strong>Previous Roles</strong> - Student Research Assistant, University of Potsdam (2020-2024) - Scientific Researcher, EFTAS Remote Sensing Technology, Germany (2020) - Visiting Researcher, University of Potsdam (2018-2019) - Research Assistant, Istanbul Technical University (2015-2018)</p>
-<p><a href="./about.html">Read more about me →</a></p>
-<hr>
-</section>
-<section id="news-updates" class="level2">
-<h2 data-anchor-id="news-updates">News &amp; Updates</h2>
-<p><strong>July 2026</strong> - Completed Ph.D.&nbsp;research on landslide dynamics in the Andes</p>
-<p><strong>June 2026</strong> - Presented at FRINGE 2026 in Kraków, Poland on tropospheric correction methods</p>
-<p><strong>April 2025</strong> - Started Data Science Analytics position at Statista Strategy in Berlin</p>
-<p><strong>March 2025</strong> - Published research on groundwater depletion and subsidence at ICCC Workshop</p>
-<hr>
-</section>
-<section id="get-in-touch" class="level2">
-<h2 data-anchor-id="get-in-touch">Get in Touch</h2>
-<p>I’m always interested in collaborations on: - InSAR applications for natural hazard monitoring - Geospatial data science projects - Machine learning for Earth observation - Open-source tool development</p>
-<p>📧 <strong>Email</strong>: <a href="mailto:mohseniaref@uni-potsdam.de">mohseniaref@uni-potsdam.de</a><br>
-📍 <strong>Location</strong>: Berlin, Germany (Open to relocation)<br>
-💼 <strong>Seeking</strong>: Opportunities in remote sensing, geospatial data science, and Earth observation</p>
-<p><a href="./contact.html">Contact me →</a></p>
-<hr>
-</section>
-<section id="connect" class="level2">
-<h2 data-anchor-id="connect">Connect</h2>
-<ul>
-<li>🐦 <a href="https://twitter.com/mohseniaref">Twitter: <span class="citation" data-cites="mohseniaref">@mohseniaref</span></a></li>
-<li>🦋 <a href="https://bsky.app/profile/mohseniaref.bsky.social">Bluesky: <span class="citation" data-cites="mohseniaref">@mohseniaref</span></a></li>
-<li>💻 <a href="https://github.com/mohseniaref">GitHub: mohseniaref</a></li>
-<li>🔗 <a href="https://www.linkedin.com/in/mohseniaref/">LinkedIn: mohseniaref</a></li>
-<li>🎓 <a href="https://scholar.google.com.tr/citations?user=9_00Dy8AAAAJ&amp;hl=en">Google Scholar</a></li>
-</ul>
+<section id="selected-publications-open-data" class="level2">
+<h2 data-anchor-id="selected-publications-open-data">Selected Publications &amp; Open Data</h2>
+<div class="pub-list">
+<div class="pub-item pub-dataset">
+<pre><code>&lt;div class="pub-meta"&gt;
+  &lt;span class="mma-badge mma-badge-indigo"&gt;Open Dataset · Zenodo&lt;/span&gt;
+  &lt;span class="pub-year"&gt;2026&lt;/span&gt;
+&lt;/div&gt;
+&lt;div class="pub-title"&gt;Four-Product NISAR L-Band Coseismic Geodetic Suite for the 22 October 2026 Mw 7.0 Nagqu, Tibet Earthquake (InSAR, Complex Phase Gradients, K=4 Circular-MLE MAI, and Offsets)&lt;/div&gt;
+&lt;div class="pub-authors"&gt;&lt;strong&gt;M. Mohseni Aref&lt;/strong&gt;&lt;/div&gt;
+&lt;a class="doi-pill" href="https://doi.org/10.5281/zenodo.25703972"&gt;DOI: 10.5281/zenodo.25703972&lt;/a&gt;</code></pre>
+</div>
+<div class="pub-item pub-conf">
+<pre><code>&lt;div class="pub-meta"&gt;
+  &lt;span class="mma-badge"&gt;ESA FRINGE&lt;/span&gt;
+  &lt;span class="pub-year"&gt;2026&lt;/span&gt;
+&lt;/div&gt;
+&lt;div class="pub-title"&gt;Evaluation of Tropospheric Delay Correction Methods for InSAR Time-Series Analysis in the Southern Central Andes&lt;/div&gt;
+&lt;div class="pub-authors"&gt;&lt;strong&gt;M. Mohseni Aref&lt;/strong&gt; and B. Bookhagen · &lt;span class="pub-venue"&gt;ESA FRINGE 2026, Kraków, Poland&lt;/span&gt;&lt;/div&gt;</code></pre>
+</div>
+<div class="pub-item">
+<pre><code>&lt;div class="pub-meta"&gt;
+  &lt;span class="mma-badge"&gt;Peer-Reviewed Journal · Seismica&lt;/span&gt;
+  &lt;span class="pub-year"&gt;2023&lt;/span&gt;
+&lt;/div&gt;
+&lt;div class="pub-title"&gt;The July–December 2022 earthquake sequence in the southeastern Fars arc of Zagros mountains, Iran&lt;/div&gt;
+&lt;div class="pub-authors"&gt;M. Metz, B. Maleki Asayesh, &lt;strong&gt;M. Mohseni Aref&lt;/strong&gt;, et al. · &lt;span class="pub-venue"&gt;Seismica, 2(2)&lt;/span&gt;&lt;/div&gt;
+&lt;a class="doi-pill" href="https://doi.org/10.26443/seismica.v2i2.953"&gt;DOI: 10.26443/seismica.v2i2.953&lt;/a&gt;</code></pre>
+</div>
+</div>
+<p><a class="mma-btn" href="publications.html">View complete publication list →</a></p>
 
 
 </section>
@@ -323,6 +730,54 @@ ul.task-list li input[type="checkbox"] {
  <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
         if (clz.startsWith('code-annotation-')) {                     
@@ -791,8 +1246,53 @@ ul.task-list li input[type="checkbox"] {
   window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 Mohammad Mohseni Aref · Institute of Geosciences, University of Potsdam</p>
+</div>   
+    <div class="nav-footer-center">
+<p><a href="https://orcid.org/0000-0003-3735-178X">ORCID: 0000-0003-3735-178X</a> · <a href="https://gmt-farsi.github.io/">GMT-Farsi</a> · <a href="https://github.com/mohseniaref/NavaSAR">NavaSAR</a></p>
+</div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/mohseniaref">
+      <i class="bi bi-github" role="img">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/mohseniaref/">
+      <i class="bi bi-linkedin" role="img">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://bsky.app/profile/mohseniaref.bsky.social">
+      <i class="bi bi-bluesky" role="img">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://x.com/mohseniaref">
+      <i class="bi bi-twitter-x" role="img">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="mailto:mohseniaref@uni-potsdam.de">
+      <i class="bi bi-envelope" role="img">
+</i> 
+    </a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
 
 
 
 
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>

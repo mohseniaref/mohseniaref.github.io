@@ -8,7 +8,7 @@
 <title>Mohammad Mohseni Aref</title>
 <link>https://mohseniaref.github.io/blog/</link>
 <atom:link href="https://mohseniaref.github.io/blog/index.xml" rel="self" type="application/rss+xml"/>
-<description></description>
+<description>Ph.D. Candidate in Remote Sensing, InSAR Time-Series Analysis &amp; Geospatial Data Science at the University of Potsdam.</description>
 <generator>quarto-1.11.10</generator>
 <lastBuildDate>Mon, 28 Dec 2026 00:00:00 GMT</lastBuildDate>
 <item>
@@ -16,6 +16,7 @@
   <dc:creator>Mohammad Mohseni Aref</dc:creator>
   <link>https://mohseniaref.github.io/blog/nisar-nagqu-m70-earthquake-4product-suite/</link>
   <description><![CDATA[ 
+
 
 
 
@@ -230,6 +231,7 @@ Multi-Aperture MAI, and Offsets.”</span> Preprint, December 28. <a href="https
 
 
 
+
 <p>Two records can refer to the same place even when spelling, transliteration, punctuation, or administrative naming differs. The challenge is that a high string score is not proof of identity. <code>fuzzy_llm_matcher</code> treats matching as a confidence problem rather than a single similarity calculation.</p>
 <section id="a-small-example" class="level2">
 <h2 class="anchored" data-anchor-id="a-small-example">A small example</h2>
@@ -277,6 +279,7 @@ Geographic Entity Resolution.”</span> Preprint, September 23. <a href="https:/
   <dc:creator>Mohammad Mohseni Aref</dc:creator>
   <link>https://mohseniaref.github.io/blog/phase-unwrapping-from-the-ground-up/</link>
   <description><![CDATA[ 
+
 
 
 
@@ -337,6 +340,7 @@ September 23. <a href="https://mohseniaref.github.io/blog/phase-unwrapping-from-
   <dc:creator>Mohammad Mohseni Aref</dc:creator>
   <link>https://mohseniaref.github.io/blog/introducing-navasar/</link>
   <description><![CDATA[ 
+
 
 
 
