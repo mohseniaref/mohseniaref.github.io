@@ -19,46 +19,48 @@ Across mountainous belts, active fault zones, and coastal aquifers, I design sca
 
 ## Core Areas of Practice
 
+```{=html}
 <div class="mma-grid">
-  <div class="mma-card">
-    <div>
-      <span class="mma-badge">Radar Remote Sensing</span>
-      <h3>InSAR &amp; SAR Signal Physics</h3>
-      <ul>
-        <li>Multi-temporal InSAR time-series processing (Sentinel-1, NISAR L-band, ALOS-2)</li>
-        <li>Covariance phase linking, closure-phase analysis, and $K=4$ circular-MLE MAI</li>
-        <li>Tropospheric and ionospheric delay modeling (ERA5/ARCO-ERA5, MERRA-2)</li>
-        <li>Physics-based dielectric and polarimetric SAR simulation (<a href="https://github.com/mohseniaref/NavaSAR">NavaSAR</a>)</li>
-      </ul>
-    </div>
-  </div>
+ <div class="mma-card">
+ <div>
+ <span class="mma-badge">Radar Remote Sensing</span>
+ <h3>InSAR &amp; SAR Signal Physics</h3>
+ <ul>
+ <li>Multi-temporal InSAR time-series processing (Sentinel-1, NISAR L-band, ALOS-2)</li>
+ <li>Covariance phase linking, closure-phase analysis, and <em>K</em> = 4 circular-MLE MAI</li>
+ <li>Tropospheric and ionospheric delay modeling (ERA5/ARCO-ERA5, MERRA-2)</li>
+ <li>Physics-based dielectric and polarimetric SAR simulation (<a href="https://github.com/mohseniaref/NavaSAR">NavaSAR</a>)</li>
+ </ul>
+ </div>
+ </div>
 
-  <div class="mma-card">
-    <div>
-      <span class="mma-badge">Geospatial Data Science</span>
-      <h3>Scalable Pipelines &amp; QA</h3>
-      <ul>
-        <li>Reproducible data cubes and workflows with <code>NumPy</code>, <code>pandas</code>, <code>GeoPandas</code>, <code>xarray</code>, and <code>Dask</code></li>
-        <li>Spatial clustering and machine learning for deformation regime classification</li>
-        <li>Deterministic + spatial + LLM entity resolution (<a href="https://github.com/mohseniaref/fuzzy_llm_matcher">fuzzy_llm_matcher</a>)</li>
-        <li>SLURM HPC and GPU-accelerated processing pipelines</li>
-      </ul>
-    </div>
-  </div>
+ <div class="mma-card">
+ <div>
+ <span class="mma-badge">Geospatial Data Science</span>
+ <h3>Scalable Pipelines &amp; QA</h3>
+ <ul>
+ <li>Reproducible data cubes and workflows with <code>NumPy</code>, <code>pandas</code>, <code>GeoPandas</code>, <code>xarray</code>, and <code>Dask</code></li>
+ <li>Spatial clustering and machine learning for deformation regime classification</li>
+ <li>Deterministic + spatial + LLM entity resolution (<a href="https://github.com/mohseniaref/fuzzy_llm_matcher">fuzzy_llm_matcher</a>)</li>
+ <li>SLURM HPC and GPU-accelerated processing pipelines</li>
+ </ul>
+ </div>
+ </div>
 
-  <div class="mma-card">
-    <div>
-      <span class="mma-badge">Earth System Applications</span>
-      <h3>Hazards &amp; Hydrogeodesy</h3>
-      <ul>
-        <li><strong>Landslide kinematics</strong>: Slow-moving bedrock landslides and hydrological forcing in the Andes</li>
-        <li><strong>Earthquake geodesy</strong>: Multi-observable coseismic slip and fault inversion</li>
-        <li><strong>Coastal subsidence</strong>: Integrating InSAR, GRACE, and groundwater modeling</li>
-        <li><strong>Scientific cartography</strong>: Publication-grade GMT 6 &amp; PyGMT automation (<a href="https://gmt-farsi.github.io/">GMT-Farsi</a>)</li>
-      </ul>
-    </div>
-  </div>
+ <div class="mma-card">
+ <div>
+ <span class="mma-badge">Earth System Applications</span>
+ <h3>Hazards &amp; Hydrogeodesy</h3>
+ <ul>
+ <li><strong>Landslide kinematics</strong>: Slow-moving bedrock landslides and hydrological forcing in the Andes</li>
+ <li><strong>Earthquake geodesy</strong>: Multi-observable coseismic slip and fault inversion</li>
+ <li><strong>Coastal subsidence</strong>: Integrating InSAR, GRACE, and groundwater modeling</li>
+ <li><strong>Scientific cartography</strong>: Publication-grade GMT 6 &amp; PyGMT automation (<a href="https://gmt-farsi.github.io/">GMT-Farsi</a>)</li>
+ </ul>
+ </div>
+ </div>
 </div>
+```
 
 ---
 
@@ -66,20 +68,20 @@ Across mountainous belts, active fault zones, and coastal aquifers, I design sca
 
 ### Education
 - **Ph.D. Candidate in Remote Sensing** — *Institute of Geosciences, University of Potsdam, Germany* (2020–2026)  
-  Dissertation: *Landslide Dynamics and Tropospheric Delay Mitigation in the Southern Central Andes* (Supervisor: Prof. Dr. Bodo Bookhagen)
+ Dissertation: *Landslide Dynamics and Tropospheric Delay Mitigation in the Southern Central Andes* (Supervisor: Prof. Dr. Bodo Bookhagen)
 - **M.Sc. in Water Resources Engineering** — *Azad University, Shiraz, Iran* (2011)
 - **B.Sc. in Water Engineering** — *Shahid Bahonar University of Kerman, Iran* (2007)
 
 ### Professional Experience
 - **Data Science Analytics (Working Student)** — *Statista Strategy, Berlin, Germany* (Apr 2025 – Aug 2025)  
-  Built automated Python data-quality control, fuzzy/geospatial entity matching, schema validation, and reproducible CLI analytics pipelines.
+ Built automated Python data-quality control, fuzzy/geospatial entity matching, schema validation, and reproducible CLI analytics pipelines.
 - **Doctoral Researcher & Student Research Assistant** — *University of Potsdam, Germany* (2020–2026)  
-  Multi-temporal InSAR, HPC SAR processing workflows, tropospheric correction benchmarking, and multi-sensor geodetic integration.
+ Multi-temporal InSAR, HPC SAR processing workflows, tropospheric correction benchmarking, and multi-sensor geodetic integration.
 - **Scientific Researcher** — *EFTAS Remote Sensing Technology, Münster, Germany* (2020)  
-  Applied radar interferometry and operational deformation monitoring.
+ Applied radar interferometry and operational deformation monitoring.
 - **Visiting Researcher** — *University of Potsdam, Germany* (2018–2019)
 - **Geospatial Research Assistant** — *Istanbul Technical University (ITU), Turkey* (2015–2018)  
-  Geodetic deformation monitoring, GNSS/levelling geoid determination, and InSAR fault-zone studies.
+ Geodetic deformation monitoring, GNSS/levelling geoid determination, and InSAR fault-zone studies.
 
 ---
 

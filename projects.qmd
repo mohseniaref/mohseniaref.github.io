@@ -9,204 +9,210 @@ I build modular, well-tested open-source tools and computational pipelines that 
 
 ## Open-Source Libraries & Platforms
 
+```{=html}
 <div class="mma-grid-2">
-  <div class="mma-card">
-    <div>
-      <span class="mma-badge">Python Package · MIT</span>
-      <h3>NavaSAR — Physics-Based SAR &amp; InSAR Modeling</h3>
-      <p>A transparent, pytest-verified Python library uniting scattered radar remote-sensing physics into one reproducible package:</p>
-      <ul>
-        <li>Dielectric models for water, soil, vegetation, snow, ice, and multi-phase mixtures</li>
-        <li>Complex SLC, multilook, speckle, and polarimetric scattering simulation</li>
-        <li>Interferometric coherence, phase triplets, and non-linear closure-phase time series</li>
-        <li>Experimental soil-moisture retrieval and curated educational notebooks</li>
-      </ul>
-      <div class="tech-tags">
-        <span class="tech-tag">Python</span>
-        <span class="tech-tag">NumPy / SciPy</span>
-        <span class="tech-tag">Polarimetry</span>
-        <span class="tech-tag">Closure Phase</span>
-      </div>
-    </div>
-    <div class="card-actions">
-      <a class="mma-btn mma-btn-primary" href="https://github.com/mohseniaref/NavaSAR">GitHub Repository</a>
-      <a class="mma-btn" href="blog/introducing-navasar/index.html">Technical Post</a>
-    </div>
-  </div>
+ <div class="mma-card">
+ <div>
+ <span class="mma-badge">Python Package · MIT</span>
+ <h3>NavaSAR — Physics-Based SAR &amp; InSAR Modeling</h3>
+ <p>A transparent, pytest-verified Python library uniting scattered radar remote-sensing physics into one reproducible package:</p>
+ <ul>
+ <li>Dielectric models for water, soil, vegetation, snow, ice, and multi-phase mixtures</li>
+ <li>Complex SLC, multilook, speckle, and polarimetric scattering simulation</li>
+ <li>Interferometric coherence, phase triplets, and non-linear closure-phase time series</li>
+ <li>Experimental soil-moisture retrieval and curated educational notebooks</li>
+ </ul>
+ <div class="tech-tags">
+ <span class="tech-tag">Python</span>
+ <span class="tech-tag">NumPy / SciPy</span>
+ <span class="tech-tag">Polarimetry</span>
+ <span class="tech-tag">Closure Phase</span>
+ </div>
+ </div>
+ <div class="card-actions">
+ <a class="mma-btn mma-btn-primary" href="https://github.com/mohseniaref/NavaSAR">GitHub Repository</a>
+ <a class="mma-btn" href="blog/introducing-navasar/index.html">Technical Post</a>
+ </div>
+ </div>
 
-  <div class="mma-card">
-    <div>
-      <span class="mma-badge">Platform &amp; Upstream GMT · MIT / LGPL-3.0</span>
-      <h3>GMT-Farsi &amp; GMT 6 Persian Vector Typography</h3>
-      <p>Comprehensive Persian-language scientific cartography platform, Digital Geoscience Atlas of Iran &amp; Western Asia, and Historical GIS Atlas:</p>
-      <ul>
-        <li>34 visually verified scientific &amp; historical maps + 31 reproducible GMT 6.8 / PyGMT scripts built on real open datasets (GEM, USGS, GCMT, UNR MIDAS, SRTM15+, WDMAM, Cliopatria)</li>
-        <li>Full Iranian adaptation of the AGU 2024 GMT/PyGMT Workshop &amp; advanced gallery examples</li>
-        <li>Upstream GMT Persian locale (<code>gmt_fa.locale</code>) and pure-vector Pango/HarfBuzz/Cairo EPS shaping engine (<code>gmt_persian.py</code>)</li>
-      </ul>
-      <div class="tech-tags">
-        <span class="tech-tag">GMT 6.8</span>
-        <span class="tech-tag">PyGMT</span>
-        <span class="tech-tag">Pango / HarfBuzz / Cairo</span>
-        <span class="tech-tag">Geoscience Atlas</span>
-      </div>
-    </div>
-    <div class="card-actions">
-      <a class="mma-btn mma-btn-primary" href="https://gmt-farsi.github.io/">gmt-farsi.github.io</a>
-      <a class="mma-btn" href="https://github.com/gmt-farsi/gmt-farsi.github.io">Atlas Repo</a>
-      <a class="mma-btn" href="https://github.com/mohseniaref/gmt">GMT Fork</a>
-    </div>
-  </div>
+ <div class="mma-card">
+ <div>
+ <span class="mma-badge">Platform &amp; Upstream GMT · MIT / LGPL-3.0</span>
+ <h3>GMT-Farsi &amp; GMT 6 Persian Vector Typography</h3>
+ <p>Comprehensive Persian-language scientific cartography platform, Digital Geoscience Atlas of Iran &amp; Western Asia, and Historical GIS Atlas:</p>
+ <ul>
+ <li>34 visually verified scientific &amp; historical maps + 31 reproducible GMT 6.8 / PyGMT scripts built on real open datasets (GEM, USGS, GCMT, UNR MIDAS, SRTM15+, WDMAM, Cliopatria)</li>
+ <li>Full Iranian adaptation of the AGU 2024 GMT/PyGMT Workshop &amp; advanced gallery examples</li>
+ <li>Upstream GMT Persian locale (<code>gmt_fa.locale</code>) and pure-vector Pango/HarfBuzz/Cairo EPS shaping engine (<code>gmt_persian.py</code>)</li>
+ </ul>
+ <div class="tech-tags">
+ <span class="tech-tag">GMT 6.8</span>
+ <span class="tech-tag">PyGMT</span>
+ <span class="tech-tag">Pango / HarfBuzz / Cairo</span>
+ <span class="tech-tag">Geoscience Atlas</span>
+ </div>
+ </div>
+ <div class="card-actions">
+ <a class="mma-btn mma-btn-primary" href="https://gmt-farsi.github.io/">gmt-farsi.github.io</a>
+ <a class="mma-btn" href="https://github.com/gmt-farsi/gmt-farsi.github.io">Atlas Repo</a>
+ <a class="mma-btn" href="https://github.com/mohseniaref/gmt">GMT Fork</a>
+ </div>
+ </div>
 
-  <div class="mma-card">
-    <div>
-      <span class="mma-badge">Interferometry · Open Source</span>
-      <h3>Parvaneh — Reproducible Phase Unwrapping</h3>
-      <p>Mathematical and algorithmic phase-unwrapping library and notebook suite designed for full transparency from 4-pixel hand-checkable loops to full scenes:</p>
-      <ul>
-        <li>Phase residue diagnostics and Goldstein branch-cut Isolation</li>
-        <li>Weighted least-squares, minimum-cost flow (MCF), and graph-cut solvers</li>
-        <li>Quality-guided reliability sorting, robust $L_p$ norms, multigrid correction, and 3D space-time cycle flows</li>
-      </ul>
-      <div class="tech-tags">
-        <span class="tech-tag">Phase Unwrapping</span>
-        <span class="tech-tag">Graph Cuts / MCF</span>
-        <span class="tech-tag">Python</span>
-      </div>
-    </div>
-    <div class="card-actions">
-      <a class="mma-btn mma-btn-primary" href="https://github.com/mohseniaref/Parvaneh">GitHub Repository</a>
-      <a class="mma-btn" href="blog/phase-unwrapping-from-the-ground-up/index.html">Technical Post</a>
-    </div>
-  </div>
+ <div class="mma-card">
+ <div>
+ <span class="mma-badge">Interferometry · Open Source</span>
+ <h3>Parvaneh — Reproducible Phase Unwrapping</h3>
+ <p>Mathematical and algorithmic phase-unwrapping library and notebook suite designed for full transparency from 4-pixel hand-checkable loops to full scenes:</p>
+ <ul>
+ <li>Phase residue diagnostics and Goldstein branch-cut Isolation</li>
+ <li>Weighted least-squares, minimum-cost flow (MCF), and graph-cut solvers</li>
+ <li>Quality-guided reliability sorting, robust <em>L<sub>p</sub></em> norms, multigrid correction, and 3D space-time cycle flows</li>
+ </ul>
+ <div class="tech-tags">
+ <span class="tech-tag">Phase Unwrapping</span>
+ <span class="tech-tag">Graph Cuts / MCF</span>
+ <span class="tech-tag">Python</span>
+ </div>
+ </div>
+ <div class="card-actions">
+ <a class="mma-btn mma-btn-primary" href="https://github.com/mohseniaref/Parvaneh">GitHub Repository</a>
+ <a class="mma-btn" href="blog/phase-unwrapping-from-the-ground-up/index.html">Technical Post</a>
+ </div>
+ </div>
 
-  <div class="mma-card">
-    <div>
-      <span class="mma-badge">Time Series · Python</span>
-      <h3>Tanin — xarray-Native Geodetic Spectral Analysis</h3>
-      <p>An <code>xarray</code>-native spectral analysis toolkit tailored for geodetic (InSAR &amp; GNSS) and environmental displacement time series, preserving coordinate metadata and dimensions across multi-dimensional data cubes.</p>
-      <div class="tech-tags">
-        <span class="tech-tag">xarray</span>
-        <span class="tech-tag">Spectral Analysis</span>
-        <span class="tech-tag">InSAR / GNSS</span>
-      </div>
-    </div>
-    <div class="card-actions">
-      <a class="mma-btn mma-btn-primary" href="https://github.com/mohseniaref/Tanin">GitHub Repository</a>
-    </div>
-  </div>
+ <div class="mma-card">
+ <div>
+ <span class="mma-badge">Time Series · Python</span>
+ <h3>Tanin — xarray-Native Geodetic Spectral Analysis</h3>
+ <p>An <code>xarray</code>-native spectral analysis toolkit tailored for geodetic (InSAR &amp; GNSS) and environmental displacement time series, preserving coordinate metadata and dimensions across multi-dimensional data cubes.</p>
+ <div class="tech-tags">
+ <span class="tech-tag">xarray</span>
+ <span class="tech-tag">Spectral Analysis</span>
+ <span class="tech-tag">InSAR / GNSS</span>
+ </div>
+ </div>
+ <div class="card-actions">
+ <a class="mma-btn mma-btn-primary" href="https://github.com/mohseniaref/Tanin">GitHub Repository</a>
+ </div>
+ </div>
 
-  <div class="mma-card">
-    <div>
-      <span class="mma-badge">Geospatial Data Quality · Python</span>
-      <h3>fuzzy_llm_matcher — Spatial &amp; Fuzzy Entity Resolution</h3>
-      <p>Confidence-aware matching engine for noisy multilingual tabular and gazetteer data—combining token similarity, second-best score margins, haversine geographic proximity blocking, deterministic reliability tiers, and optional LLM review exclusively for ambiguous pairs.</p>
-      <div class="tech-tags">
-        <span class="tech-tag">Entity Resolution</span>
-        <span class="tech-tag">RapidFuzz</span>
-        <span class="tech-tag">GeoPandas</span>
-        <span class="tech-tag">LLM-Assisted QA</span>
-      </div>
-    </div>
-    <div class="card-actions">
-      <a class="mma-btn mma-btn-primary" href="https://github.com/mohseniaref/fuzzy_llm_matcher">GitHub Repository</a>
-      <a class="mma-btn" href="blog/fuzzy-matching-with-geographic-context/index.html">Technical Post</a>
-    </div>
-  </div>
+ <div class="mma-card">
+ <div>
+ <span class="mma-badge">Geospatial Data Quality · Python</span>
+ <h3>fuzzy_llm_matcher — Spatial &amp; Fuzzy Entity Resolution</h3>
+ <p>Confidence-aware matching engine for noisy multilingual tabular and gazetteer data—combining token similarity, second-best score margins, haversine geographic proximity blocking, deterministic reliability tiers, and optional LLM review exclusively for ambiguous pairs.</p>
+ <div class="tech-tags">
+ <span class="tech-tag">Entity Resolution</span>
+ <span class="tech-tag">RapidFuzz</span>
+ <span class="tech-tag">GeoPandas</span>
+ <span class="tech-tag">LLM-Assisted QA</span>
+ </div>
+ </div>
+ <div class="card-actions">
+ <a class="mma-btn mma-btn-primary" href="https://github.com/mohseniaref/fuzzy_llm_matcher">GitHub Repository</a>
+ <a class="mma-btn" href="blog/fuzzy-matching-with-geographic-context/index.html">Technical Post</a>
+ </div>
+ </div>
 
-  <div class="mma-card">
-    <div>
-      <span class="mma-badge mma-badge-amber">Upstream Community Contributions</span>
-      <h3>Credential-Free ARCO-ERA5 Backend for PyAPS</h3>
-      <p>Engineered an optional, anonymous cloud backend (<code>model="ERA5_ARCO"</code>) for <code>insarlab/PyAPS</code> streaming Google Research's public ARCO-ERA5 Zarr archive on GCS—removing ECMWF CDS registration, API keys, and multi-hour server queues while caching compact regional NetCDF subsets.</p>
-      <div class="tech-tags">
-        <span class="tech-tag">PyAPS</span>
-        <span class="tech-tag">ARCO-ERA5</span>
-        <span class="tech-tag">xarray / Zarr / GCS</span>
-        <span class="tech-tag">Tropospheric Delay</span>
-      </div>
-    </div>
-    <div class="card-actions">
-      <a class="mma-btn" href="https://github.com/mohseniaref/PyAPS">Fork</a>
-      <a class="mma-btn" href="https://github.com/insarlab/PyAPS/pull/63">Upstream PR #63</a>
-    </div>
-  </div>
+ <div class="mma-card">
+ <div>
+ <span class="mma-badge mma-badge-amber">Upstream Community Contributions</span>
+ <h3>Credential-Free ARCO-ERA5 Backend for PyAPS</h3>
+ <p>Engineered an optional, anonymous cloud backend (<code>model="ERA5_ARCO"</code>) for <code>insarlab/PyAPS</code> streaming Google Research's public ARCO-ERA5 Zarr archive on GCS—removing ECMWF CDS registration, API keys, and multi-hour server queues while caching compact regional NetCDF subsets.</p>
+ <div class="tech-tags">
+ <span class="tech-tag">PyAPS</span>
+ <span class="tech-tag">ARCO-ERA5</span>
+ <span class="tech-tag">xarray / Zarr / GCS</span>
+ <span class="tech-tag">Tropospheric Delay</span>
+ </div>
+ </div>
+ <div class="card-actions">
+ <a class="mma-btn" href="https://github.com/mohseniaref/PyAPS">Fork</a>
+ <a class="mma-btn" href="https://github.com/insarlab/PyAPS/pull/63">Upstream PR #63</a>
+ </div>
+ </div>
 </div>
+```
 
 ---
 
 ## Open Scientific Datasets
 
+```{=html}
 <div class="mma-card" style="margin-bottom:1.75rem;">
-  <div>
-    <span class="mma-badge mma-badge-indigo">Zenodo Open Dataset · CC-BY-4.0</span>
-    <h3>2026 Mw 7.0 Nagqu, Tibet Earthquake — NISAR L-Band 4-Product Coseismic Geodetic Suite</h3>
-    <p>GIS-ready 40-m GeoTIFFs (<code>EPSG:4326</code> &amp; <code>EPSG:32646</code>), unified HDF5 cubes, and 300-DPI GMT 6 validation maps from a mixed-CRID (<code>P05023 → P05036</code>) 12-day NISAR pair: wrapped/ionosphere-corrected unwrapped LOS InSAR, unwrapping-free complex phase gradients ($\partial\phi/\partial x$, $\partial\phi/\partial y$), $K=4$ circular-MLE MAI (`2.80 cm` far-field MAD at `0.8 km`, $r = +0.868$ vs. NASA/JPL Validated `GUNW`), and `GOFF` Layer 1–3 benchmarks.</p>
-  </div>
-  <div class="card-actions">
-    <a class="mma-btn mma-btn-primary" href="https://doi.org/10.5281/zenodo.25703972">Zenodo DOI: 10.5281/zenodo.25703972</a>
-    <a class="mma-btn" href="blog/nisar-nagqu-m70-earthquake-4product-suite/index.html">Read Validation Study</a>
-  </div>
+ <div>
+ <span class="mma-badge mma-badge-indigo">Zenodo Open Dataset · CC-BY-4.0</span>
+ <h3>2026 Mw 7.0 Nagqu, Tibet Earthquake — NISAR L-Band 4-Product Coseismic Geodetic Suite</h3>
+ <p>GIS-ready 40-m GeoTIFFs (<code>EPSG:4326</code> &amp; <code>EPSG:32646</code>), unified HDF5 cubes, and 300-DPI GMT 6 validation maps from a mixed-CRID (<code>P05023 → P05036</code>) 12-day NISAR pair: wrapped/ionosphere-corrected unwrapped LOS InSAR, unwrapping-free complex phase gradients (∂φ/∂x, ∂φ/∂y), <em>K</em> = 4 circular-MLE MAI (<code>2.80 cm</code> far-field MAD at <code>0.8 km</code>, <em>r</em> = +0.868 vs. NASA/JPL Validated <code>GUNW</code>), and <code>GOFF</code> Layer 1–3 benchmarks.</p>
+ </div>
+ <div class="card-actions">
+ <a class="mma-btn mma-btn-primary" href="https://doi.org/10.5281/zenodo.25703972">Zenodo DOI: 10.5281/zenodo.25703972</a>
+ <a class="mma-btn" href="blog/nisar-nagqu-m70-earthquake-4product-suite/index.html">Read Validation Study</a>
+ </div>
 </div>
+```
 
 ---
 
 ## Research & Production Pipelines
 
+```{=html}
 <div class="mma-grid-2">
-  <div class="mma-card">
-    <div>
-      <span class="mma-badge">HPC &amp; GPU SAR</span>
-      <h3>HPC-Scale InSAR &amp; GPU Coregistration Pipelines</h3>
-      <p>SLURM job-array workflows for multi-terabyte Sentinel-1, ALOS-2, and NISAR L-band stacks using ISCE2/ISCE3, MintPy, MiaplPy, and multiscale GPU ZNCC + Doppler-aware 8-tap SLC resampling.</p>
-      <div class="tech-tags">
-        <span class="tech-tag">SLURM</span>
-        <span class="tech-tag">CUDA / GPU</span>
-        <span class="tech-tag">ISCE2/3</span>
-        <span class="tech-tag">MintPy / MiaplPy</span>
-      </div>
-    </div>
-  </div>
+ <div class="mma-card">
+ <div>
+ <span class="mma-badge">HPC &amp; GPU SAR</span>
+ <h3>HPC-Scale InSAR &amp; GPU Coregistration Pipelines</h3>
+ <p>SLURM job-array workflows for multi-terabyte Sentinel-1, ALOS-2, and NISAR L-band stacks using ISCE2/ISCE3, MintPy, MiaplPy, and multiscale GPU ZNCC + Doppler-aware 8-tap SLC resampling.</p>
+ <div class="tech-tags">
+ <span class="tech-tag">SLURM</span>
+ <span class="tech-tag">CUDA / GPU</span>
+ <span class="tech-tag">ISCE2/3</span>
+ <span class="tech-tag">MintPy / MiaplPy</span>
+ </div>
+ </div>
+ </div>
 
-  <div class="mma-card">
-    <div>
-      <span class="mma-badge">Machine Learning</span>
-      <h3>Automated Deformation Regime Classification</h3>
-      <p>Spatial clustering (K-means, DBSCAN) and feature extraction over multi-temporal InSAR velocity cubes to delineate active slow-moving landslide boundaries and export GIS-ready hazard layers.</p>
-      <div class="tech-tags">
-        <span class="tech-tag">scikit-learn</span>
-        <span class="tech-tag">GeoPandas</span>
-        <span class="tech-tag">xarray</span>
-        <span class="tech-tag">QGIS / ArcGIS</span>
-      </div>
-    </div>
-  </div>
+ <div class="mma-card">
+ <div>
+ <span class="mma-badge">Machine Learning</span>
+ <h3>Automated Deformation Regime Classification</h3>
+ <p>Spatial clustering (K-means, DBSCAN) and feature extraction over multi-temporal InSAR velocity cubes to delineate active slow-moving landslide boundaries and export GIS-ready hazard layers.</p>
+ <div class="tech-tags">
+ <span class="tech-tag">scikit-learn</span>
+ <span class="tech-tag">GeoPandas</span>
+ <span class="tech-tag">xarray</span>
+ <span class="tech-tag">QGIS / ArcGIS</span>
+ </div>
+ </div>
+ </div>
 
-  <div class="mma-card">
-    <div>
-      <span class="mma-badge">Multi-Sensor Geodesy</span>
-      <h3>GNSS + InSAR + LiDAR &amp; Optical Offset Fusion</h3>
-      <p>Joint geodetic workflows combining GAMIT/GLOBK continuous GNSS, multi-temporal LiDAR DEM differencing (LAStools, CloudCompare), optical cross-correlation (COSI-Corr), and Bayesian fault inversion (Pyrocko/Kite/Grond).</p>
-      <div class="tech-tags">
-        <span class="tech-tag">GAMIT/GLOBK</span>
-        <span class="tech-tag">Pyrocko / Grond</span>
-        <span class="tech-tag">LAStools</span>
-        <span class="tech-tag">COSI-Corr</span>
-      </div>
-    </div>
-  </div>
+ <div class="mma-card">
+ <div>
+ <span class="mma-badge">Multi-Sensor Geodesy</span>
+ <h3>GNSS + InSAR + LiDAR &amp; Optical Offset Fusion</h3>
+ <p>Joint geodetic workflows combining GAMIT/GLOBK continuous GNSS, multi-temporal LiDAR DEM differencing (LAStools, CloudCompare), optical cross-correlation (COSI-Corr), and Bayesian fault inversion (Pyrocko/Kite/Grond).</p>
+ <div class="tech-tags">
+ <span class="tech-tag">GAMIT/GLOBK</span>
+ <span class="tech-tag">Pyrocko / Grond</span>
+ <span class="tech-tag">LAStools</span>
+ <span class="tech-tag">COSI-Corr</span>
+ </div>
+ </div>
+ </div>
 
-  <div class="mma-card">
-    <div>
-      <span class="mma-badge">Industry Analytics · Statista Strategy</span>
-      <h3>Automated Data Validation &amp; Indexing CLI Suite</h3>
-      <p>Production Python pipelines for schema/encoding validation, TF-IDF and fuzzy entity matching, reliability scoring, and structured audit reporting developed at Statista Strategy (Berlin, 2025).</p>
-      <div class="tech-tags">
-        <span class="tech-tag">pandas</span>
-        <span class="tech-tag">pytest</span>
-        <span class="tech-tag">CLI</span>
-        <span class="tech-tag">Data QA</span>
-      </div>
-    </div>
-  </div>
+ <div class="mma-card">
+ <div>
+ <span class="mma-badge">Industry Analytics · Statista Strategy</span>
+ <h3>Automated Data Validation &amp; Indexing CLI Suite</h3>
+ <p>Production Python pipelines for schema/encoding validation, TF-IDF and fuzzy entity matching, reliability scoring, and structured audit reporting developed at Statista Strategy (Berlin, 2025).</p>
+ <div class="tech-tags">
+ <span class="tech-tag">pandas</span>
+ <span class="tech-tag">pytest</span>
+ <span class="tech-tag">CLI</span>
+ <span class="tech-tag">Data QA</span>
+ </div>
+ </div>
+ </div>
 </div>
+```

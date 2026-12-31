@@ -9,76 +9,82 @@ I am always glad to connect regarding **radar remote sensing (InSAR/MAI)**, **ge
 
 ## Direct Contact & Affiliation
 
+```{=html}
 <div class="mma-grid-2">
-  <div class="mma-card">
-    <div>
-      <span class="mma-badge">Email &amp; Location</span>
-      <h3>Electronic Mail</h3>
-      <p>
-        <strong>Academic</strong>: <a href="mailto:mohseniaref@uni-potsdam.de">mohseniaref@uni-potsdam.de</a><br>
-        <strong>Open-Source &amp; General</strong>: <a href="mailto:mohseni.aref@gmail.com">mohseni.aref@gmail.com</a>
-      </p>
-      <p style="margin-bottom:0;">
-        📍 <strong>Current Base</strong>: Berlin / Potsdam, Germany<br>
-        ⏱️ <strong>Typical Response</strong>: Within 1–2 business days
-      </p>
-    </div>
-  </div>
+ <div class="mma-card">
+ <div>
+ <span class="mma-badge">Email &amp; Location</span>
+ <h3>Electronic Mail</h3>
+ <p>
+ <strong>Academic</strong>: <a href="mailto:mohseniaref@uni-potsdam.de">mohseniaref@uni-potsdam.de</a><br>
+ <strong>Open-Source &amp; General</strong>: <a href="mailto:mohseni.aref@gmail.com">mohseni.aref@gmail.com</a>
+ </p>
+ <p style="margin-bottom:0;">
+ 📍 <strong>Current Base</strong>: Berlin / Potsdam, Germany<br>
+ ⏱️ <strong>Typical Response</strong>: Within 1–2 business days
+ </p>
+ </div>
+ </div>
 
-  <div class="mma-card">
-    <div>
-      <span class="mma-badge">Institutional Address</span>
-      <h3>University of Potsdam</h3>
-      <p style="margin-bottom:0;">
-        <strong>Mohammad Mohseni Aref</strong><br>
-        Institute of Geosciences<br>
-        University of Potsdam<br>
-        Karl-Liebknecht-Str. 24–25<br>
-        14476 Potsdam, Germany
-      </p>
-    </div>
-  </div>
+ <div class="mma-card">
+ <div>
+ <span class="mma-badge">Institutional Address</span>
+ <h3>University of Potsdam</h3>
+ <p style="margin-bottom:0;">
+ <strong>Mohammad Mohseni Aref</strong><br>
+ Institute of Geosciences<br>
+ University of Potsdam<br>
+ Karl-Liebknecht-Str. 24–25<br>
+ 14476 Potsdam, Germany
+ </p>
+ </div>
+ </div>
 </div>
+```
 
 ---
 
 ## Academic & Developer Profiles
 
+```{=html}
 <div style="display:flex; flex-wrap:wrap; gap:0.65rem; margin:1rem 0 1.75rem;">
-  <a class="mma-btn" href="https://github.com/mohseniaref">💻 GitHub (@mohseniaref)</a>
-  <a class="mma-btn" href="https://scholar.google.com.tr/citations?user=9_00Dy8AAAAJ&hl=en">🎓 Google Scholar</a>
-  <a class="mma-btn" href="https://orcid.org/0000-0003-3735-178X">🆔 ORCID (0000-0003-3735-178X)</a>
-  <a class="mma-btn" href="https://www.linkedin.com/in/mohseniaref/">🔗 LinkedIn</a>
-  <a class="mma-btn" href="https://bsky.app/profile/mohseniaref.bsky.social">🦋 Bluesky</a>
-  <a class="mma-btn" href="https://x.com/mohseniaref">𝕏 X / Twitter</a>
+ <a class="mma-btn" href="https://github.com/mohseniaref">💻 GitHub (@mohseniaref)</a>
+ <a class="mma-btn" href="https://scholar.google.com.tr/citations?user=9_00Dy8AAAAJ&hl=en">🎓 Google Scholar</a>
+ <a class="mma-btn" href="https://orcid.org/0000-0003-3735-178X">🆔 ORCID (0000-0003-3735-178X)</a>
+ <a class="mma-btn" href="https://www.linkedin.com/in/mohseniaref/">🔗 LinkedIn</a>
+ <a class="mma-btn" href="https://bsky.app/profile/mohseniaref.bsky.social">🦋 Bluesky</a>
+ <a class="mma-btn" href="https://x.com/mohseniaref">𝕏 X / Twitter</a>
 </div>
+```
 
 ---
 
 ## Collaboration & Consulting Themes
 
+```{=html}
 <div class="mma-grid-2">
-  <div class="mma-card">
-    <div>
-      <span class="mma-badge">Scientific Collaboration</span>
-      <h3>Joint Research &amp; Open Science</h3>
-      <ul>
-        <li>Sentinel-1, NISAR L-band, and ALOS-2 deformation studies (landslides, earthquakes, subsidence)</li>
-        <li>Tropospheric &amp; ionospheric error mitigation in complex topography</li>
-        <li>Open-source contributions around <a href="https://github.com/mohseniaref/NavaSAR">NavaSAR</a>, <a href="https://github.com/mohseniaref/Parvaneh">Parvaneh</a>, <a href="https://github.com/mohseniaref/Tanin">Tanin</a>, and <a href="https://gmt-farsi.github.io/">GMT-Farsi</a></li>
-      </ul>
-    </div>
-  </div>
+ <div class="mma-card">
+ <div>
+ <span class="mma-badge">Scientific Collaboration</span>
+ <h3>Joint Research &amp; Open Science</h3>
+ <ul>
+ <li>Sentinel-1, NISAR L-band, and ALOS-2 deformation studies (landslides, earthquakes, subsidence)</li>
+ <li>Tropospheric &amp; ionospheric error mitigation in complex topography</li>
+ <li>Open-source contributions around <a href="https://github.com/mohseniaref/NavaSAR">NavaSAR</a>, <a href="https://github.com/mohseniaref/Parvaneh">Parvaneh</a>, <a href="https://github.com/mohseniaref/Tanin">Tanin</a>, and <a href="https://gmt-farsi.github.io/">GMT-Farsi</a></li>
+ </ul>
+ </div>
+ </div>
 
-  <div class="mma-card">
-    <div>
-      <span class="mma-badge">R&amp;D &amp; Advisory</span>
-      <h3>Roles &amp; Technical Consulting</h3>
-      <ul>
-        <li>Automated InSAR time-series and HPC/cloud SAR pipeline architecture</li>
-        <li>Geospatial data engineering, validation, and ML/entity-resolution workflows</li>
-        <li>Technical workshops on SAR interferometry, PyGMT/GMT 6, and scientific Python</li>
-      </ul>
-    </div>
-  </div>
+ <div class="mma-card">
+ <div>
+ <span class="mma-badge">R&amp;D &amp; Advisory</span>
+ <h3>Roles &amp; Technical Consulting</h3>
+ <ul>
+ <li>Automated InSAR time-series and HPC/cloud SAR pipeline architecture</li>
+ <li>Geospatial data engineering, validation, and ML/entity-resolution workflows</li>
+ <li>Technical workshops on SAR interferometry, PyGMT/GMT 6, and scientific Python</li>
+ </ul>
+ </div>
+ </div>
 </div>
+```

@@ -3,170 +3,178 @@ title: "Publications & Open Datasets"
 subtitle: "Peer-reviewed journal articles, open geodetic datasets, and international conference contributions"
 ---
 
+```{=html}
 <div style="display:flex; flex-wrap:wrap; gap:0.6rem; margin-bottom:1.5rem;">
-  <a class="mma-btn mma-btn-primary" href="https://scholar.google.com.tr/citations?user=9_00Dy8AAAAJ&hl=en">🎓 Google Scholar Profile</a>
-  <a class="mma-btn" href="https://orcid.org/0000-0003-3735-178X">🆔 ORCID: 0000-0003-3735-178X</a>
+ <a class="mma-btn mma-btn-primary" href="https://scholar.google.com.tr/citations?user=9_00Dy8AAAAJ&hl=en">🎓 Google Scholar Profile</a>
+ <a class="mma-btn" href="https://orcid.org/0000-0003-3735-178X">🆔 ORCID: 0000-0003-3735-178X</a>
 </div>
+```
 
 ---
 
 ## Peer-Reviewed Journal Articles & Archival Proceedings
 
+```{=html}
 <div class="pub-list">
-  <div class="pub-item">
-    <div class="pub-meta">
-      <span class="mma-badge">Seismica</span>
-      <span class="pub-year">2023</span>
-    </div>
-    <div class="pub-title">The July–December 2022 earthquake sequence in the southeastern Fars arc of Zagros mountains, Iran</div>
-    <div class="pub-authors">M. Metz, B. Maleki Asayesh, <strong>M. Mohseni Aref</strong>, et al.</div>
-    <div class="pub-venue">Seismica, vol. 2, no. 2, Oct. 2023</div>
-    <a class="doi-pill" href="https://doi.org/10.26443/seismica.v2i2.953">DOI: 10.26443/seismica.v2i2.953</a>
-  </div>
+ <div class="pub-item">
+ <div class="pub-meta">
+ <span class="mma-badge">Seismica</span>
+ <span class="pub-year">2023</span>
+ </div>
+ <div class="pub-title">The July–December 2022 earthquake sequence in the southeastern Fars arc of Zagros mountains, Iran</div>
+ <div class="pub-authors">M. Metz, B. Maleki Asayesh, <strong>M. Mohseni Aref</strong>, et al.</div>
+ <div class="pub-venue">Seismica, vol. 2, no. 2, Oct. 2023</div>
+ <a class="doi-pill" href="https://doi.org/10.26443/seismica.v2i2.953">DOI: 10.26443/seismica.v2i2.953</a>
+ </div>
 
-  <div class="pub-item">
-    <div class="pub-meta">
-      <span class="mma-badge">Geodesy and Geodynamics</span>
-      <span class="pub-year">2020</span>
-    </div>
-    <div class="pub-title">Determination of Istanbul geoid using GNSS/levelling and valley cross levelling data</div>
-    <div class="pub-authors">M. Albayrak, M.T. Özlüdemir, <strong>M.M. Aref</strong>, and K. Halicioglu</div>
-    <div class="pub-venue">Geodesy and Geodynamics, vol. 11, 2020</div>
-  </div>
+ <div class="pub-item">
+ <div class="pub-meta">
+ <span class="mma-badge">Geodesy and Geodynamics</span>
+ <span class="pub-year">2020</span>
+ </div>
+ <div class="pub-title">Determination of Istanbul geoid using GNSS/levelling and valley cross levelling data</div>
+ <div class="pub-authors">M. Albayrak, M.T. Özlüdemir, <strong>M.M. Aref</strong>, and K. Halicioglu</div>
+ <div class="pub-venue">Geodesy and Geodynamics, vol. 11, 2020</div>
+ </div>
 
-  <div class="pub-item">
-    <div class="pub-meta">
-      <span class="mma-badge">Boletim de Ciências Geodésicas</span>
-      <span class="pub-year">2020</span>
-    </div>
-    <div class="pub-title">The use of the automated digital zenith camera system in Istanbul for the determination of astrogeodetic vertical deflection</div>
-    <div class="pub-authors">M. Albayrak, K. Halicioğlu, M.T. Özlüdemir, B. Başoğlu, R. Deniz, A.R.B. Tyler, and <strong>M.M. Aref</strong></div>
-    <div class="pub-venue">Boletim de Ciências Geodésicas, vol. 25, no. 4, 2020</div>
-  </div>
+ <div class="pub-item">
+ <div class="pub-meta">
+ <span class="mma-badge">Boletim de Ciências Geodésicas</span>
+ <span class="pub-year">2020</span>
+ </div>
+ <div class="pub-title">The use of the automated digital zenith camera system in Istanbul for the determination of astrogeodetic vertical deflection</div>
+ <div class="pub-authors">M. Albayrak, K. Halicioğlu, M.T. Özlüdemir, B. Başoğlu, R. Deniz, A.R.B. Tyler, and <strong>M.M. Aref</strong></div>
+ <div class="pub-venue">Boletim de Ciências Geodésicas, vol. 25, no. 4, 2020</div>
+ </div>
 
-  <div class="pub-item">
-    <div class="pub-meta">
-      <span class="mma-badge">ISPRS Archives</span>
-      <span class="pub-year">2015</span>
-    </div>
-    <div class="pub-title">Automatic Ship Detection in Single-Pol SAR Images Using Texture Feature in Artificial Neural Networks</div>
-    <div class="pub-authors">E. Khesali, H. Enayati, M. Modiri, and <strong>M. Mohseni Aref</strong></div>
-    <div class="pub-venue">Int. Arch. Photogramm. Remote Sens. Spat. Inf. Sci., vol. XL-1-W5, pp. 395–399, Dec. 2015</div>
-  </div>
+ <div class="pub-item">
+ <div class="pub-meta">
+ <span class="mma-badge">ISPRS Archives</span>
+ <span class="pub-year">2015</span>
+ </div>
+ <div class="pub-title">Automatic Ship Detection in Single-Pol SAR Images Using Texture Feature in Artificial Neural Networks</div>
+ <div class="pub-authors">E. Khesali, H. Enayati, M. Modiri, and <strong>M. Mohseni Aref</strong></div>
+ <div class="pub-venue">Int. Arch. Photogramm. Remote Sens. Spat. Inf. Sci., vol. XL-1-W5, pp. 395–399, Dec. 2015</div>
+ </div>
 
-  <div class="pub-item">
-    <div class="pub-meta">
-      <span class="mma-badge">ISPRS Archives</span>
-      <span class="pub-year">2015</span>
-    </div>
-    <div class="pub-title">Multi-Band InSAR Analysis of Subsidence Development Based on the Long-Period Time Series</div>
-    <div class="pub-authors">F. Çomut, A. Üstün, M. Lazecký, and <strong>M. Mohseni Aref</strong></div>
-    <div class="pub-venue">Int. Arch. Photogramm. Remote Sens. Spat. Inf. Sci., vol. XL-1-W5, pp. 115–121, Dec. 2015</div>
-  </div>
+ <div class="pub-item">
+ <div class="pub-meta">
+ <span class="mma-badge">ISPRS Archives</span>
+ <span class="pub-year">2015</span>
+ </div>
+ <div class="pub-title">Multi-Band InSAR Analysis of Subsidence Development Based on the Long-Period Time Series</div>
+ <div class="pub-authors">F. Çomut, A. Üstün, M. Lazecký, and <strong>M. Mohseni Aref</strong></div>
+ <div class="pub-venue">Int. Arch. Photogramm. Remote Sens. Spat. Inf. Sci., vol. XL-1-W5, pp. 115–121, Dec. 2015</div>
+ </div>
 </div>
+```
 
 ---
 
 ## Open Scientific Datasets
 
+```{=html}
 <div class="pub-list">
-  <div class="pub-item pub-dataset">
-    <div class="pub-meta">
-      <span class="mma-badge mma-badge-indigo">Zenodo · CC-BY-4.0</span>
-      <span class="pub-year">2026</span>
-    </div>
-    <div class="pub-title">NISAR L-Band 4-Product Coseismic Geodetic Suite for the 22 October 2026 Mw 7.0 Nagqu, Tibet Earthquake (InSAR, Unwrapping-Free Complex Phase Gradients, K=4 Circular-MLE MAI, and Azimuth Offsets)</div>
-    <div class="pub-authors"><strong>M. Mohseni Aref</strong></div>
-    <div class="pub-venue">Zenodo Open Repository (GeoTIFFs, HDF5 cubes, and validation benchmarks against NASA/JPL GUNW &amp; GOFF)</div>
-    <a class="doi-pill" href="https://doi.org/10.5281/zenodo.25703972">DOI: 10.5281/zenodo.25703972</a>
-  </div>
+ <div class="pub-item pub-dataset">
+ <div class="pub-meta">
+ <span class="mma-badge mma-badge-indigo">Zenodo · CC-BY-4.0</span>
+ <span class="pub-year">2026</span>
+ </div>
+ <div class="pub-title">NISAR L-Band 4-Product Coseismic Geodetic Suite for the 22 October 2026 Mw 7.0 Nagqu, Tibet Earthquake (InSAR, Unwrapping-Free Complex Phase Gradients, K=4 Circular-MLE MAI, and Azimuth Offsets)</div>
+ <div class="pub-authors"><strong>M. Mohseni Aref</strong></div>
+ <div class="pub-venue">Zenodo Open Repository (GeoTIFFs, HDF5 cubes, and validation benchmarks against NASA/JPL GUNW &amp; GOFF)</div>
+ <a class="doi-pill" href="https://doi.org/10.5281/zenodo.25703972">DOI: 10.5281/zenodo.25703972</a>
+ </div>
 </div>
+```
 
 ---
 
 ## Conference Contributions & Workshop Proceedings (2011–2026)
 
+```{=html}
 <div class="pub-list">
-  <div class="pub-item pub-conf">
-    <div class="pub-meta"><span class="mma-badge">ESA FRINGE</span><span class="pub-year">2026</span></div>
-    <div class="pub-title">Evaluation of Tropospheric Delay Correction Methods for InSAR Time-Series Analysis in the Southern Central Andes</div>
-    <div class="pub-authors"><strong>M. Mohseni Aref</strong> and B. Bookhagen · <span class="pub-venue">ESA FRINGE 2026 Workshop, Kraków, Poland</span></div>
-  </div>
+ <div class="pub-item pub-conf">
+ <div class="pub-meta"><span class="mma-badge">ESA FRINGE</span><span class="pub-year">2026</span></div>
+ <div class="pub-title">Evaluation of Tropospheric Delay Correction Methods for InSAR Time-Series Analysis in the Southern Central Andes</div>
+ <div class="pub-authors"><strong>M. Mohseni Aref</strong> and B. Bookhagen · <span class="pub-venue">ESA FRINGE 2026 Workshop, Kraków, Poland</span></div>
+ </div>
 
-  <div class="pub-item pub-conf">
-    <div class="pub-meta"><span class="mma-badge">IAG ICCC</span><span class="pub-year">2025</span></div>
-    <div class="pub-title">Groundwater depletion and land subsidence in the Minab Coastal Plain: Insights from InSAR time-series and aquifer modelling</div>
-    <div class="pub-authors"><strong>M. Mohseni Aref</strong> and H. Kamali · <span class="pub-venue">3rd ICCC Workshop: Geodesy for Climate Research, IAG</span></div>
-  </div>
+ <div class="pub-item pub-conf">
+ <div class="pub-meta"><span class="mma-badge">IAG ICCC</span><span class="pub-year">2025</span></div>
+ <div class="pub-title">Groundwater depletion and land subsidence in the Minab Coastal Plain: Insights from InSAR time-series and aquifer modelling</div>
+ <div class="pub-authors"><strong>M. Mohseni Aref</strong> and H. Kamali · <span class="pub-venue">3rd ICCC Workshop: Geodesy for Climate Research, IAG</span></div>
+ </div>
 
-  <div class="pub-item pub-conf">
-    <div class="pub-meta"><span class="mma-badge">EGU</span><span class="pub-year">2024</span></div>
-    <div class="pub-title">Impact of Tropospheric Delay Correction on the Quality of Landslide Mapping in the Southern Central Andes, Northwestern Argentina</div>
-    <div class="pub-authors"><strong>M. Mohseni Aref</strong>, B. Bookhagen, and M.R. Strecker · <span class="pub-venue">EGU General Assembly 2024, Vienna, Austria</span></div>
-    <a class="doi-pill" href="https://doi.org/10.5194/egusphere-egu24-12522">DOI: 10.5194/egusphere-egu24-12522</a>
-  </div>
+ <div class="pub-item pub-conf">
+ <div class="pub-meta"><span class="mma-badge">EGU</span><span class="pub-year">2024</span></div>
+ <div class="pub-title">Impact of Tropospheric Delay Correction on the Quality of Landslide Mapping in the Southern Central Andes, Northwestern Argentina</div>
+ <div class="pub-authors"><strong>M. Mohseni Aref</strong>, B. Bookhagen, and M.R. Strecker · <span class="pub-venue">EGU General Assembly 2024, Vienna, Austria</span></div>
+ <a class="doi-pill" href="https://doi.org/10.5194/egusphere-egu24-12522">DOI: 10.5194/egusphere-egu24-12522</a>
+ </div>
 
-  <div class="pub-item pub-conf">
-    <div class="pub-meta"><span class="mma-badge">EGU</span><span class="pub-year">2023</span></div>
-    <div class="pub-title">Using InSAR time series to characterize landslide deformation dynamics in the south-central Andes</div>
-    <div class="pub-authors"><strong>M. Mohseni Aref</strong>, B. Bookhagen, and M.R. Strecker · <span class="pub-venue">EGU General Assembly 2023, Vienna, Austria</span></div>
-    <a class="doi-pill" href="https://doi.org/10.5194/egusphere-egu23-11528">DOI: 10.5194/egusphere-egu23-11528</a>
-  </div>
+ <div class="pub-item pub-conf">
+ <div class="pub-meta"><span class="mma-badge">EGU</span><span class="pub-year">2023</span></div>
+ <div class="pub-title">Using InSAR time series to characterize landslide deformation dynamics in the south-central Andes</div>
+ <div class="pub-authors"><strong>M. Mohseni Aref</strong>, B. Bookhagen, and M.R. Strecker · <span class="pub-venue">EGU General Assembly 2023, Vienna, Austria</span></div>
+ <a class="doi-pill" href="https://doi.org/10.5194/egusphere-egu23-11528">DOI: 10.5194/egusphere-egu23-11528</a>
+ </div>
 
-  <div class="pub-item pub-conf">
-    <div class="pub-meta"><span class="mma-badge">EGU</span><span class="pub-year">2022</span></div>
-    <div class="pub-title">Kinematics Characterization of Slow-Moving Landslide using InSAR Time Series Analysis in the South-Central Andes of NW Argentina</div>
-    <div class="pub-authors"><strong>M. Mohseni Aref</strong>, B. Bookhagen, and M.R. Strecker · <span class="pub-venue">EGU General Assembly 2022, Vienna, Austria</span></div>
-    <a class="doi-pill" href="https://doi.org/10.5194/egusphere-egu22-10716">DOI: 10.5194/egusphere-egu22-10716</a>
-  </div>
+ <div class="pub-item pub-conf">
+ <div class="pub-meta"><span class="mma-badge">EGU</span><span class="pub-year">2022</span></div>
+ <div class="pub-title">Kinematics Characterization of Slow-Moving Landslide using InSAR Time Series Analysis in the South-Central Andes of NW Argentina</div>
+ <div class="pub-authors"><strong>M. Mohseni Aref</strong>, B. Bookhagen, and M.R. Strecker · <span class="pub-venue">EGU General Assembly 2022, Vienna, Austria</span></div>
+ <a class="doi-pill" href="https://doi.org/10.5194/egusphere-egu22-10716">DOI: 10.5194/egusphere-egu22-10716</a>
+ </div>
 
-  <div class="pub-item pub-conf">
-    <div class="pub-meta"><span class="mma-badge">SAR Interferometry</span><span class="pub-year">2021</span></div>
-    <div class="pub-title">Interpretation of Mw 6.8 Elazığ Earthquake (24.01.2020) Crisis Management System in terms of Satellite-Borne Radar Interferometry Observations</div>
-    <div class="pub-authors">F.C. Çomut and <strong>M. Mohseni Aref</strong> · <span class="pub-venue">Advances in the Science and Applications of SAR Interferometry, May–Jun 2021</span></div>
-  </div>
+ <div class="pub-item pub-conf">
+ <div class="pub-meta"><span class="mma-badge">SAR Interferometry</span><span class="pub-year">2021</span></div>
+ <div class="pub-title">Interpretation of Mw 6.8 Elazığ Earthquake (24.01.2020) Crisis Management System in terms of Satellite-Borne Radar Interferometry Observations</div>
+ <div class="pub-authors">F.C. Çomut and <strong>M. Mohseni Aref</strong> · <span class="pub-venue">Advances in the Science and Applications of SAR Interferometry, May–Jun 2021</span></div>
+ </div>
 
-  <div class="pub-item pub-conf">
-    <div class="pub-meta"><span class="mma-badge">EGU</span><span class="pub-year">2021</span></div>
-    <div class="pub-title">Evolution of Large Bedrock Landslides in the South-Central Andes of NW Argentina</div>
-    <div class="pub-authors"><strong>M. Mohseni Aref</strong>, B. Bookhagen, and M.R. Strecker · <span class="pub-venue">EGU General Assembly 2021</span></div>
-    <a class="doi-pill" href="https://doi.org/10.5194/egusphere-egu21-14234">DOI: 10.5194/egusphere-egu21-14234</a>
-  </div>
+ <div class="pub-item pub-conf">
+ <div class="pub-meta"><span class="mma-badge">EGU</span><span class="pub-year">2021</span></div>
+ <div class="pub-title">Evolution of Large Bedrock Landslides in the South-Central Andes of NW Argentina</div>
+ <div class="pub-authors"><strong>M. Mohseni Aref</strong>, B. Bookhagen, and M.R. Strecker · <span class="pub-venue">EGU General Assembly 2021</span></div>
+ <a class="doi-pill" href="https://doi.org/10.5194/egusphere-egu21-14234">DOI: 10.5194/egusphere-egu21-14234</a>
+ </div>
 
-  <div class="pub-item pub-conf">
-    <div class="pub-meta"><span class="mma-badge">EGU</span><span class="pub-year">2020</span></div>
-    <div class="pub-title">Seasonal active landsliding and hillslope activity in the southern Central Andes of NW Argentina</div>
-    <div class="pub-authors"><strong>M. Mohseni Aref</strong>, B. Bookhagen, T. Smith, and M.R. Strecker · <span class="pub-venue">EGU General Assembly 2020</span></div>
-    <a class="doi-pill" href="https://doi.org/10.5194/egusphere-egu2020-19679">DOI: 10.5194/egusphere-egu2020-19679</a>
-  </div>
+ <div class="pub-item pub-conf">
+ <div class="pub-meta"><span class="mma-badge">EGU</span><span class="pub-year">2020</span></div>
+ <div class="pub-title">Seasonal active landsliding and hillslope activity in the southern Central Andes of NW Argentina</div>
+ <div class="pub-authors"><strong>M. Mohseni Aref</strong>, B. Bookhagen, T. Smith, and M.R. Strecker · <span class="pub-venue">EGU General Assembly 2020</span></div>
+ <a class="doi-pill" href="https://doi.org/10.5194/egusphere-egu2020-19679">DOI: 10.5194/egusphere-egu2020-19679</a>
+ </div>
 
-  <div class="pub-item pub-conf">
-    <div class="pub-meta"><span class="mma-badge">EGU</span><span class="pub-year">2019</span></div>
-    <div class="pub-title">Geodetic Observation and Analysis of Land Deformation in Northwest of Iran</div>
-    <div class="pub-authors"><strong>M. Mohseni Aref</strong> and E. Tari · <span class="pub-venue">EGU General Assembly Conference Abstracts, vol. 21, 2019</span></div>
-  </div>
+ <div class="pub-item pub-conf">
+ <div class="pub-meta"><span class="mma-badge">EGU</span><span class="pub-year">2019</span></div>
+ <div class="pub-title">Geodetic Observation and Analysis of Land Deformation in Northwest of Iran</div>
+ <div class="pub-authors"><strong>M. Mohseni Aref</strong> and E. Tari · <span class="pub-venue">EGU General Assembly Conference Abstracts, vol. 21, 2019</span></div>
+ </div>
 
-  <div class="pub-item pub-conf">
-    <div class="pub-meta"><span class="mma-badge">Symposium</span><span class="pub-year">2018</span></div>
-    <div class="pub-title">Implementation of satellite SAR interferometry for digitalization of landslide-based disaster-prone areas: A pilot study of Denizli District</div>
-    <div class="pub-authors">F.C. Çomut and <strong>M. Mohseni Aref</strong> · <span class="pub-venue">2nd National Landslide Symposium, 2018</span></div>
-  </div>
+ <div class="pub-item pub-conf">
+ <div class="pub-meta"><span class="mma-badge">Symposium</span><span class="pub-year">2018</span></div>
+ <div class="pub-title">Implementation of satellite SAR interferometry for digitalization of landslide-based disaster-prone areas: A pilot study of Denizli District</div>
+ <div class="pub-authors">F.C. Çomut and <strong>M. Mohseni Aref</strong> · <span class="pub-venue">2nd National Landslide Symposium, 2018</span></div>
+ </div>
 
-  <div class="pub-item pub-conf">
-    <div class="pub-meta"><span class="mma-badge">EGU</span><span class="pub-year">2016</span></div>
-    <div class="pub-title">Interseismic accumulation across the Khoy fault from InSAR measurement</div>
-    <div class="pub-authors"><strong>M. Mohseni Aref</strong>, Z. Çakır, and S. Karimzadeh · <span class="pub-venue">EGU General Assembly Conference Abstracts, vol. 18, p. 828, 2016</span></div>
-  </div>
+ <div class="pub-item pub-conf">
+ <div class="pub-meta"><span class="mma-badge">EGU</span><span class="pub-year">2016</span></div>
+ <div class="pub-title">Interseismic accumulation across the Khoy fault from InSAR measurement</div>
+ <div class="pub-authors"><strong>M. Mohseni Aref</strong>, Z. Çakır, and S. Karimzadeh · <span class="pub-venue">EGU General Assembly Conference Abstracts, vol. 18, p. 828, 2016</span></div>
+ </div>
 
-  <div class="pub-item pub-conf">
-    <div class="pub-meta"><span class="mma-badge">AGU Fall Meeting</span><span class="pub-year">2015</span></div>
-    <div class="pub-title">Monitoring of Three Case Studies of Creeping Landslides in Ecuador Using L-band SAR Interferometry (InSAR)</div>
-    <div class="pub-authors">T. Torres and <strong>M. Mohseni Aref</strong> · <span class="pub-venue">AGU Fall Meeting, San Francisco, CA, 2015</span></div>
-  </div>
+ <div class="pub-item pub-conf">
+ <div class="pub-meta"><span class="mma-badge">AGU Fall Meeting</span><span class="pub-year">2015</span></div>
+ <div class="pub-title">Monitoring of Three Case Studies of Creeping Landslides in Ecuador Using L-band SAR Interferometry (InSAR)</div>
+ <div class="pub-authors">T. Torres and <strong>M. Mohseni Aref</strong> · <span class="pub-venue">AGU Fall Meeting, San Francisco, CA, 2015</span></div>
+ </div>
 
-  <div class="pub-item pub-conf">
-    <div class="pub-meta"><span class="mma-badge">ESA FRINGE</span><span class="pub-year">2011</span></div>
-    <div class="pub-title">InSAR time series analysis of land deformation: northwest of Iran</div>
-    <div class="pub-authors"><strong>M. Mohseni Aref</strong> and M. Motagh · <span class="pub-venue">Advances in the Science and Applications of SAR Interferometry (FRINGE), Frascati (Rome), Italy, Sep. 2011</span></div>
-  </div>
+ <div class="pub-item pub-conf">
+ <div class="pub-meta"><span class="mma-badge">ESA FRINGE</span><span class="pub-year">2011</span></div>
+ <div class="pub-title">InSAR time series analysis of land deformation: northwest of Iran</div>
+ <div class="pub-authors"><strong>M. Mohseni Aref</strong> and M. Motagh · <span class="pub-venue">Advances in the Science and Applications of SAR Interferometry (FRINGE), Frascati (Rome), Italy, Sep. 2011</span></div>
+ </div>
 </div>
+```

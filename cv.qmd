@@ -3,71 +3,77 @@ title: "Curriculum Vitae"
 subtitle: "Mohammad Mohseni Aref — Remote Sensing, Radar Geodesy & Geospatial Data Science"
 ---
 
+```{=html}
 <div class="cv-banner">
-  <div>
-    <div style="font-weight:700; font-size:1.15rem; color:var(--mma-heading);">Mohammad Mohseni Aref</div>
-    <div style="font-size:0.92rem; color:var(--mma-muted);">Institute of Geosciences, University of Potsdam · Berlin / Potsdam, Germany</div>
-    <div style="font-size:0.85rem; margin-top:0.35rem;">
-      <a href="mailto:mohseniaref@uni-potsdam.de">mohseniaref@uni-potsdam.de</a> ·
-      <a href="https://orcid.org/0000-0003-3735-178X">ORCID: 0000-0003-3735-178X</a> ·
-      <a href="https://github.com/mohseniaref">github.com/mohseniaref</a> ·
-      <a href="https://scholar.google.com.tr/citations?user=9_00Dy8AAAAJ&hl=en">Google Scholar</a>
-    </div>
-  </div>
-  <div class="no-print">
-    <button class="mma-btn mma-btn-primary" onclick="window.print()">🖨️ Print / Save as PDF</button>
-  </div>
+ <div>
+ <div style="font-weight:700; font-size:1.15rem; color:var(--mma-heading);">Mohammad Mohseni Aref</div>
+ <div style="font-size:0.92rem; color:var(--mma-muted);">Institute of Geosciences, University of Potsdam · Berlin / Potsdam, Germany</div>
+ <div style="font-size:0.85rem; margin-top:0.35rem;">
+ <a href="mailto:mohseniaref@uni-potsdam.de">mohseniaref@uni-potsdam.de</a> ·
+ <a href="https://orcid.org/0000-0003-3735-178X">ORCID: 0000-0003-3735-178X</a> ·
+ <a href="https://github.com/mohseniaref">github.com/mohseniaref</a> ·
+ <a href="https://scholar.google.com.tr/citations?user=9_00Dy8AAAAJ&hl=en">Google Scholar</a>
+ </div>
+ </div>
+ <div class="no-print">
+ <button class="mma-btn mma-btn-primary" onclick="window.print()">🖨️ Print / Save as PDF</button>
+ </div>
 </div>
+```
 
 ## Education
 
+```{=html}
 <div class="mma-timeline">
-  <div class="mma-timeline-item">
-    <span class="mma-timeline-date">2020 – 2026</span>
-    <strong>Ph.D. Candidate in Remote Sensing</strong> — <em>Institute of Geosciences, University of Potsdam, Germany</em><br>
-    Dissertation: <em>Landslide Dynamics and Tropospheric Delay Mitigation in the Southern Central Andes</em><br>
-    Supervisor: Prof. Dr. Bodo Bookhagen
-  </div>
-  <div class="mma-timeline-item">
-    <span class="mma-timeline-date">2011</span>
-    <strong>M.Sc. in Water Resources Engineering</strong> — <em>Azad University, Shiraz, Iran</em>
-  </div>
-  <div class="mma-timeline-item">
-    <span class="mma-timeline-date">2007</span>
-    <strong>B.Sc. in Water Engineering</strong> — <em>Shahid Bahonar University of Kerman, Iran</em>
-  </div>
+ <div class="mma-timeline-item">
+ <span class="mma-timeline-date">2020 – 2026</span>
+ <strong>Ph.D. Candidate in Remote Sensing</strong> — <em>Institute of Geosciences, University of Potsdam, Germany</em><br>
+ Dissertation: <em>Landslide Dynamics and Tropospheric Delay Mitigation in the Southern Central Andes</em><br>
+ Supervisor: Prof. Dr. Bodo Bookhagen
+ </div>
+ <div class="mma-timeline-item">
+ <span class="mma-timeline-date">2011</span>
+ <strong>M.Sc. in Water Resources Engineering</strong> — <em>Azad University, Shiraz, Iran</em>
+ </div>
+ <div class="mma-timeline-item">
+ <span class="mma-timeline-date">2007</span>
+ <strong>B.Sc. in Water Engineering</strong> — <em>Shahid Bahonar University of Kerman, Iran</em>
+ </div>
 </div>
+```
 
 ---
 
 ## Research & Industry Experience
 
+```{=html}
 <div class="mma-timeline">
-  <div class="mma-timeline-item">
-    <span class="mma-timeline-date">2020 – 2026</span>
-    <strong>Doctoral Researcher &amp; Student Research Assistant</strong> — <em>University of Potsdam, Germany</em><br>
-    Designed HPC/SLURM multi-temporal InSAR workflows (Sentinel-1, ALOS-2, NISAR L-band), benchmarked empirical and weather-model tropospheric corrections (ERA5, MERRA-2), and integrated InSAR, GNSS, and LiDAR datasets for landslide and tectonic deformation analysis.
-  </div>
-  <div class="mma-timeline-item">
-    <span class="mma-timeline-date">Apr 2025 – Aug 2025</span>
-    <strong>Data Science Analytics (Working Student)</strong> — <em>Statista Strategy, Berlin, Germany</em><br>
-    Engineered automated Python data-quality control pipelines, schema/encoding validators, TF-IDF &amp; fuzzy entity-resolution CLI tools, and reproducible run-reporting systems.
-  </div>
-  <div class="mma-timeline-item">
-    <span class="mma-timeline-date">2020</span>
-    <strong>Scientific Researcher</strong> — <em>EFTAS Remote Sensing Technology, Münster, Germany</em><br>
-    Applied satellite SAR interferometry for ground-deformation and environmental monitoring projects.
-  </div>
-  <div class="mma-timeline-item">
-    <span class="mma-timeline-date">2018 – 2019</span>
-    <strong>Visiting Researcher</strong> — <em>Institute of Geosciences, University of Potsdam, Germany</em>
-  </div>
-  <div class="mma-timeline-item">
-    <span class="mma-timeline-date">2015 – 2018</span>
-    <strong>Geospatial Research Assistant</strong> — <em>Istanbul Technical University (ITU), Turkey</em><br>
-    Conducted InSAR fault-zone deformation studies in NW Iran and eastern Anatolia, and contributed to GNSS/levelling and digital zenith camera astrogeodetic geoid campaigns in Istanbul.
-  </div>
+ <div class="mma-timeline-item">
+ <span class="mma-timeline-date">2020 – 2026</span>
+ <strong>Doctoral Researcher &amp; Student Research Assistant</strong> — <em>University of Potsdam, Germany</em><br>
+ Designed HPC/SLURM multi-temporal InSAR workflows (Sentinel-1, ALOS-2, NISAR L-band), benchmarked empirical and weather-model tropospheric corrections (ERA5, MERRA-2), and integrated InSAR, GNSS, and LiDAR datasets for landslide and tectonic deformation analysis.
+ </div>
+ <div class="mma-timeline-item">
+ <span class="mma-timeline-date">Apr 2025 – Aug 2025</span>
+ <strong>Data Science Analytics (Working Student)</strong> — <em>Statista Strategy, Berlin, Germany</em><br>
+ Engineered automated Python data-quality control pipelines, schema/encoding validators, TF-IDF &amp; fuzzy entity-resolution CLI tools, and reproducible run-reporting systems.
+ </div>
+ <div class="mma-timeline-item">
+ <span class="mma-timeline-date">2020</span>
+ <strong>Scientific Researcher</strong> — <em>EFTAS Remote Sensing Technology, Münster, Germany</em><br>
+ Applied satellite SAR interferometry for ground-deformation and environmental monitoring projects.
+ </div>
+ <div class="mma-timeline-item">
+ <span class="mma-timeline-date">2018 – 2019</span>
+ <strong>Visiting Researcher</strong> — <em>Institute of Geosciences, University of Potsdam, Germany</em>
+ </div>
+ <div class="mma-timeline-item">
+ <span class="mma-timeline-date">2015 – 2018</span>
+ <strong>Geospatial Research Assistant</strong> — <em>Istanbul Technical University (ITU), Turkey</em><br>
+ Conducted InSAR fault-zone deformation studies in NW Iran and eastern Anatolia, and contributed to GNSS/levelling and digital zenith camera astrogeodetic geoid campaigns in Istanbul.
+ </div>
 </div>
+```
 
 ---
 
