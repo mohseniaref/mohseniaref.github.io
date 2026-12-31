@@ -1,114 +1,84 @@
 ---
 title: "Research"
+subtitle: "Spaceborne radar geodesy, atmospheric physics, and surface deformation dynamics"
 ---
 
-## Overview
+## Research Vision
 
-My research focuses on **InSAR time-series analysis** and **satellite-based deformation monitoring** to investigate geophysical and environmental processes. I specialize in extracting meaningful signals from large, noisy radar and optical datasets to study landslides, land subsidence, earthquakes, and volcanic activity.
-
----
-
-## Ph.D. Research: Landslide Dynamics in the Central Andes
-
-As a Ph.D. candidate at the **University of Potsdam** (expected 2026), I investigate slow-moving landslides and hillslope processes in the south-central Andes of northwestern Argentina using advanced InSAR techniques.
-
-### Key Research Areas:
-
-#### 1. **InSAR Time-Series Analysis for Landslide Monitoring**
-- Developed scalable Python workflows for processing multi-temporal SAR data (Sentinel-1, ALOS-2) using ISCE, MintPy, and MiaplPy
-- Implemented phase-linking strategies to enhance deformation signal quality in challenging terrain
-- Applied spatial statistics and clustering methods to identify and classify deformation regimes
-- Generated high-resolution ground-deformation maps for GIS-based environmental analysis
-
-#### 2. **Tropospheric Delay Correction**
-- Compared statistical and physics-based ray-tracing approaches for atmospheric correction
-- Integrated global weather models (ERA5, MERRA-2) to mitigate tropospheric noise
-- Significantly improved InSAR time-series reliability through advanced correction methods
-- Presented findings at FRINGE 2026 and EGU conferences
-
-#### 3. **Multi-Source Geodetic Integration**
-- Combined InSAR, GNSS, and LiDAR datasets for comprehensive deformation analysis
-- Supported earthquake and volcanic deformation inversion workflows
-- Processed large SAR and optical satellite datasets using HPC (SLURM) parallel computing
+My research advances **quantitative spaceborne radar geodesy** to measure how Earth's crust and hillslopes deform across timescales from seconds (coseismic rupture) to decades (slow bedrock landslides and aquifer compaction). A central theme of my work is **separating genuine geophysical signal from propagation and Estimator artifacts**—whether stratified tropospheric delays in 4-km Andean relief, $2\pi$ phase-unwrapping ambiguities near fault ruptures, or closure-phase biases from soil-moisture transients.
 
 ---
 
-## Current Research Projects
+## Core Research Themes
 
-### Groundwater Depletion and Land Subsidence
-Investigating subsidence in the Minab Coastal Plain (Iran) by integrating InSAR time-series with aquifer modeling to understand groundwater extraction impacts.
+<div class="mma-grid-2">
+  <div class="mma-card">
+    <div>
+      <span class="mma-badge">Ph.D. Dissertation · University of Potsdam</span>
+      <h3>1. Slow-Moving Landslide Dynamics in the Central Andes</h3>
+      <p>Investigating deep-seated and slow-moving bedrock landslides across northwestern Argentina (2014–2026) using multi-temporal Sentinel-1 and ALOS-2 InSAR stacks.</p>
+      <ul>
+        <li>Covariance-aware phase linking (MiaplPy / MintPy) to boost coherent pixel density on steep, arid-to-semi-arid Andean hillslopes.</li>
+        <li>2D/3D velocity decomposition and spatial clustering to classify active kinematic domains.</li>
+        <li>Linking seasonal acceleration pulses to precipitation, snowmelt, and hydrometeorological forcing.</li>
+      </ul>
+    </div>
+  </div>
 
-### Earthquake Sequence Analysis
-Contributing to multi-sensor geodetic analysis of the 2022 earthquake sequence in the Zagros mountains, Iran (published in *Seismica*, 2023).
+  <div class="mma-card">
+    <div>
+      <span class="mma-badge">Atmospheric Mitigation · FRINGE 2026 &amp; EGU</span>
+      <h3>2. Tropospheric Delay Correction in High-Relief Terrain</h3>
+      <p>Topography-correlated tropospheric delays often mimic or mask millimeter-per-year hillslope creep in deep valleys and mountain fronts.</p>
+      <ul>
+        <li>Systematic evaluation of empirical phase-elevation models versus physics-based 3D ray-tracing and global weather reanalyses (ERA5, MERRA-2).</li>
+        <li>Engineering credential-free cloud weather-model access (Google Research ARCO-ERA5 Zarr backend for <code>PyAPS</code>) to eliminate CDS queue bottlenecks.</li>
+        <li>Quantifying uncertainty reduction across diverse hydroclimatic regimes.</li>
+      </ul>
+    </div>
+  </div>
 
-### Seasonal Landslide Activity
-Analyzing seasonal patterns in landslide kinematics and their relationship to precipitation and hydrological processes in the Andes.
+  <div class="mma-card">
+    <div>
+      <span class="mma-badge mma-badge-indigo">NISAR L-Band &amp; Sentinel-1</span>
+      <h3>3. Multi-Observable Earthquake Geodesy</h3>
+      <p>Resolving full 3D fault kinematics when conventional LOS InSAR suffers from near-fault decorrelation or north–south strike-slip blindness.</p>
+      <ul>
+        <li><strong>2026 Mw 7.0 Nagqu, Tibet (NISAR L-Band)</strong>: Integrated wrapped/unwrapped InSAR, unwrapping-free complex phase gradients, $K=4$ circular-MLE Multiple Aperture Interferometry (MAI), and subpixel offsets—cutting far-field azimuth noise by 16.3% and cross-validating against NASA/JPL <code>GUNW</code> &amp; <code>GOFF</code> (<a href="https://doi.org/10.5281/zenodo.25703972">Zenodo DOI</a>).</li>
+        <li><strong>2022 Zagros Sequence, Iran</strong>: Multi-sensor InSAR + seismological fault inversion in the southeastern Fars arc (published in <em>Seismica</em>, 2023).</li>
+      </ul>
+    </div>
+  </div>
 
----
-
-## Research Interests
-
-- **Microwave and Optical Remote Sensing**: SAR interferometry, optical offset tracking, spectral analysis
-- **Ground Deformation Monitoring**: Landslides, subsidence, tectonic motion, volcanic deformation
-- **Atmospheric Corrections**: Tropospheric and ionospheric delay mitigation for InSAR and GNSS
-- **Machine Learning in Geosciences**: Supervised and unsupervised learning for land cover classification and deformation pattern recognition
-- **Geospatial Data Science**: Large-scale processing pipelines, spatial statistics, GIS-based interpretation
-- **Hydrological Modeling**: Surface and subsurface water dynamics, GRACE data analysis
-
----
-
-## Methodological Expertise
-
-### InSAR Processing Toolchains
-ISCE, MintPy, MiaplPy, Dolphin, StaMPS, SARscape, SNAP, GMTSAR, TRAIN
-
-### Geospatial Analysis
-ArcGIS Pro, QGIS, ENVI, LAStools, MicMac, Ames Stereo Pipeline, PostgreSQL/PostGIS
-
-### Geodetic Tools
-GAMIT/GLOBK, GNSSRef, GNSS-IR techniques
-
-### Programming & Data Science
-Python (NumPy, pandas, GeoPandas, scikit-learn, xarray, Dask), MATLAB, R, Bash scripting
-
-### High-Performance Computing
-SLURM-based parallel workflows for multi-terabyte SAR/optical data processing
-
----
-
-## Selected Publications & Presentations
-
-**2026**
-- Mohseni Aref, M., Bookhagen, B. (2026). "Evaluation of Tropospheric Delay Correction Methods for InSAR Time-Series Analysis in the Southern Central Andes." *FRINGE 2026*, Kraków, Poland.
-
-**2025**
-- Mohseni Aref, M., Kamali, H. (2025). "Groundwater depletion and land subsidence in the Minab Coastal Plain: Insights from InSAR time-series and aquifer modeling." *3rd ICCC Workshop*, IAG.
-
-**2024**
-- Mohseni Aref, M., Bookhagen, B., Strecker, M.R. (2024). "Impact of Tropospheric Delay Correction on the Quality of Landslide Mapping in the Southern Central Andes, Northwestern Argentina." *EGU General Assembly*. [DOI: 10.5194/egusphere-egu24-12522](https://doi.org/10.5194/egusphere-egu24-12522)
-
-**2023**
-- Metz, M., Maleki Asayesh, B., **Mohseni Aref, M.**, et al. (2023). "The July-December 2022 earthquake sequence in the southeastern Fars arc of Zagros mountains, Iran." *Seismica*. [DOI: 10.26443/seismica.v2i2.953](https://doi.org/10.26443/seismica.v2i2.953)
-
-[View all publications →](publications.qmd)
+  <div class="mma-card">
+    <div>
+      <span class="mma-badge">Hydrogeodesy · IAG ICCC 2025</span>
+      <h3>4. Aquifer Depletion &amp; Coastal Land Subsidence</h3>
+      <p>Quantifying irreversible aquifer-system compaction and coastal hazard exposure by coupling spaceborne geodesy with hydrogeological modeling.</p>
+      <ul>
+        <li>Multi-year Sentinel-1 InSAR subsidence time-series across the Minab Coastal Plain (southern Iran).</li>
+        <li>Joint analysis with GRACE gravimetric storage anomalies and inverse aquifer mechanics to constrain skeletal storage parameters.</li>
+      </ul>
+    </div>
+  </div>
+</div>
 
 ---
 
-## Collaborations
+## Methodological & Computational Infrastructure
 
-I actively collaborate with researchers at:
-- **University of Potsdam** (Germany) - Geomorphology and remote sensing
-- **EFTAS Remote Sensing Technology** (Germany) - Applied InSAR monitoring
-- **Istanbul Technical University** (Turkey) - Geodesy and tectonic deformation
-- **GFZ German Research Centre for Geosciences** - Seismology and earthquake analysis
+- **SAR Physics & Closure Phase**: Developing open analytical and numerical models in [NavaSAR](https://github.com/mohseniaref/NavaSAR) to forward-simulate dielectric mixtures, speckle statistics, polarimetric covariance, and soil-moisture-induced closure-phase triplets.
+- **Optimization & Phase Unwrapping**: Benchmarking local residue/branch-cut methods against global minimum-cost flow, graph-cut, robust $L_p$, and 3D space-time unwrapping formulations in [Parvaneh](https://github.com/mohseniaref/Parvaneh).
+- **Geodetic Spectral Analysis**: `xarray`-native spectral and harmonic characterization of geodetic displacement time series in [Tanin](https://github.com/mohseniaref/Tanin).
+- **HPC & GPU Acceleration**: SLURM job-array pipelines and GPU ZNCC/Doppler-aware SLC coregistration capable of aligning mixed-CRID L-band RSLC pairs to `< 0.06 px` held-out NMAD in seconds.
 
 ---
 
-## Research Impact
+## Institutional Collaborations
 
-My work contributes to:
-- **Natural Hazard Assessment**: Improved landslide and subsidence monitoring for risk evaluation
-- **Climate Change Research**: Understanding permafrost dynamics and hydrological changes
-- **Methodological Advances**: Enhanced InSAR processing techniques for challenging environments
-- **Open Science**: Development of reproducible Python workflows for the remote sensing community
+- **University of Potsdam, Institute of Geosciences** (Germany) — Earth surface dynamics, geomorphology, and radar remote sensing (*Prof. Dr. Bodo Bookhagen*, *Prof. Dr. Manfred R. Strecker*)
+- **GFZ Helmholtz Centre for Geosciences** (Potsdam, Germany) — Earthquake seismology and tectonic geodesy
+- **EFTAS Remote Sensing Technology** (Münster, Germany) — Operational SAR deformation monitoring
+- **Istanbul Technical University (ITU)** (Turkey) — Astrogeodetic/GNSS geoid modeling and tectonic InSAR
 
+[Explore Open-Source Software & Tools →](projects.qmd){.mma-btn .mma-btn-primary} [View Publications & Datasets →](publications.qmd){.mma-btn}

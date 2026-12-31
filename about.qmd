@@ -1,144 +1,118 @@
 ---
 title: "About Me"
+subtitle: "Background, scientific philosophy, and interdisciplinary training"
 ---
 
-![Mohammad Mohseni Aref](images/CV_photo_alternative_3.jpg){width=240}
+::: {.columns}
+::: {.column width="28%"}
+![Mohammad Mohseni Aref](images/profile.jpg){style="border-radius:16px; border:2px solid var(--mma-border); box-shadow:var(--mma-shadow-md); width:100%; max-width:230px;"}
+:::
 
-## Professional Background
+::: {.column width="72%"}
+I am a **Ph.D. candidate in Remote Sensing** at the **Institute of Geosciences, University of Potsdam** (Germany), supervised by **Prof. Dr. Bodo Bookhagen**. My work sits at the intersection of **spaceborne radar geodesy**, **geophysics**, and **geospatial data science**.
 
-I am a **Ph.D. candidate** at the University of Potsdam, specializing in **remote sensing engineering**, **InSAR time-series analysis**, and **geospatial data science**. My work sits at the intersection of geodesy, geophysics, and data science, where I develop scalable workflows to extract meaningful insights from satellite observations of Earth's surface.
-
-With expertise spanning radar remote sensing, photogrammetry, GIS analysis, and high-performance computing, I transform complex multi-temporal satellite datasets into actionable information for understanding natural hazards, environmental change, and tectonic processes.
-
----
-
-## What I Do
-
-### Remote Sensing & InSAR Analysis
-I specialize in processing and analyzing **Synthetic Aperture Radar (SAR)** data to monitor ground deformation at millimeter-scale precision. My work involves:
-
-- Developing automated Python workflows for InSAR time-series processing
-- Implementing advanced atmospheric correction techniques (tropospheric and ionospheric)
-- Applying phase-linking and covariance-based methods for signal enhancement
-- Processing multi-terabyte datasets using HPC clusters
-
-### Geospatial Data Science
-I bridge the gap between raw satellite data and interpretable geospatial insights:
-
-- Building reproducible analysis pipelines with Python (NumPy, pandas, GeoPandas, xarray)
-- Applying spatial statistics and machine learning for deformation pattern recognition
-- Creating GIS-ready products for environmental and engineering applications
-- Developing CLI tools for data quality control and validation
-
-### Applied Earth Observation
-My research has practical applications in:
-
-- **Landslide monitoring**: Characterizing slow-moving bedrock landslides in mountainous terrain
-- **Land subsidence**: Quantifying groundwater depletion impacts on coastal plains
-- **Seismic deformation**: Analyzing earthquake and fault system dynamics
-- **Infrastructure monitoring**: Supporting engineering assessments through automated deformation detection
+Across mountainous belts, active fault zones, and coastal aquifers, I design scalable computational pipelines that transform multi-terabyte radar and optical satellite archives into millimeter-precision physical observables—making every modeling assumption, uncertainty estimate, and software component inspectable and reproducible.
+:::
+:::
 
 ---
 
-## Current Position
+## Core Areas of Practice
 
-**Ph.D. Candidate in Remote Sensing**  
-*University of Potsdam, Germany (Expected 2026)*  
-Supervised by Prof. Dr. Bodo Bookhagen
+<div class="mma-grid">
+  <div class="mma-card">
+    <div>
+      <span class="mma-badge">Radar Remote Sensing</span>
+      <h3>InSAR &amp; SAR Signal Physics</h3>
+      <ul>
+        <li>Multi-temporal InSAR time-series processing (Sentinel-1, NISAR L-band, ALOS-2)</li>
+        <li>Covariance phase linking, closure-phase analysis, and $K=4$ circular-MLE MAI</li>
+        <li>Tropospheric and ionospheric delay modeling (ERA5/ARCO-ERA5, MERRA-2)</li>
+        <li>Physics-based dielectric and polarimetric SAR simulation (<a href="https://github.com/mohseniaref/NavaSAR">NavaSAR</a>)</li>
+      </ul>
+    </div>
+  </div>
 
-My dissertation focuses on understanding landslide dynamics in the south-central Andes through advanced InSAR time-series analysis, with emphasis on atmospheric correction methods and multi-sensor geodetic integration.
+  <div class="mma-card">
+    <div>
+      <span class="mma-badge">Geospatial Data Science</span>
+      <h3>Scalable Pipelines &amp; QA</h3>
+      <ul>
+        <li>Reproducible data cubes and workflows with <code>NumPy</code>, <code>pandas</code>, <code>GeoPandas</code>, <code>xarray</code>, and <code>Dask</code></li>
+        <li>Spatial clustering and machine learning for deformation regime classification</li>
+        <li>Deterministic + spatial + LLM entity resolution (<a href="https://github.com/mohseniaref/fuzzy_llm_matcher">fuzzy_llm_matcher</a>)</li>
+        <li>SLURM HPC and GPU-accelerated processing pipelines</li>
+      </ul>
+    </div>
+  </div>
 
-**Data Science Analytics (Student Position)**  
-*Statista Strategy, Berlin (Apr 2025 - Aug 2025)*  
-Developing Python pipelines for automated data quality control, validation workflows, and reproducible analytics.
+  <div class="mma-card">
+    <div>
+      <span class="mma-badge">Earth System Applications</span>
+      <h3>Hazards &amp; Hydrogeodesy</h3>
+      <ul>
+        <li><strong>Landslide kinematics</strong>: Slow-moving bedrock landslides and hydrological forcing in the Andes</li>
+        <li><strong>Earthquake geodesy</strong>: Multi-observable coseismic slip and fault inversion</li>
+        <li><strong>Coastal subsidence</strong>: Integrating InSAR, GRACE, and groundwater modeling</li>
+        <li><strong>Scientific cartography</strong>: Publication-grade GMT 6 &amp; PyGMT automation (<a href="https://gmt-farsi.github.io/">GMT-Farsi</a>)</li>
+      </ul>
+    </div>
+  </div>
+</div>
 
 ---
 
-## Background & Experience
+## Academic & Professional Trajectory
 
-### Academic Journey
-- **Ph.D. Candidate** in Remote Sensing - University of Potsdam, Germany
-- **M.Sc.** in Water Resources Engineering - Azad University, Shiraz, Iran (2011)
-- **B.Sc.** in Water Engineering - Bahonar University, Kerman, Iran (2007)
+### Education
+- **Ph.D. Candidate in Remote Sensing** — *Institute of Geosciences, University of Potsdam, Germany* (2020–2026)  
+  Dissertation: *Landslide Dynamics and Tropospheric Delay Mitigation in the Southern Central Andes* (Supervisor: Prof. Dr. Bodo Bookhagen)
+- **M.Sc. in Water Resources Engineering** — *Azad University, Shiraz, Iran* (2011)
+- **B.Sc. in Water Engineering** — *Shahid Bahonar University of Kerman, Iran* (2007)
 
 ### Professional Experience
-- **Student Research Assistant** - University of Potsdam (2020-2024)
-- **Scientific Researcher** - EFTAS Remote Sensing Technology, Münster, Germany (2020)
-- **Visiting Researcher** - University of Potsdam (2018-2019)
-- **Geospatial Research Assistant** - Istanbul Technical University (2015-2018)
+- **Data Science Analytics (Working Student)** — *Statista Strategy, Berlin, Germany* (Apr 2025 – Aug 2025)  
+  Built automated Python data-quality control, fuzzy/geospatial entity matching, schema validation, and reproducible CLI analytics pipelines.
+- **Doctoral Researcher & Student Research Assistant** — *University of Potsdam, Germany* (2020–2026)  
+  Multi-temporal InSAR, HPC SAR processing workflows, tropospheric correction benchmarking, and multi-sensor geodetic integration.
+- **Scientific Researcher** — *EFTAS Remote Sensing Technology, Münster, Germany* (2020)  
+  Applied radar interferometry and operational deformation monitoring.
+- **Visiting Researcher** — *University of Potsdam, Germany* (2018–2019)
+- **Geospatial Research Assistant** — *Istanbul Technical University (ITU), Turkey* (2015–2018)  
+  Geodetic deformation monitoring, GNSS/levelling geoid determination, and InSAR fault-zone studies.
 
 ---
 
-## Research Philosophy
+## Specialized International Training
 
-I believe in:
-
-- **Open Science**: Developing reproducible workflows and sharing methodologies
-- **Interdisciplinary Collaboration**: Combining geodesy, geophysics, data science, and environmental science
-- **Practical Impact**: Translating research into tools that support hazard assessment and environmental monitoring
-- **Continuous Learning**: Staying current with emerging technologies in remote sensing, ML, and HPC
-
----
-
-## Technical Skills
-
-**InSAR & SAR Processing**: ISCE, MintPy, MiaplPy, Dolphin, StaMPS, SARscape, SNAP, GMTSAR, TRAIN
-
-**Programming**: Python (expert), MATLAB, R, IDL, C/C++, Bash
-
-**Python Ecosystem**: NumPy, pandas, GeoPandas, scikit-learn, xarray, rioxarray, Dask, PyTorch
-
-**GIS & Mapping**: ArcGIS Pro, QGIS, ENVI, GMT, PostgreSQL/PostGIS
-
-**Geodetic Tools**: GAMIT/GLOBK, GNSSRef, GNSS-IR
-
-**Geophysics**: Pyrocko, Kite, Grond, ObsPy
-
-**Software Engineering**: Git/GitHub, Linux, pytest, CLI development, API integration
+- **GNSS Data Processing and Analysis** — *EarthScope Consortium* (2024)
+- **Computer Vision for Earth Observation** — *IEEE GRSS Image Analysis and Data Fusion (IADF)* (2022)
+- **GNSS Interferometric Reflectometry (GNSS-IR)** — *UNAVCO* (2021)
+- **Machine Learning with AMD GPUs / ROCm** — *High-Performance Computing Center Stuttgart (HLRS)* (2021)
+- **Techniques to Study Surface Deformation** — *RWTH Aachen University* (2020)
+- **HPC for Computational Seismology** — *High-Performance Computing Center Stuttgart (HLRS)* (2020)
+- **Advanced Workshop on Earthquake Fault Mechanics** — *Abdus Salam ICTP, Trieste, Italy* (2019)
+- **Earth Surface Dynamics Summer School** — *University of Potsdam* (2018)
 
 ---
 
-## Languages
+## Technical Stack & Languages
 
-- **Persian**: Native
-- **English**: Professional proficiency (C1)
-- **Arabic**: Intermediate (B1)
-- **German**: Elementary (A2)
-
----
-
-## Professional Development
-
-I continuously expand my expertise through specialized training:
-
-- **GNSS Data Processing and Analysis** - EarthScope (2024)
-- **Computer Vision for Earth Observation** - IEEE GRSS IADF (2022)
-- **GNSS Interferometric Reflectometry** - UNAVCO (2021)
-- **Machine Learning with AMD GPUs/ROCm** - HLRS Stuttgart (2021)
-- **Techniques to Study Surface Deformation** - RWTH Aachen (2020)
-- **HPC for Computational Seismology** - HLRS Stuttgart (2020)
-- **Advanced Workshop on Earthquake Fault Mechanics** - ICTP Trieste (2019)
-- **Earth Surface Dynamics Summer School** - University of Potsdam (2018)
+| Domain | Tools & Ecosystem |
+| :--- | :--- |
+| **SAR & InSAR Toolchains** | ISCE2, ISCE3, MintPy, MiaplPy, Dolphin, StaMPS, GMTSAR, SNAP, SARscape, PyAPS, TRAIN |
+| **Programming** | Python (expert), Bash, MATLAB, R, C/C++, IDL |
+| **Scientific Python & ML** | NumPy, SciPy, pandas, GeoPandas, xarray, rioxarray, Dask, scikit-learn, PyTorch, pytest |
+| **Geodesy & Geophysics** | GAMIT/GLOBK, GNSS-IR (`gnssrefl`), Pyrocko, Kite, Grond, ObsPy |
+| **GIS & Cartography** | GMT 6, PyGMT, QGIS, ArcGIS Pro, GDAL/OGR, LAStools, MicMac, Ames Stereo Pipeline, PostGIS |
+| **Languages** | Persian (Native) · English (Professional, C1) · Arabic (Intermediate, B1) · German (Elementary, A2) |
 
 ---
 
-## Beyond Research
+## Research Philosophy & Availability
 
-When I'm not processing satellite data or writing Python code, I enjoy:
+> *"The best way to understand Earth's dynamic processes is to observe them from space, process them with transparent code, and interpret them with physical rigor."*
 
-- Exploring new developments in machine learning and computer vision
-- Contributing to open-source geospatial tools
-- Mentoring students in remote sensing and data science
-- Hiking and outdoor photography (especially in mountainous regions)
-
----
-
-## Location & Availability
-
-📍 **Based in**: Berlin, Germany  
-🌍 **Open to**: Relocation and international collaborations  
-💼 **Seeking**: Opportunities in remote sensing, geospatial data science, and Earth observation
-
----
-
-*"The best way to understand Earth's dynamic processes is to observe them from space, process them with code, and interpret them with scientific rigor."*
+📍 **Based in**: Berlin / Potsdam, Germany (open to relocation and international collaborations)  
+💼 **Open to**: Research scientist, R&D, and senior geospatial data science / Earth observation engineering roles across academia and industry.  
+📧 **Reach out**: [mohseniaref@uni-potsdam.de](mailto:mohseniaref@uni-potsdam.de)

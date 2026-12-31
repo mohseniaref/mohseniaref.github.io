@@ -1,11 +1,121 @@
 ---
 title: "Curriculum Vitae"
+subtitle: "Mohammad Mohseni Aref — Remote Sensing, Radar Geodesy & Geospatial Data Science"
 ---
 
-### Education
-- **Ph.D. student in Remote Sensing **, Potsdam University, Germany 
-- **M.Sc. in Water Resources Engineering**, Azad University, Iran (2011)
-- **B.Sc. in Water and Irrigation Engineering**, Bahoonar University, Iran (2007)
+<div class="cv-banner">
+  <div>
+    <div style="font-weight:700; font-size:1.15rem; color:var(--mma-heading);">Mohammad Mohseni Aref</div>
+    <div style="font-size:0.92rem; color:var(--mma-muted);">Institute of Geosciences, University of Potsdam · Berlin / Potsdam, Germany</div>
+    <div style="font-size:0.85rem; margin-top:0.35rem;">
+      <a href="mailto:mohseniaref@uni-potsdam.de">mohseniaref@uni-potsdam.de</a> ·
+      <a href="https://orcid.org/0000-0003-3735-178X">ORCID: 0000-0003-3735-178X</a> ·
+      <a href="https://github.com/mohseniaref">github.com/mohseniaref</a> ·
+      <a href="https://scholar.google.com.tr/citations?user=9_00Dy8AAAAJ&hl=en">Google Scholar</a>
+    </div>
+  </div>
+  <div class="no-print">
+    <button class="mma-btn mma-btn-primary" onclick="window.print()">🖨️ Print / Save as PDF</button>
+  </div>
+</div>
 
+## Education
 
+<div class="mma-timeline">
+  <div class="mma-timeline-item">
+    <span class="mma-timeline-date">2020 – 2026</span>
+    <strong>Ph.D. Candidate in Remote Sensing</strong> — <em>Institute of Geosciences, University of Potsdam, Germany</em><br>
+    Dissertation: <em>Landslide Dynamics and Tropospheric Delay Mitigation in the Southern Central Andes</em><br>
+    Supervisor: Prof. Dr. Bodo Bookhagen
+  </div>
+  <div class="mma-timeline-item">
+    <span class="mma-timeline-date">2011</span>
+    <strong>M.Sc. in Water Resources Engineering</strong> — <em>Azad University, Shiraz, Iran</em>
+  </div>
+  <div class="mma-timeline-item">
+    <span class="mma-timeline-date">2007</span>
+    <strong>B.Sc. in Water Engineering</strong> — <em>Shahid Bahonar University of Kerman, Iran</em>
+  </div>
+</div>
 
+---
+
+## Research & Industry Experience
+
+<div class="mma-timeline">
+  <div class="mma-timeline-item">
+    <span class="mma-timeline-date">2020 – 2026</span>
+    <strong>Doctoral Researcher &amp; Student Research Assistant</strong> — <em>University of Potsdam, Germany</em><br>
+    Designed HPC/SLURM multi-temporal InSAR workflows (Sentinel-1, ALOS-2, NISAR L-band), benchmarked empirical and weather-model tropospheric corrections (ERA5, MERRA-2), and integrated InSAR, GNSS, and LiDAR datasets for landslide and tectonic deformation analysis.
+  </div>
+  <div class="mma-timeline-item">
+    <span class="mma-timeline-date">Apr 2025 – Aug 2025</span>
+    <strong>Data Science Analytics (Working Student)</strong> — <em>Statista Strategy, Berlin, Germany</em><br>
+    Engineered automated Python data-quality control pipelines, schema/encoding validators, TF-IDF &amp; fuzzy entity-resolution CLI tools, and reproducible run-reporting systems.
+  </div>
+  <div class="mma-timeline-item">
+    <span class="mma-timeline-date">2020</span>
+    <strong>Scientific Researcher</strong> — <em>EFTAS Remote Sensing Technology, Münster, Germany</em><br>
+    Applied satellite SAR interferometry for ground-deformation and environmental monitoring projects.
+  </div>
+  <div class="mma-timeline-item">
+    <span class="mma-timeline-date">2018 – 2019</span>
+    <strong>Visiting Researcher</strong> — <em>Institute of Geosciences, University of Potsdam, Germany</em>
+  </div>
+  <div class="mma-timeline-item">
+    <span class="mma-timeline-date">2015 – 2018</span>
+    <strong>Geospatial Research Assistant</strong> — <em>Istanbul Technical University (ITU), Turkey</em><br>
+    Conducted InSAR fault-zone deformation studies in NW Iran and eastern Anatolia, and contributed to GNSS/levelling and digital zenith camera astrogeodetic geoid campaigns in Istanbul.
+  </div>
+</div>
+
+---
+
+## Open-Source Software & Scientific Platforms
+
+- **[NavaSAR](https://github.com/mohseniaref/NavaSAR)** *(Lead Author, MIT)* — Tested Python library for dielectric mixture physics, complex SAR/polarimetric simulation, InSAR closure-phase triplets, and soil-moisture retrieval.
+- **[GMT-Farsi](https://gmt-farsi.github.io/)** & **Upstream GMT Persian Vector Typography** *(Founder & Lead Developer, MIT / LGPL-3.0)* — Open-source Persian GMT 6.8 & PyGMT learning hub, Digital Geoscience & Historical GIS Atlas of Iran, plus `gmt_fa.locale` and pure-vector Pango/HarfBuzz/Cairo EPS shaping (`gmt_persian.py`).
+- **[Parvaneh](https://github.com/mohseniaref/Parvaneh)** *(Lead Author)* — Reproducible 2D/3D interferometric phase-unwrapping algorithms and educational benchmark notebooks (branch cuts, MCF, graph cuts, robust $L_p$, multigrid).
+- **[Tanin](https://github.com/mohseniaref/Tanin)** *(Lead Author)* — `xarray`-native spectral analysis toolkit for geodetic displacement time series.
+- **[fuzzy_llm_matcher](https://github.com/mohseniaref/fuzzy_llm_matcher)** *(Lead Author)* — Hybrid fuzzy-string, geographic-proximity, score-margin, and optional LLM entity-resolution framework.
+- **PyAPS ARCO-ERA5 Cloud Backend** *(Contributor, [PR #63](https://github.com/insarlab/PyAPS/pull/63))* — Credential-free Google Research ARCO-ERA5 Zarr tropospheric delay downloader and NetCDF reader for `insarlab/PyAPS`.
+
+---
+
+## Selected Publications & Open Datasets
+
+1. **M. Mohseni Aref** (2026). *NISAR L-Band 4-Product Coseismic Geodetic Suite for the 22 October 2026 Mw 7.0 Nagqu, Tibet Earthquake*. Zenodo Open Dataset. [DOI: 10.5281/zenodo.25703972](https://doi.org/10.5281/zenodo.25703972)
+2. **M. Mohseni Aref** and B. Bookhagen (2026). "Evaluation of Tropospheric Delay Correction Methods for InSAR Time-Series Analysis in the Southern Central Andes." *ESA FRINGE 2026*, Kraków, Poland.
+3. **M. Mohseni Aref** and H. Kamali (2025). "Groundwater depletion and land subsidence in the Minab Coastal Plain: Insights from InSAR time-series and aquifer modelling." *3rd ICCC Workshop*, IAG.
+4. **M. Mohseni Aref**, B. Bookhagen, and M.R. Strecker (2024). "Impact of Tropospheric Delay Correction on the Quality of Landslide Mapping in the Southern Central Andes, Northwestern Argentina." *EGU General Assembly 2024*. [DOI: 10.5194/egusphere-egu24-12522](https://doi.org/10.5194/egusphere-egu24-12522)
+5. M. Metz, B. Maleki Asayesh, **M. Mohseni Aref**, et al. (2023). "The July–December 2022 earthquake sequence in the southeastern Fars arc of Zagros mountains, Iran." *Seismica*, 2(2). [DOI: 10.26443/seismica.v2i2.953](https://doi.org/10.26443/seismica.v2i2.953)
+6. M. Albayrak, M.T. Özlüdemir, **M.M. Aref**, and K. Halicioglu (2020). "Determination of Istanbul geoid using GNSS/levelling and valley cross levelling data." *Geodesy and Geodynamics*, 11.
+7. M. Albayrak, K. Halicioğlu, M.T. Özlüdemir, B. Başoğlu, R. Deniz, A.R.B. Tyler, and **M.M. Aref** (2020). "The use of the automated digital zenith camera system in Istanbul for the determination of astrogeodetic vertical deflection." *Boletim de Ciências Geodésicas*, 25(4).
+
+*(Full list of 19 peer-reviewed papers, datasets, and conference abstracts available on the [Publications](publications.qmd) page.)*
+
+---
+
+## Technical Skills
+
+- **SAR & InSAR Processing**: ISCE2, ISCE3, MintPy, MiaplPy, Dolphin, StaMPS, GMTSAR, SNAP, SARscape, PyAPS, TRAIN, COSI-Corr
+- **Programming & Software Engineering**: Python (`NumPy`, `SciPy`, `pandas`, `GeoPandas`, `xarray`, `rioxarray`, `Dask`, `scikit-learn`, `PyTorch`, `pytest`), Bash, MATLAB, R, C/C++, Git/GitHub CI, Linux, SLURM HPC, CUDA GPU workflows
+- **Geodesy, Seismology & GIS**: GAMIT/GLOBK, `gnssrefl` (GNSS-IR), Pyrocko, Kite, Grond, ObsPy, GMT 6, PyGMT, QGIS, ArcGIS Pro, GDAL, LAStools, MicMac, Ames Stereo Pipeline, PostgreSQL/PostGIS
+
+---
+
+## Specialized Scientific Workshops & Summer Schools
+
+- **EarthScope** — GNSS Data Processing and Analysis (2024)
+- **IEEE GRSS IADF** — Computer Vision for Earth Observation (2022)
+- **UNAVCO** — GNSS Interferometric Reflectometry (2021)
+- **HLRS Stuttgart** — Machine Learning with AMD GPUs / ROCm (2021) & HPC for Computational Seismology (2020)
+- **RWTH Aachen** — Techniques to Study Surface Deformation (2020)
+- **ICTP Trieste** — Advanced Workshop on Earthquake Fault Mechanics (2019)
+- **University of Potsdam** — Earth Surface Dynamics Summer School (2018)
+
+---
+
+## Languages
+
+- **Persian**: Native · **English**: Professional proficiency (C1) · **Arabic**: Intermediate (B1) · **German**: Elementary (A2)

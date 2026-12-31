@@ -1,14 +1,16 @@
 ---
-listing:
-  categories: true
-  contents:
-  - '*.qmd'
-  feed: true
-  filter-ui: false
-  sort: date desc
-  sort-ui: false
-  type: default
+title: "The Notebook"
+subtitle: "Technical deep-dives on radar interferometry, NISAR L-band geodesy, phase unwrapping, and geospatial Python"
 page-layout: full
-title: The Notebook
-title-block-bannerrR: false
+title-block-banner: false
+listing:
+  contents: "*/index.qmd"
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: true
+  filter-ui: true
+  feed: true
+  image-align: right
+  fields: [image, date, title, description, categories, reading-time]
 ---

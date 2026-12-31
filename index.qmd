@@ -1,175 +1,272 @@
 ---
 title: "Mohammad Mohseni Aref"
+subtitle: "Radar Remote Sensing · InSAR Geodesy · Geospatial Data Science"
+page-layout: full
+toc: false
 about:
   template: trestles
-  image: images/CV_photo_alternative_3.jpg
+  image: images/profile.jpg
+  image-width: 14em
   links:
-    - icon: twitter
-      text: Twitter
-      url: https://twitter.com/mohseniaref
     - icon: github
       text: GitHub
       url: https://github.com/mohseniaref
+    - icon: mortarboard-fill
+      text: Google Scholar
+      url: https://scholar.google.com.tr/citations?user=9_00Dy8AAAAJ&hl=en
+    - icon: person-badge
+      text: ORCID
+      url: https://orcid.org/0000-0003-3735-178X
     - icon: linkedin
       text: LinkedIn
       url: https://www.linkedin.com/in/mohseniaref/
     - icon: bluesky
       text: Bluesky
       url: https://bsky.app/profile/mohseniaref.bsky.social
+    - icon: twitter-x
+      text: X / Twitter
+      url: https://x.com/mohseniaref
     - icon: envelope
       text: Email
       url: mailto:mohseniaref@uni-potsdam.de
-    - icon: graduation-cap
-      text: Google Scholar
-      url: https://scholar.google.com.tr/citations?user=9_00Dy8AAAAJ&hl=en
+listing:
+  id: recent-posts
+  contents: "blog/*/index.qmd"
+  sort: "date desc"
+  max-items: 3
+  type: grid
+  grid-columns: 3
+  image-height: 175px
+  fields: [image, date, title, description]
 ---
 
-## Welcome!
+<span class="hero-kicker">Institute of Geosciences · University of Potsdam</span>
 
-I am a **Ph.D. candidate** at the University of Potsdam specializing in **radar remote sensing**, **InSAR time-series analysis**, and **geospatial data science**. My research focuses on understanding and monitoring slow-moving landslides, land subsidence, and tectonic deformation using advanced geodetic techniques.
+<p class="hero-lead">
+I am a <strong>Ph.D. candidate in Remote Sensing</strong> at the <strong>University of Potsdam</strong> (Berlin/Potsdam, Germany), working at the intersection of <strong>radar interferometry (InSAR &amp; MAI)</strong>, <strong>atmospheric delay modeling</strong>, and <strong>scalable geospatial data science</strong>.
+</p>
 
-I develop scalable Python workflows and high-performance computing pipelines to extract meaningful insights from satellite observations, transforming complex radar and optical datasets into actionable information for natural hazard assessment and environmental monitoring.
+My research extracts millimeter-scale ground deformation from noisy multi-temporal radar observations (Sentinel-1, NISAR L-band, ALOS-2) to understand slow-moving bedrock landslides, earthquake kinematics, and aquifer-driven land subsidence—paired with open, well-tested scientific Python software and reproducible HPC/GPU workflows.
 
----
+<div class="focus-pills">
+  <span class="focus-pill">🛰️ Multi-Temporal InSAR &amp; MAI</span>
+  <span class="focus-pill">🌦️ Tropospheric &amp; Ionospheric Corrections</span>
+  <span class="focus-pill">🐍 Scientific Python &amp; xarray/Dask</span>
+  <span class="focus-pill">⚡ HPC &amp; GPU SAR Processing</span>
+  <span class="focus-pill">🗺️ Scientific Cartography (GMT 6 / PyGMT)</span>
+</div>
 
-## What I Do
-
-🛰️ **InSAR & Remote Sensing**: Processing multi-temporal SAR data to monitor ground deformation at millimeter precision
-
-📊 **Geospatial Data Science**: Building automated Python pipelines for large-scale satellite data analysis
-
-🗺️ **Geodetic Analysis**: Integrating InSAR, GNSS, and LiDAR for comprehensive deformation studies
-
-🔬 **Applied Research**: Landslide monitoring, subsidence mapping, earthquake analysis, and atmospheric correction
-
----
-
-## Research Highlights
-
-My work sits at the intersection of **geodesy**, **geophysics**, and **data science**:
-
-- **Advanced InSAR Processing**: Implementing phase-linking and covariance-based methods for signal enhancement in challenging mountainous terrain
-
-- **Atmospheric Corrections**: Developing tropospheric delay mitigation techniques using global weather models to improve InSAR accuracy
-
-- **Machine Learning Applications**: Applying spatial clustering and pattern recognition for automated deformation classification
-
-- **HPC Workflows**: Processing multi-terabyte SAR datasets using SLURM-based parallel computing on supercomputers
+<div style="display:flex; flex-wrap:wrap; gap:0.65rem; margin-bottom:0.5rem;">
+  <a class="mma-btn mma-btn-primary" href="projects.html">Explore Open-Source Software →</a>
+  <a class="mma-btn" href="research.html">Research Overview</a>
+  <a class="mma-btn" href="publications.html">Publications &amp; Datasets</a>
+  <a class="mma-btn" href="cv.html">Curriculum Vitae</a>
+</div>
 
 ---
 
-## Current Research
+## Research & Engineering Pillars
 
-### Ph.D. Dissertation: Landslide Dynamics in the Central Andes
-*University of Potsdam, supervised by Prof. Dr. Bodo Bookhagen*
+<div class="mma-grid-2">
+  <div class="mma-card">
+    <div>
+      <span class="mma-badge">Radar Geodesy</span>
+      <h3>Multi-Observable SAR &amp; InSAR Kinematics</h3>
+      <p>Combining wrapped/unwrapped InSAR, unwrapping-free complex phase gradients, multi-sub-aperture circular-MLE MAI, and subpixel offsets to resolve 3D tectonic rupture, slow landslides, and coastal subsidence.</p>
+    </div>
+    <div class="tech-tags">
+      <span class="tech-tag">Sentinel-1</span>
+      <span class="tech-tag">NISAR L-Band</span>
+      <span class="tech-tag">ALOS-2</span>
+      <span class="tech-tag">ISCE2/3</span>
+      <span class="tech-tag">MintPy</span>
+    </div>
+  </div>
 
-Investigating slow-moving bedrock landslides in northwestern Argentina through multi-temporal InSAR analysis (2014-2026), with emphasis on:
-- Seasonal deformation patterns and hydrological controls
-- Tropospheric correction method evaluation
-- Multi-sensor geodetic integration
-- Scalable processing workflows for continental-scale monitoring
+  <div class="mma-card">
+    <div>
+      <span class="mma-badge">Atmospheric Physics</span>
+      <h3>Tropospheric Delay Mitigation</h3>
+      <p>Benchmarking empirical, statistical, and physics-based weather-model ray-tracing approaches (ERA5, credential-free ARCO-ERA5, MERRA-2) to separate subtle deformation from stratified topography-correlated delays.</p>
+    </div>
+    <div class="tech-tags">
+      <span class="tech-tag">ERA5 / ARCO-ERA5</span>
+      <span class="tech-tag">PyAPS</span>
+      <span class="tech-tag">TRAIN</span>
+      <span class="tech-tag">GNSS + InSAR</span>
+    </div>
+  </div>
 
-### Recent Projects
-- **Groundwater Depletion Monitoring**: InSAR-based subsidence analysis in coastal Iran
-- **Earthquake Sequence Analysis**: Geodetic investigation of the 2022 Zagros earthquakes (published in *Seismica*)
-- **Data Quality Pipelines**: Automated validation tools at Statista Strategy
+  <div class="mma-card">
+    <div>
+      <span class="mma-badge mma-badge-indigo">Open Science</span>
+      <h3>Scientific Software &amp; Cartography</h3>
+      <p>Authoring modular, pytest-verified Python libraries for SAR physics simulation, phase unwrapping, geodetic spectral analysis, and publication-grade cartographic automation.</p>
+    </div>
+    <div class="tech-tags">
+      <span class="tech-tag">NavaSAR</span>
+      <span class="tech-tag">Parvaneh</span>
+      <span class="tech-tag">Tanin</span>
+      <span class="tech-tag">GMT-Farsi</span>
+    </div>
+  </div>
 
-[Learn more about my research →](research.qmd)
-
----
-
-## Technical Expertise
-
-**InSAR Tools**: ISCE, MintPy, MiaplPy, Dolphin, StaMPS, SARscape, SNAP, GMTSAR
-
-**Programming**: Python (NumPy, pandas, GeoPandas, scikit-learn, xarray, Dask), MATLAB, R, Bash
-
-**GIS & Mapping**: ArcGIS Pro, QGIS, ENVI, PostgreSQL/PostGIS
-
-**Geodetic Analysis**: GAMIT/GLOBK, GNSS-IR, Pyrocko, ObsPy
-
-**Computing**: High-Performance Computing (HPC), Linux, Git/GitHub, pytest
-
-[View my projects & tools →](projects.qmd)
-
----
-
-## Recent Publications
-
-**2026** - Evaluation of Tropospheric Delay Correction Methods for InSAR Time-Series Analysis. *FRINGE 2026*, Kraków
-
-**2025** - Groundwater depletion and land subsidence in the Minab Coastal Plain. *ICCC Workshop*, IAG
-
-**2024** - Impact of Tropospheric Delay Correction on Landslide Mapping. *EGU General Assembly*, DOI: [10.5194/egusphere-egu24-12522](https://doi.org/10.5194/egusphere-egu24-12522)
-
-**2023** - The July-December 2022 earthquake sequence in Zagros mountains. *Seismica*, DOI: [10.26443/seismica.v2i2.953](https://doi.org/10.26443/seismica.v2i2.953)
-
-[View all publications →](publications.qmd)
-
----
-
-## Latest from the Blog
-
-Explore tutorials, research updates, and insights on radar remote sensing, InSAR processing, and academic life.
-
-- **[Introducing NavaSAR](blog/introducing-navasar/index.qmd)**: The first public alpha of my physics-based Python library for SAR and InSAR modeling
-- **InSAR Time-Series Analysis**: Processing workflows and best practices
-- **Atmospheric Corrections**: Tropospheric delay mitigation techniques
-- **Python for Remote Sensing**: Code examples and tutorials
-- **Academic Tips**: Research strategies and career development
-
-[Visit the blog →](blog/index.qmd)
-
----
-
-## Professional Experience
-
-**Current Positions**
-- Ph.D. Candidate, University of Potsdam (2020-2026)
-- Data Science Analytics, Statista Strategy, Berlin (2025)
-
-**Previous Roles**
-- Student Research Assistant, University of Potsdam (2020-2024)
-- Scientific Researcher, EFTAS Remote Sensing Technology, Germany (2020)
-- Visiting Researcher, University of Potsdam (2018-2019)
-- Research Assistant, Istanbul Technical University (2015-2018)
-
-[Read more about me →](about.qmd)
+  <div class="mma-card">
+    <div>
+      <span class="mma-badge">Data Engineering</span>
+      <h3>HPC Workflows &amp; Geospatial QA</h3>
+      <p>Designing SLURM/GPU processing pipelines for multi-terabyte satellite archives alongside deterministic + ML/LLM entity-resolution and data-quality frameworks.</p>
+    </div>
+    <div class="tech-tags">
+      <span class="tech-tag">Python</span>
+      <span class="tech-tag">xarray / Dask</span>
+      <span class="tech-tag">SLURM / CUDA</span>
+      <span class="tech-tag">GeoPandas</span>
+    </div>
+  </div>
+</div>
 
 ---
 
-## News & Updates
+## Featured Open-Source Software & Platforms
 
-**July 2026** - Completed Ph.D. research on landslide dynamics in the Andes
+<div class="mma-grid">
+  <div class="mma-card">
+    <div>
+      <span class="mma-badge">SAR Physics Library</span>
+      <h3>NavaSAR</h3>
+      <p>Tested Python research library for dielectric mixture models, complex SLC &amp; polarimetric SAR simulation, interferometric closure-phase triplets, and soil-moisture retrieval.</p>
+      <div class="tech-tags">
+        <span class="tech-tag">Python</span>
+        <span class="tech-tag">NumPy / SciPy</span>
+        <span class="tech-tag">MIT License</span>
+      </div>
+    </div>
+    <div class="card-actions">
+      <a class="mma-btn" href="https://github.com/mohseniaref/NavaSAR">GitHub</a>
+      <a class="mma-btn" href="blog/introducing-navasar/index.html">Launch Post</a>
+    </div>
+  </div>
 
-**June 2026** - Presented at FRINGE 2026 in Kraków, Poland on tropospheric correction methods
+  <div class="mma-card">
+    <div>
+      <span class="mma-badge">Cartography &amp; Geoscience Atlas</span>
+      <h3>GMT-Farsi (جی‌ام‌تی فارسی)</h3>
+      <p>Open-source Persian GMT 6 &amp; PyGMT learning platform, Digital Geoscience &amp; Historical GIS Atlas of Iran (34 validated maps), plus upstream GMT Persian vector shaping (<code>gmt_persian.py</code>).</p>
+      <div class="tech-tags">
+        <span class="tech-tag">GMT 6.8</span>
+        <span class="tech-tag">PyGMT</span>
+        <span class="tech-tag">Pango / Cairo</span>
+      </div>
+    </div>
+    <div class="card-actions">
+      <a class="mma-btn mma-btn-primary" href="https://gmt-farsi.github.io/">Live Atlas</a>
+      <a class="mma-btn" href="https://github.com/gmt-farsi/gmt-farsi.github.io">GitHub</a>
+    </div>
+  </div>
 
-**April 2025** - Started Data Science Analytics position at Statista Strategy in Berlin
+  <div class="mma-card">
+    <div>
+      <span class="mma-badge">Interferometry</span>
+      <h3>Parvaneh</h3>
+      <p>Accelerated and reproducible 2D/3D interferometric phase unwrapping—connecting residues, branch cuts, minimum-cost flow, graph cuts, robust $L_p$ norms, and multigrid solvers.</p>
+      <div class="tech-tags">
+        <span class="tech-tag">Phase Unwrapping</span>
+        <span class="tech-tag">Optimization</span>
+        <span class="tech-tag">Notebooks</span>
+      </div>
+    </div>
+    <div class="card-actions">
+      <a class="mma-btn" href="https://github.com/mohseniaref/Parvaneh">GitHub</a>
+      <a class="mma-btn" href="blog/phase-unwrapping-from-the-ground-up/index.html">Technical Post</a>
+    </div>
+  </div>
 
-**March 2025** - Published research on groundwater depletion and subsidence at ICCC Workshop
+  <div class="mma-card">
+    <div>
+      <span class="mma-badge">Time-Series &amp; Data Quality</span>
+      <h3>Tanin &amp; fuzzy_llm_matcher</h3>
+      <p><strong>Tanin</strong> brings <code>xarray</code>-native spectral analysis to unevenly/evenly sampled geodetic time series; <strong>fuzzy_llm_matcher</strong> pairs fuzzy string margins, spatial distance, and optional LLM review.</p>
+      <div class="tech-tags">
+        <span class="tech-tag">xarray</span>
+        <span class="tech-tag">Spectral Analysis</span>
+        <span class="tech-tag">Entity Resolution</span>
+      </div>
+    </div>
+    <div class="card-actions">
+      <a class="mma-btn" href="https://github.com/mohseniaref/Tanin">Tanin</a>
+      <a class="mma-btn" href="https://github.com/mohseniaref/fuzzy_llm_matcher">fuzzy_llm_matcher</a>
+    </div>
+  </div>
+</div>
 
 ---
 
-## Get in Touch
+## Latest from the Notebook
 
-I'm always interested in collaborations on:
-- InSAR applications for natural hazard monitoring
-- Geospatial data science projects
-- Machine learning for Earth observation
-- Open-source tool development
+:::{#recent-posts}
+:::
 
-📧 **Email**: [mohseniaref@uni-potsdam.de](mailto:mohseniaref@uni-potsdam.de)  
-📍 **Location**: Berlin, Germany (Open to relocation)  
-💼 **Seeking**: Opportunities in remote sensing, geospatial data science, and Earth observation
-
-[Contact me →](contact.qmd)
+<div style="margin-top:0.5rem;">
+  <a class="mma-btn" href="blog/index.html">Read all technical articles →</a>
+</div>
 
 ---
 
-## Connect
+## Recent Highlights & Updates
 
-- 🐦 [Twitter: @mohseniaref](https://twitter.com/mohseniaref)
-- 🦋 [Bluesky: @mohseniaref](https://bsky.app/profile/mohseniaref.bsky.social)
-- 💻 [GitHub: mohseniaref](https://github.com/mohseniaref)
-- 🔗 [LinkedIn: mohseniaref](https://www.linkedin.com/in/mohseniaref/)
-- 🎓 [Google Scholar](https://scholar.google.com.tr/citations?user=9_00Dy8AAAAJ&hl=en)
+<div class="mma-timeline">
+  <div class="mma-timeline-item">
+    <span class="mma-timeline-date">Dec 2026</span>
+    <strong>NISAR L-Band Mw 7.0 Nagqu 4-Product Suite &amp; GMT-Farsi Launch</strong> — Published open Zenodo geodetic dataset (<a href="https://doi.org/10.5281/zenodo.25703972"><code>10.5281/zenodo.25703972</code></a>) comparing $K=4$ circular-MLE MAI against NASA/JPL <code>GUNW</code> &amp; <code>GOFF</code>, and launched <a href="https://gmt-farsi.github.io/">GMT-Farsi</a>.
+  </div>
+  <div class="mma-timeline-item">
+    <span class="mma-timeline-date">Sep 2026</span>
+    <strong>Open-Source Releases: NavaSAR &amp; Parvaneh</strong> — Released public alpha of <a href="https://github.com/mohseniaref/NavaSAR">NavaSAR</a> (physics-based SAR modeling) and reproducible phase-unwrapping suite <a href="https://github.com/mohseniaref/Parvaneh">Parvaneh</a>.
+  </div>
+  <div class="mma-timeline-item">
+    <span class="mma-timeline-date">Jun–Jul 2026</span>
+    <strong>ESA FRINGE 2026 &amp; Ph.D. Dissertation Research</strong> — Completed multi-year InSAR research on slow-moving landslide dynamics in the Central Andes (University of Potsdam, Prof. Dr. Bodo Bookhagen) and presented tropospheric delay benchmarks at <em>ESA FRINGE 2026</em> in Kraków.
+  </div>
+  <div class="mma-timeline-item">
+    <span class="mma-timeline-date">2025</span>
+    <strong>Statista Strategy &amp; IAG ICCC Workshop</strong> — Built automated Python data-validation pipelines at Statista Strategy (Berlin) and presented InSAR + aquifer modeling of coastal subsidence in the Minab Plain at the <em>3rd ICCC Workshop</em>.
+  </div>
+</div>
+
+---
+
+## Selected Publications & Open Data
+
+<div class="pub-list">
+  <div class="pub-item pub-dataset">
+    <div class="pub-meta">
+      <span class="mma-badge mma-badge-indigo">Open Dataset · Zenodo</span>
+      <span class="pub-year">2026</span>
+    </div>
+    <div class="pub-title">Four-Product NISAR L-Band Coseismic Geodetic Suite for the 22 October 2026 Mw 7.0 Nagqu, Tibet Earthquake (InSAR, Complex Phase Gradients, K=4 Circular-MLE MAI, and Offsets)</div>
+    <div class="pub-authors"><strong>M. Mohseni Aref</strong></div>
+    <a class="doi-pill" href="https://doi.org/10.5281/zenodo.25703972">DOI: 10.5281/zenodo.25703972</a>
+  </div>
+
+  <div class="pub-item pub-conf">
+    <div class="pub-meta">
+      <span class="mma-badge">ESA FRINGE</span>
+      <span class="pub-year">2026</span>
+    </div>
+    <div class="pub-title">Evaluation of Tropospheric Delay Correction Methods for InSAR Time-Series Analysis in the Southern Central Andes</div>
+    <div class="pub-authors"><strong>M. Mohseni Aref</strong> and B. Bookhagen · <span class="pub-venue">ESA FRINGE 2026, Kraków, Poland</span></div>
+  </div>
+
+  <div class="pub-item">
+    <div class="pub-meta">
+      <span class="mma-badge">Peer-Reviewed Journal · Seismica</span>
+      <span class="pub-year">2023</span>
+    </div>
+    <div class="pub-title">The July–December 2022 earthquake sequence in the southeastern Fars arc of Zagros mountains, Iran</div>
+    <div class="pub-authors">M. Metz, B. Maleki Asayesh, <strong>M. Mohseni Aref</strong>, et al. · <span class="pub-venue">Seismica, 2(2)</span></div>
+    <a class="doi-pill" href="https://doi.org/10.26443/seismica.v2i2.953">DOI: 10.26443/seismica.v2i2.953</a>
+  </div>
+</div>
+
+<a class="mma-btn" href="publications.html">View complete publication list →</a>
