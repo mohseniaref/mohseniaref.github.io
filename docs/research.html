@@ -420,58 +420,61 @@ window.Quarto = {
 
 <section id="research-vision" class="level2">
 <h2 class="anchored" data-anchor-id="research-vision">Research Vision</h2>
-<p>My research advances <strong>quantitative spaceborne radar geodesy</strong> to measure how Earth’s crust and hillslopes deform across timescales from seconds (coseismic rupture) to decades (slow bedrock landslides and aquifer compaction). A central theme of my work is <strong>separating genuine geophysical signal from propagation and Estimator artifacts</strong>—whether stratified tropospheric delays in 4-km Andean relief, <span class="math inline">\(2\pi\)</span> phase-unwrapping ambiguities near fault ruptures, or closure-phase biases from soil-moisture transients.</p>
+<p>My research advances <strong>quantitative spaceborne radar geodesy</strong> to measure how Earth’s crust and hillslopes deform across timescales from seconds (coseismic rupture) to decades (slow bedrock landslides and aquifer compaction). A central theme of my work is <strong>separating genuine geophysical signal from propagation and estimator artifacts</strong>—whether stratified tropospheric delays in 4-km Andean relief, <span class="math inline">\(2\pi\)</span> phase-unwrapping ambiguities near fault ruptures, or closure-phase biases from soil-moisture transients.</p>
 <hr>
 </section>
 <section id="core-research-themes" class="level2">
 <h2 class="anchored" data-anchor-id="core-research-themes">Core Research Themes</h2>
 <div class="mma-grid-2">
-<div class="mma-card">
-<pre><code>&lt;div&gt;
-  &lt;span class="mma-badge"&gt;Ph.D. Dissertation · University of Potsdam&lt;/span&gt;
-  &lt;h3&gt;1. Slow-Moving Landslide Dynamics in the Central Andes&lt;/h3&gt;
-  &lt;p&gt;Investigating deep-seated and slow-moving bedrock landslides across northwestern Argentina (2014–2026) using multi-temporal Sentinel-1 and ALOS-2 InSAR stacks.&lt;/p&gt;
-  &lt;ul&gt;
-    &lt;li&gt;Covariance-aware phase linking (MiaplPy / MintPy) to boost coherent pixel density on steep, arid-to-semi-arid Andean hillslopes.&lt;/li&gt;
-    &lt;li&gt;2D/3D velocity decomposition and spatial clustering to classify active kinematic domains.&lt;/li&gt;
-    &lt;li&gt;Linking seasonal acceleration pulses to precipitation, snowmelt, and hydrometeorological forcing.&lt;/li&gt;
-  &lt;/ul&gt;
-&lt;/div&gt;</code></pre>
-</div>
-<div class="mma-card">
-<pre><code>&lt;div&gt;
-  &lt;span class="mma-badge"&gt;Atmospheric Mitigation · FRINGE 2026 &amp;amp; EGU&lt;/span&gt;
-  &lt;h3&gt;2. Tropospheric Delay Correction in High-Relief Terrain&lt;/h3&gt;
-  &lt;p&gt;Topography-correlated tropospheric delays often mimic or mask millimeter-per-year hillslope creep in deep valleys and mountain fronts.&lt;/p&gt;
-  &lt;ul&gt;
-    &lt;li&gt;Systematic evaluation of empirical phase-elevation models versus physics-based 3D ray-tracing and global weather reanalyses (ERA5, MERRA-2).&lt;/li&gt;
-    &lt;li&gt;Engineering credential-free cloud weather-model access (Google Research ARCO-ERA5 Zarr backend for &lt;code&gt;PyAPS&lt;/code&gt;) to eliminate CDS queue bottlenecks.&lt;/li&gt;
-    &lt;li&gt;Quantifying uncertainty reduction across diverse hydroclimatic regimes.&lt;/li&gt;
-  &lt;/ul&gt;
-&lt;/div&gt;</code></pre>
-</div>
-<div class="mma-card">
-<pre><code>&lt;div&gt;
-  &lt;span class="mma-badge mma-badge-indigo"&gt;NISAR L-Band &amp;amp; Sentinel-1&lt;/span&gt;
-  &lt;h3&gt;3. Multi-Observable Earthquake Geodesy&lt;/h3&gt;
-  &lt;p&gt;Resolving full 3D fault kinematics when conventional LOS InSAR suffers from near-fault decorrelation or north–south strike-slip blindness.&lt;/p&gt;
-  &lt;ul&gt;
-    &lt;li&gt;&lt;strong&gt;2026 Mw 7.0 Nagqu, Tibet (NISAR L-Band)&lt;/strong&gt;: Integrated wrapped/unwrapped InSAR, unwrapping-free complex phase gradients, $K=4$ circular-MLE Multiple Aperture Interferometry (MAI), and subpixel offsets—cutting far-field azimuth noise by 16.3% and cross-validating against NASA/JPL &lt;code&gt;GUNW&lt;/code&gt; &amp;amp; &lt;code&gt;GOFF&lt;/code&gt; (&lt;a href="https://doi.org/10.5281/zenodo.25703972"&gt;Zenodo DOI&lt;/a&gt;).&lt;/li&gt;
-    &lt;li&gt;&lt;strong&gt;2022 Zagros Sequence, Iran&lt;/strong&gt;: Multi-sensor InSAR + seismological fault inversion in the southeastern Fars arc (published in &lt;em&gt;Seismica&lt;/em&gt;, 2023).&lt;/li&gt;
-  &lt;/ul&gt;
-&lt;/div&gt;</code></pre>
-</div>
-<div class="mma-card">
-<pre><code>&lt;div&gt;
-  &lt;span class="mma-badge"&gt;Hydrogeodesy · IAG ICCC 2025&lt;/span&gt;
-  &lt;h3&gt;4. Aquifer Depletion &amp;amp; Coastal Land Subsidence&lt;/h3&gt;
-  &lt;p&gt;Quantifying irreversible aquifer-system compaction and coastal hazard exposure by coupling spaceborne geodesy with hydrogeological modeling.&lt;/p&gt;
-  &lt;ul&gt;
-    &lt;li&gt;Multi-year Sentinel-1 InSAR subsidence time-series across the Minab Coastal Plain (southern Iran).&lt;/li&gt;
-    &lt;li&gt;Joint analysis with GRACE gravimetric storage anomalies and inverse aquifer mechanics to constrain skeletal storage parameters.&lt;/li&gt;
-  &lt;/ul&gt;
-&lt;/div&gt;</code></pre>
-</div>
+ <div class="mma-card">
+ <div>
+ <span class="mma-badge">Ph.D. Dissertation · University of Potsdam</span>
+ <h3 class="anchored">1. Slow-Moving Landslide Dynamics in the Central Andes</h3>
+ <p>Investigating deep-seated and slow-moving bedrock landslides across northwestern Argentina (2014–2026) using multi-temporal Sentinel-1 and ALOS-2 InSAR stacks.</p>
+ <ul>
+ <li>Covariance-aware phase linking (MiaplPy / MintPy) to boost coherent pixel density on steep, arid-to-semi-arid Andean hillslopes.</li>
+ <li>2D/3D velocity decomposition and spatial clustering to classify active kinematic domains.</li>
+ <li>Linking seasonal acceleration pulses to precipitation, snowmelt, and hydrometeorological forcing.</li>
+ </ul>
+ </div>
+ </div>
+
+ <div class="mma-card">
+ <div>
+ <span class="mma-badge">Atmospheric Mitigation · FRINGE 2026 &amp; EGU</span>
+ <h3 class="anchored">2. Tropospheric Delay Correction in High-Relief Terrain</h3>
+ <p>Topography-correlated tropospheric delays often mimic or mask millimeter-per-year hillslope creep in deep valleys and mountain fronts.</p>
+ <ul>
+ <li>Systematic evaluation of empirical phase-elevation models versus physics-based 3D ray-tracing and global weather reanalyses (ERA5, MERRA-2).</li>
+ <li>Engineering credential-free cloud weather-model access (Google Research ARCO-ERA5 Zarr backend for <code>PyAPS</code>) to eliminate CDS queue bottlenecks.</li>
+ <li>Quantifying uncertainty reduction across diverse hydroclimatic regimes.</li>
+ </ul>
+ </div>
+ </div>
+
+ <div class="mma-card">
+ <div>
+ <span class="mma-badge mma-badge-indigo">NISAR L-Band &amp; Sentinel-1</span>
+ <h3 class="anchored">3. Multi-Observable Earthquake Geodesy</h3>
+ <p>Resolving full 3D fault kinematics when conventional LOS InSAR suffers from near-fault decorrelation or north–south strike-slip blindness.</p>
+ <ul>
+ <li><strong>2026 Mw 7.0 Nagqu, Tibet (NISAR L-Band)</strong>: Integrated wrapped/unwrapped InSAR, unwrapping-free complex phase gradients, <em>K</em> = 4 circular-MLE Multiple Aperture Interferometry (MAI), and subpixel offsets—cutting far-field azimuth noise by 16.3% and cross-validating against NASA/JPL <code>GUNW</code> &amp; <code>GOFF</code> (<a href="https://doi.org/10.5281/zenodo.25703972">Zenodo DOI</a>).</li>
+ <li><strong>2022 Zagros Sequence, Iran</strong>: Multi-sensor InSAR + seismological fault inversion in the southeastern Fars arc (published in <em>Seismica</em>, 2023).</li>
+ </ul>
+ </div>
+ </div>
+
+ <div class="mma-card">
+ <div>
+ <span class="mma-badge">Hydrogeodesy · IAG ICCC 2025</span>
+ <h3 class="anchored">4. Aquifer Depletion &amp; Coastal Land Subsidence</h3>
+ <p>Quantifying irreversible aquifer-system compaction and coastal hazard exposure by coupling spaceborne geodesy with hydrogeological modeling.</p>
+ <ul>
+ <li>Multi-year Sentinel-1 InSAR subsidence time-series across the Minab Coastal Plain (southern Iran).</li>
+ <li>Joint analysis with GRACE gravimetric storage anomalies and inverse aquifer mechanics to constrain skeletal storage parameters.</li>
+ </ul>
+ </div>
+ </div>
 </div>
 <hr>
 </section>
