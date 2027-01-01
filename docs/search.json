@@ -1,33 +1,5 @@
 [
   {
-    "objectID": "publications.html",
-    "href": "publications.html",
-    "title": "Publications & Open Datasets",
-    "section": "",
-    "text": "🎓 Google Scholar Profile\n 🆔 ORCID: 0000-0003-3735-178X"
-  },
-  {
-    "objectID": "publications.html#peer-reviewed-journal-articles-archival-proceedings",
-    "href": "publications.html#peer-reviewed-journal-articles-archival-proceedings",
-    "title": "Publications & Open Datasets",
-    "section": "Peer-Reviewed Journal Articles & Archival Proceedings",
-    "text": "Peer-Reviewed Journal Articles & Archival Proceedings\n\n \n \n Seismica\n 2023\n \n The July–December 2022 earthquake sequence in the southeastern Fars arc of Zagros mountains, Iran\n M. Metz, B. Maleki Asayesh, M. Mohseni Aref, et al.\n Seismica, vol. 2, no. 2, Oct. 2023\n DOI: 10.26443/seismica.v2i2.953\n \n\n \n \n Geodesy and Geodynamics\n 2020\n \n Determination of Istanbul geoid using GNSS/levelling and valley cross levelling data\n M. Albayrak, M.T. Özlüdemir, M.M. Aref, and K. Halicioglu\n Geodesy and Geodynamics, vol. 11, 2020\n \n\n \n \n Boletim de Ciências Geodésicas\n 2020\n \n The use of the automated digital zenith camera system in Istanbul for the determination of astrogeodetic vertical deflection\n M. Albayrak, K. Halicioğlu, M.T. Özlüdemir, B. Başoğlu, R. Deniz, A.R.B. Tyler, and M.M. Aref\n Boletim de Ciências Geodésicas, vol. 25, no. 4, 2020\n \n\n \n \n ISPRS Archives\n 2015\n \n Automatic Ship Detection in Single-Pol SAR Images Using Texture Feature in Artificial Neural Networks\n E. Khesali, H. Enayati, M. Modiri, and M. Mohseni Aref\n Int. Arch. Photogramm. Remote Sens. Spat. Inf. Sci., vol. XL-1-W5, pp. 395–399, Dec. 2015\n \n\n \n \n ISPRS Archives\n 2015\n \n Multi-Band InSAR Analysis of Subsidence Development Based on the Long-Period Time Series\n F. Çomut, A. Üstün, M. Lazecký, and M. Mohseni Aref\n Int. Arch. Photogramm. Remote Sens. Spat. Inf. Sci., vol. XL-1-W5, pp. 115–121, Dec. 2015"
-  },
-  {
-    "objectID": "publications.html#open-scientific-datasets",
-    "href": "publications.html#open-scientific-datasets",
-    "title": "Publications & Open Datasets",
-    "section": "Open Scientific Datasets",
-    "text": "Open Scientific Datasets\n\n \n \n Zenodo · CC-BY-4.0\n 2026\n \n NISAR L-Band 4-Product Coseismic Geodetic Suite for the 22 October 2026 Mw 7.0 Nagqu, Tibet Earthquake (InSAR, Unwrapping-Free Complex Phase Gradients, K=4 Circular-MLE MAI, and Azimuth Offsets)\n M. Mohseni Aref\n Zenodo Open Repository (GeoTIFFs, HDF5 cubes, and validation benchmarks against NASA/JPL GUNW & GOFF)\n DOI: 10.5281/zenodo.25703972"
-  },
-  {
-    "objectID": "publications.html#conference-contributions-workshop-proceedings-20112026",
-    "href": "publications.html#conference-contributions-workshop-proceedings-20112026",
-    "title": "Publications & Open Datasets",
-    "section": "Conference Contributions & Workshop Proceedings (2011–2026)",
-    "text": "Conference Contributions & Workshop Proceedings (2011–2026)\n\n \n ESA FRINGE2026\n Evaluation of Tropospheric Delay Correction Methods for InSAR Time-Series Analysis in the Southern Central Andes\n M. Mohseni Aref and B. Bookhagen · ESA FRINGE 2026 Workshop, Kraków, Poland\n \n\n \n IAG ICCC2025\n Groundwater depletion and land subsidence in the Minab Coastal Plain: Insights from InSAR time-series and aquifer modelling\n M. Mohseni Aref and H. Kamali · 3rd ICCC Workshop: Geodesy for Climate Research, IAG\n \n\n \n EGU2024\n Impact of Tropospheric Delay Correction on the Quality of Landslide Mapping in the Southern Central Andes, Northwestern Argentina\n M. Mohseni Aref, B. Bookhagen, and M.R. Strecker · EGU General Assembly 2024, Vienna, Austria\n DOI: 10.5194/egusphere-egu24-12522\n \n\n \n EGU2023\n Using InSAR time series to characterize landslide deformation dynamics in the south-central Andes\n M. Mohseni Aref, B. Bookhagen, and M.R. Strecker · EGU General Assembly 2023, Vienna, Austria\n DOI: 10.5194/egusphere-egu23-11528\n \n\n \n EGU2022\n Kinematics Characterization of Slow-Moving Landslide using InSAR Time Series Analysis in the South-Central Andes of NW Argentina\n M. Mohseni Aref, B. Bookhagen, and M.R. Strecker · EGU General Assembly 2022, Vienna, Austria\n DOI: 10.5194/egusphere-egu22-10716\n \n\n \n SAR Interferometry2021\n Interpretation of Mw 6.8 Elazığ Earthquake (24.01.2020) Crisis Management System in terms of Satellite-Borne Radar Interferometry Observations\n F.C. Çomut and M. Mohseni Aref · Advances in the Science and Applications of SAR Interferometry, May–Jun 2021\n \n\n \n EGU2021\n Evolution of Large Bedrock Landslides in the South-Central Andes of NW Argentina\n M. Mohseni Aref, B. Bookhagen, and M.R. Strecker · EGU General Assembly 2021\n DOI: 10.5194/egusphere-egu21-14234\n \n\n \n EGU2020\n Seasonal active landsliding and hillslope activity in the southern Central Andes of NW Argentina\n M. Mohseni Aref, B. Bookhagen, T. Smith, and M.R. Strecker · EGU General Assembly 2020\n DOI: 10.5194/egusphere-egu2020-19679\n \n\n \n EGU2019\n Geodetic Observation and Analysis of Land Deformation in Northwest of Iran\n M. Mohseni Aref and E. Tari · EGU General Assembly Conference Abstracts, vol. 21, 2019\n \n\n \n Symposium2018\n Implementation of satellite SAR interferometry for digitalization of landslide-based disaster-prone areas: A pilot study of Denizli District\n F.C. Çomut and M. Mohseni Aref · 2nd National Landslide Symposium, 2018\n \n\n \n EGU2016\n Interseismic accumulation across the Khoy fault from InSAR measurement\n M. Mohseni Aref, Z. Çakır, and S. Karimzadeh · EGU General Assembly Conference Abstracts, vol. 18, p. 828, 2016\n \n\n \n AGU Fall Meeting2015\n Monitoring of Three Case Studies of Creeping Landslides in Ecuador Using L-band SAR Interferometry (InSAR)\n T. Torres and M. Mohseni Aref · AGU Fall Meeting, San Francisco, CA, 2015\n \n\n \n ESA FRINGE2011\n InSAR time series analysis of land deformation: northwest of Iran\n M. Mohseni Aref and M. Motagh · Advances in the Science and Applications of SAR Interferometry (FRINGE), Frascati (Rome), Italy, Sep. 2011"
-  },
-  {
     "objectID": "projects.html",
     "href": "projects.html",
     "title": "Projects & Open-Source Software",
@@ -56,165 +28,46 @@
     "text": "Research & Production Pipelines\n\n \n \n HPC & GPU SAR\n HPC-Scale InSAR & GPU Coregistration Pipelines\n SLURM job-array workflows for multi-terabyte Sentinel-1, ALOS-2, and NISAR L-band stacks using ISCE2/ISCE3, MintPy, MiaplPy, and multiscale GPU ZNCC + Doppler-aware 8-tap SLC resampling.\n \n SLURM\n CUDA / GPU\n ISCE2/3\n MintPy / MiaplPy\n \n \n \n\n \n \n Machine Learning\n Automated Deformation Regime Classification\n Spatial clustering (K-means, DBSCAN) and feature extraction over multi-temporal InSAR velocity cubes to delineate active slow-moving landslide boundaries and export GIS-ready hazard layers.\n \n scikit-learn\n GeoPandas\n xarray\n QGIS / ArcGIS\n \n \n \n\n \n \n Multi-Sensor Geodesy\n GNSS + InSAR + LiDAR & Optical Offset Fusion\n Joint geodetic workflows combining GAMIT/GLOBK continuous GNSS, multi-temporal LiDAR DEM differencing (LAStools, CloudCompare), optical cross-correlation (COSI-Corr), and Bayesian fault inversion (Pyrocko/Kite/Grond).\n \n GAMIT/GLOBK\n Pyrocko / Grond\n LAStools\n COSI-Corr\n \n \n \n\n \n \n Industry Analytics · Statista Strategy\n Automated Data Validation & Indexing CLI Suite\n Production Python pipelines for schema/encoding validation, TF-IDF and fuzzy entity matching, reliability scoring, and structured audit reporting developed at Statista Strategy (Berlin, 2025).\n \n pandas\n pytest\n CLI\n Data QA"
   },
   {
-    "objectID": "research.html",
-    "href": "research.html",
-    "title": "Research",
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About Me",
     "section": "",
-    "text": "My research advances quantitative spaceborne radar geodesy to measure how Earth’s crust and hillslopes deform across timescales from seconds (coseismic rupture) to decades (slow bedrock landslides and aquifer compaction). A central theme of my work is separating genuine geophysical signal from propagation and estimator artifacts—whether stratified tropospheric delays in 4-km Andean relief, \\(2\\pi\\) phase-unwrapping ambiguities near fault ruptures, or closure-phase biases from soil-moisture transients."
+    "text": "Mohammad Mohseni Aref\n\n\n\nI am a Ph.D. candidate in Remote Sensing at the Institute of Geosciences, University of Potsdam (Germany), supervised by Prof. Dr. Bodo Bookhagen. My work sits at the intersection of spaceborne radar geodesy, geophysics, and geospatial data science.\nAcross mountainous belts, active fault zones, and coastal aquifers, I design scalable computational pipelines that transform multi-terabyte radar and optical satellite archives into millimeter-precision physical observables—making every modeling assumption, uncertainty estimate, and software component inspectable and reproducible."
   },
   {
-    "objectID": "research.html#research-vision",
-    "href": "research.html#research-vision",
-    "title": "Research",
-    "section": "",
-    "text": "My research advances quantitative spaceborne radar geodesy to measure how Earth’s crust and hillslopes deform across timescales from seconds (coseismic rupture) to decades (slow bedrock landslides and aquifer compaction). A central theme of my work is separating genuine geophysical signal from propagation and estimator artifacts—whether stratified tropospheric delays in 4-km Andean relief, \\(2\\pi\\) phase-unwrapping ambiguities near fault ruptures, or closure-phase biases from soil-moisture transients."
+    "objectID": "about.html#core-areas-of-practice",
+    "href": "about.html#core-areas-of-practice",
+    "title": "About Me",
+    "section": "Core Areas of Practice",
+    "text": "Core Areas of Practice\n\n \n \n Radar Remote Sensing\n InSAR & SAR Signal Physics\n \n Multi-temporal InSAR time-series processing (Sentinel-1, NISAR L-band, ALOS-2)\n Covariance phase linking, closure-phase analysis, and K = 4 circular-MLE MAI\n Tropospheric and ionospheric delay modeling (ERA5/ARCO-ERA5, MERRA-2)\n Physics-based dielectric and polarimetric SAR simulation (NavaSAR)\n \n \n \n\n \n \n Geospatial Data Science\n Scalable Pipelines & QA\n \n Reproducible data cubes and workflows with NumPy, pandas, GeoPandas, xarray, and Dask\n Spatial clustering and machine learning for deformation regime classification\n Deterministic + spatial + LLM entity resolution (fuzzy_llm_matcher)\n SLURM HPC and GPU-accelerated processing pipelines\n \n \n \n\n \n \n Earth System Applications\n Hazards & Hydrogeodesy\n \n Landslide kinematics: Slow-moving bedrock landslides and hydrological forcing in the Andes\n Earthquake geodesy: Multi-observable coseismic slip and fault inversion\n Coastal subsidence: Integrating InSAR, GRACE, and groundwater modeling\n Scientific cartography: Publication-grade GMT 6 & PyGMT automation (GMT-Farsi)"
   },
   {
-    "objectID": "research.html#core-research-themes",
-    "href": "research.html#core-research-themes",
-    "title": "Research",
-    "section": "Core Research Themes",
-    "text": "Core Research Themes\n\n \n \n Ph.D. Dissertation · University of Potsdam\n 1. Slow-Moving Landslide Dynamics in the Central Andes\n Investigating deep-seated and slow-moving bedrock landslides across northwestern Argentina (2014–2026) using multi-temporal Sentinel-1 and ALOS-2 InSAR stacks.\n \n Covariance-aware phase linking (MiaplPy / MintPy) to boost coherent pixel density on steep, arid-to-semi-arid Andean hillslopes.\n 2D/3D velocity decomposition and spatial clustering to classify active kinematic domains.\n Linking seasonal acceleration pulses to precipitation, snowmelt, and hydrometeorological forcing.\n \n \n \n\n \n \n Atmospheric Mitigation · FRINGE 2026 & EGU\n 2. Tropospheric Delay Correction in High-Relief Terrain\n Topography-correlated tropospheric delays often mimic or mask millimeter-per-year hillslope creep in deep valleys and mountain fronts.\n \n Systematic evaluation of empirical phase-elevation models versus physics-based 3D ray-tracing and global weather reanalyses (ERA5, MERRA-2).\n Engineering credential-free cloud weather-model access (Google Research ARCO-ERA5 Zarr backend for PyAPS) to eliminate CDS queue bottlenecks.\n Quantifying uncertainty reduction across diverse hydroclimatic regimes.\n \n \n \n\n \n \n NISAR L-Band & Sentinel-1\n 3. Multi-Observable Earthquake Geodesy\n Resolving full 3D fault kinematics when conventional LOS InSAR suffers from near-fault decorrelation or north–south strike-slip blindness.\n \n 2026 Mw 7.0 Nagqu, Tibet (NISAR L-Band): Integrated wrapped/unwrapped InSAR, unwrapping-free complex phase gradients, K = 4 circular-MLE Multiple Aperture Interferometry (MAI), and subpixel offsets—cutting far-field azimuth noise by 16.3% and cross-validating against NASA/JPL GUNW & GOFF (Zenodo DOI).\n 2022 Zagros Sequence, Iran: Multi-sensor InSAR + seismological fault inversion in the southeastern Fars arc (published in Seismica, 2023).\n \n \n \n\n \n \n Hydrogeodesy · IAG ICCC 2025\n 4. Aquifer Depletion & Coastal Land Subsidence\n Quantifying irreversible aquifer-system compaction and coastal hazard exposure by coupling spaceborne geodesy with hydrogeological modeling.\n \n Multi-year Sentinel-1 InSAR subsidence time-series across the Minab Coastal Plain (southern Iran).\n Joint analysis with GRACE gravimetric storage anomalies and inverse aquifer mechanics to constrain skeletal storage parameters."
+    "objectID": "about.html#academic-professional-trajectory",
+    "href": "about.html#academic-professional-trajectory",
+    "title": "About Me",
+    "section": "Academic & Professional Trajectory",
+    "text": "Academic & Professional Trajectory\n\nEducation\n\nPh.D. Candidate in Remote Sensing — Institute of Geosciences, University of Potsdam, Germany (2020–2026)\nDissertation: Landslide Dynamics and Tropospheric Delay Mitigation in the Southern Central Andes (Supervisor: Prof. Dr. Bodo Bookhagen)\nM.Sc. in Water Resources Engineering — Azad University, Shiraz, Iran (2011)\nB.Sc. in Water Engineering — Shahid Bahonar University of Kerman, Iran (2007)\n\n\n\nProfessional Experience\n\nData Science Analytics (Working Student) — Statista Strategy, Berlin, Germany (Apr 2025 – Aug 2025)\nBuilt automated Python data-quality control, fuzzy/geospatial entity matching, schema validation, and reproducible CLI analytics pipelines.\nDoctoral Researcher & Student Research Assistant — University of Potsdam, Germany (2020–2026)\nMulti-temporal InSAR, HPC SAR processing workflows, tropospheric correction benchmarking, and multi-sensor geodetic integration.\nScientific Researcher — EFTAS Remote Sensing Technology, Münster, Germany (2020)\nApplied radar interferometry and operational deformation monitoring.\nVisiting Researcher — University of Potsdam, Germany (2018–2019)\nGeospatial Research Assistant — Istanbul Technical University (ITU), Turkey (2015–2018)\nGeodetic deformation monitoring, GNSS/levelling geoid determination, and InSAR fault-zone studies."
   },
   {
-    "objectID": "research.html#methodological-computational-infrastructure",
-    "href": "research.html#methodological-computational-infrastructure",
-    "title": "Research",
-    "section": "Methodological & Computational Infrastructure",
-    "text": "Methodological & Computational Infrastructure\n\nSAR Physics & Closure Phase: Developing open analytical and numerical models in NavaSAR to forward-simulate dielectric mixtures, speckle statistics, polarimetric covariance, and soil-moisture-induced closure-phase triplets.\nOptimization & Phase Unwrapping: Benchmarking local residue/branch-cut methods against global minimum-cost flow, graph-cut, robust \\(L_p\\), and 3D space-time unwrapping formulations in Parvaneh.\nGeodetic Spectral Analysis: xarray-native spectral and harmonic characterization of geodetic displacement time series in Tanin.\nHPC & GPU Acceleration: SLURM job-array pipelines and GPU ZNCC/Doppler-aware SLC coregistration capable of aligning mixed-CRID L-band RSLC pairs to &lt; 0.06 px held-out NMAD in seconds."
+    "objectID": "about.html#specialized-international-training",
+    "href": "about.html#specialized-international-training",
+    "title": "About Me",
+    "section": "Specialized International Training",
+    "text": "Specialized International Training\n\nGNSS Data Processing and Analysis — EarthScope Consortium (2024)\nComputer Vision for Earth Observation — IEEE GRSS Image Analysis and Data Fusion (IADF) (2022)\nGNSS Interferometric Reflectometry (GNSS-IR) — UNAVCO (2021)\nMachine Learning with AMD GPUs / ROCm — High-Performance Computing Center Stuttgart (HLRS) (2021)\nTechniques to Study Surface Deformation — RWTH Aachen University (2020)\nHPC for Computational Seismology — High-Performance Computing Center Stuttgart (HLRS) (2020)\nAdvanced Workshop on Earthquake Fault Mechanics — Abdus Salam ICTP, Trieste, Italy (2019)\nEarth Surface Dynamics Summer School — University of Potsdam (2018)"
   },
   {
-    "objectID": "research.html#institutional-collaborations",
-    "href": "research.html#institutional-collaborations",
-    "title": "Research",
-    "section": "Institutional Collaborations",
-    "text": "Institutional Collaborations\n\nUniversity of Potsdam, Institute of Geosciences (Germany) — Earth surface dynamics, geomorphology, and radar remote sensing (Prof. Dr. Bodo Bookhagen, Prof. Dr. Manfred R. Strecker)\nGFZ Helmholtz Centre for Geosciences (Potsdam, Germany) — Earthquake seismology and tectonic geodesy\nEFTAS Remote Sensing Technology (Münster, Germany) — Operational SAR deformation monitoring\nIstanbul Technical University (ITU) (Turkey) — Astrogeodetic/GNSS geoid modeling and tectonic InSAR\n\nExplore Open-Source Software & Tools → View Publications & Datasets →"
+    "objectID": "about.html#technical-stack-languages",
+    "href": "about.html#technical-stack-languages",
+    "title": "About Me",
+    "section": "Technical Stack & Languages",
+    "text": "Technical Stack & Languages\n\n\n\n\n\n\n\nDomain\nTools & Ecosystem\n\n\n\n\nSAR & InSAR Toolchains\nISCE2, ISCE3, MintPy, MiaplPy, Dolphin, StaMPS, GMTSAR, SNAP, SARscape, PyAPS, TRAIN\n\n\nProgramming\nPython (expert), Bash, MATLAB, R, C/C++, IDL\n\n\nScientific Python & ML\nNumPy, SciPy, pandas, GeoPandas, xarray, rioxarray, Dask, scikit-learn, PyTorch, pytest\n\n\nGeodesy & Geophysics\nGAMIT/GLOBK, GNSS-IR (gnssrefl), Pyrocko, Kite, Grond, ObsPy\n\n\nGIS & Cartography\nGMT 6, PyGMT, QGIS, ArcGIS Pro, GDAL/OGR, LAStools, MicMac, Ames Stereo Pipeline, PostGIS\n\n\nLanguages\nPersian (Native) · English (Professional, C1) · Arabic (Intermediate, B1) · German (Elementary, A2)"
   },
   {
-    "objectID": "blog/fuzzy-matching-with-geographic-context/index.html",
-    "href": "blog/fuzzy-matching-with-geographic-context/index.html",
-    "title": "From Fuzzy Strings to Reliable Geographic Entity Resolution",
-    "section": "",
-    "text": "Two records can refer to the same place even when spelling, transliteration, punctuation, or administrative naming differs. The challenge is that a high string score is not proof of identity. fuzzy_llm_matcher treats matching as a confidence problem rather than a single similarity calculation."
-  },
-  {
-    "objectID": "blog/fuzzy-matching-with-geographic-context/index.html#a-small-example",
-    "href": "blog/fuzzy-matching-with-geographic-context/index.html#a-small-example",
-    "title": "From Fuzzy Strings to Reliable Geographic Entity Resolution",
-    "section": "A small example",
-    "text": "A small example\nSuppose a reference table contains Berlin Hauptbahnhof, while an incoming table contains Berlin Hbf. A token-based fuzzy score may identify the right candidate. But for two records named Springfield, the best text match can still be wrong if the coordinates are thousands of kilometres apart.\nThe matcher therefore combines several signals:\n\\[S_{\\mathrm{text}}=\\operatorname{WRatio}(x,y),\\]\nand, when coordinates are available, a distance score that declines to zero at a chosen maximum distance \\(d_{\\max}\\):\n\\[S_{\\mathrm{geo}}=100\\max\\left(0,1-\\frac{d(x,y)}{d_{\\max}}\\right).\\]\nThe final decision is supported by the score margin to the second-best candidate, reliability rules, and—only for ambiguous cases—an optional LLM review. This separation is important: the language model can explain an uncertain pair, but deterministic scores and coordinates keep the bulk workflow inspectable."
-  },
-  {
-    "objectID": "blog/fuzzy-matching-with-geographic-context/index.html#why-the-reliability-layer-matters",
-    "href": "blog/fuzzy-matching-with-geographic-context/index.html#why-the-reliability-layer-matters",
-    "title": "From Fuzzy Strings to Reliable Geographic Entity Resolution",
-    "section": "Why the reliability layer matters",
-    "text": "Why the reliability layer matters\nFor each left-hand record, the package returns the best candidates, fuzzy_score, the margin to the next candidate, geographic proximity, and a label such as high, medium_review, low, or reject. A match with score 96 and a large margin is different from a score 96 where three alternatives score 95.5.\nThe notebooks include synthetic benchmarks, company-name matching, multilingual place names, OpenStreetMap/Wikidata examples, and Iran administrative divisions. They also produce maps and reports so that accepted matches can be audited spatially instead of being trusted as an opaque join."
-  },
-  {
-    "objectID": "blog/fuzzy-matching-with-geographic-context/index.html#a-useful-application",
-    "href": "blog/fuzzy-matching-with-geographic-context/index.html#a-useful-application",
-    "title": "From Fuzzy Strings to Reliable Geographic Entity Resolution",
-    "section": "A useful application",
-    "text": "A useful application\nHistorical gazetteers often contain inconsistent names across years: abbreviations, Persian/Latin transliterations, renamed districts, and changed administrative boundaries. A practical workflow is to generate a small candidate set with fuzzy text matching, block candidates spatially, use distance and score margins to assign reliability, and send only the ambiguous remainder for review. This makes the expensive part proportional to uncertainty rather than to the size of the whole table.\nThe broader principle is simple: similarity proposes; evidence decides."
-  },
-  {
-    "objectID": "blog/nisar-nagqu-m70-earthquake-4product-suite/index.html",
-    "href": "blog/nisar-nagqu-m70-earthquake-4product-suite/index.html",
-    "title": "Mapping the 2026 Mw 7.0 Nagqu, Tibet Earthquake with NISAR L-Band: InSAR, Complex Phase Gradients, Multi-Aperture MAI, and Offsets",
-    "section": "",
-    "text": "On 22 October 2026, a shallow Mw 7.0 oblique normal-faulting earthquake struck northeastern Nagqu, Tibet (USGS us6000u43g, 32.3805°N, 93.7900°E, depth 18 km, fault strike 192°, rake −118.7°, peak slip 5.53 m). Because the fault strikes nearly parallel to NISAR’s descending flight track (196.4°, only 4.4° apart), conventional LOS InSAR primarily captures the dominant normal dip-slip component while remaining nearly blind (&lt; 5% sensitivity) to fault-parallel strike-slip motion—whereas MAI directly captures ~99.7% (\\(\\cos 4.4^\\circ\\)) of the horizontal strike-slip component.\nFrom this single 12-day pair, we generated four complementary coseismic products:"
-  },
-  {
-    "objectID": "blog/nisar-nagqu-m70-earthquake-4product-suite/index.html#why-four-complementary-sar-products",
-    "href": "blog/nisar-nagqu-m70-earthquake-4product-suite/index.html#why-four-complementary-sar-products",
-    "title": "Mapping the 2026 Mw 7.0 Nagqu, Tibet Earthquake with NISAR L-Band: InSAR, Complex Phase Gradients, Multi-Aperture MAI, and Offsets",
-    "section": "Why four complementary SAR products?",
-    "text": "Why four complementary SAR products?\nConventional line-of-sight (LOS) InSAR provides high precision across the far field, yet near-field decorrelation, steep displacement gradients, and near-insensitivity to north–south fault slip often leave key rupture features obscured. Pairing four complementary observables resolves all three blind spots:\n\nWrapped & Unwrapped L-Band InSAR (Panels a–b): NISAR’s 24.4 cm L-band wavelength (12.2 cm/fringe) preserves crisp butterfly fringes right up to the high-strain fault core, capturing the ±0.8 m ionosphere-corrected LOS step across the rupture.\nUnwrapping-Free Complex Phase Gradients (Panels c–d): Following Sandwell & Price (1998) and Xu et al. (2020, Science), we differentiate the Gaussian-smoothed real and imaginary components \\((R_f, I_f)\\) of the wrapped complex interferogram directly via the chain rule:\n\n\\[g_x = \\frac{R_f I_x - I_f R_x}{R_f^2 + I_f^2}, \\qquad g_y = \\frac{R_f I_y - I_f R_y}{R_f^2 + I_f^2}\\]\nBecause this operates purely on wrapped complex numbers, it is completely immune to \\(2\\pi\\) unwrapping errors. High-pass background removal (detrend = 3.5 km, sigma = 100 m, 40 m posting) acts as a spatial strain filter that illuminates not only the main NNE-striking rupture trace in Panel (c), but also a razor-sharp ENE/E–W conjugate surface fracture south of the epicenter in Panel (d) that is barely visible in unwrapped LOS alone. - Multi-Sub-Aperture \\(K=4\\) Circular-MLE MAI (Panel e): Splitting NISAR’s 1273.6 Hz common azimuth bandwidth into \\(K=4\\) overlapping sub-apertures and solving in the complex circular domain cuts far-field azimuth noise by 16.3% relative to conventional \\(K=2\\) common-band MAI (11.09 → 9.28 cm raw MAD; 2.80 cm at 0.8 km posting) while preserving the sharp 0.91 m near-field fault step. - Subpixel Azimuth Offsets (Panel f): Independent pixel tracking (NASA/JPL Validated GUNW alongTrackOffset and GPU ZNCC offsets) provides an unwrapping-free cross-check confirming the exact same red-north / blue-south along-track slip lobes."
-  },
-  {
-    "objectID": "blog/nisar-nagqu-m70-earthquake-4product-suite/index.html#cross-validation-against-nasajpl-validated-gunw-usgs-finite-fault-model",
-    "href": "blog/nisar-nagqu-m70-earthquake-4product-suite/index.html#cross-validation-against-nasajpl-validated-gunw-usgs-finite-fault-model",
-    "title": "Mapping the 2026 Mw 7.0 Nagqu, Tibet Earthquake with NISAR L-Band: InSAR, Complex Phase Gradients, Multi-Aperture MAI, and Offsets",
-    "section": "Cross-validation against NASA/JPL Validated GUNW & USGS Finite-Fault Model",
-    "text": "Cross-validation against NASA/JPL Validated GUNW & USGS Finite-Fault Model\nTo verify both sign and scale independently, we compared the K=2 and K=4 MAI maps directly against NASA/JPL’s official Validated P05036 GUNW alongTrackOffset and the USGS finite-fault surface deformation model projected into NISAR’s descending flight azimuth (196.4°).\n\n\n\nComparison of K=2 Common-Band MAI, K=4 Circular-MLE MAI, NASA/JPL Validated GUNW alongTrackOffset, GUNW LOS, USGS Finite-Fault Model, and 12-day MAI coherence.\n\n\n\n\n\nAcross-fault swath profile A-A’ and near-field hexbin validation of K=4 Circular-MLE MAI versus NASA/JPL Validated GUNW alongTrackOffset.\n\n\n\n\n\n\n\n\n\n\n\nProduct / Estimator (T091D/F072, Clean Interior)\nFar-Field MAD (lat &gt; 32.65°N)\nNear-Field p99 − p01\nCorr. vs. NASA GUNW Az\n\n\n\n\nK=2 Common-Band MAI (142 m)\n11.09 cm\n1.04 m\n—\n\n\nK=4 Circular-MLE MAI (142 m raw)\n9.28 cm (−16.3%)\n0.910 m\n0.500 (unsmoothed)\n\n\nK=4 Circular-MLE MAI (0.8 km matched)\n2.80 cm\n0.596 m\n+0.868 (RMSE = 12.7 cm)\n\n\nNASA/JPL Official Validated GUNW alongTrackOffset\n3.17 cm\n0.591 m\n1.000 (benchmark)\n\n\nGPU ZNCC Azimuth Offset\n8.72 cm\n0.365 m\n—\n\n\nUSGS Finite-Fault Model (projected to azimuth)\n—\n0.545 m\n+0.548 (+0.496 vs K=4)\n\n\n\nAt matched 0.8 km spatial resolution, \\(K=4\\) circular-MLE MAI is slightly quieter than NASA/JPL’s official pixel-tracking offset (2.80 cm vs. 3.17 cm far-field MAD) and agrees with it to 0.8% in peak-to-peak near-field rupture amplitude (0.596 m vs. 0.591 m) with r = +0.868."
-  },
-  {
-    "objectID": "blog/nisar-nagqu-m70-earthquake-4product-suite/index.html#comparison-with-high-resolution-nasajpl-goff-layers-13",
-    "href": "blog/nisar-nagqu-m70-earthquake-4product-suite/index.html#comparison-with-high-resolution-nasajpl-goff-layers-13",
-    "title": "Mapping the 2026 Mw 7.0 Nagqu, Tibet Earthquake with NISAR L-Band: InSAR, Complex Phase Gradients, Multi-Aperture MAI, and Offsets",
-    "section": "Comparison with High-Resolution NASA/JPL GOFF (Layers 1–3)",
-    "text": "Comparison with High-Resolution NASA/JPL GOFF (Layers 1–3)\nBecause the pixelOffsets layer inside GUNW is computed with coarse windows to aid coregistration, we also benchmarked \\(K=4\\) circular-MLE MAI directly against NASA/JPL’s dedicated high-resolution Validated P05036 Geocoded Offsets (GOFF) product (80 m posting) across all three multi-window layers (layer1: 32×32, layer2: 64×32, layer3: 128×64).\n\n\n\nDirect comparison of K=4 Circular-MLE MAI against NASA/JPL Validated GOFF Layers 1-3, across-fault swath profile, and near-field scatter.\n\n\n\n\n\n\n\n\n\n\n\n\n\nProduct / Layer\nWindow / Posting\nFar-Field MAD\nBlunders (\\|d\\| ≥ 1.5 m)\nNear-Field p99 − p01\nCorr. vs K=4 MAI (0.5 km)\n\n\n\n\nK=4 Circular-MLE MAI (raw / 0.5 km)\n~142 m / 0.5 km\n9.28 cm / 3.52 cm\n0.00%\n0.910 m\n1.000\n\n\nNASA GOFF Layer 1\n32 × 32 px (80 m)\n9.36 cm\n5.51%\n1.131 m\n+0.581 (RMSE 20.7 cm)\n\n\nNASA GOFF Layer 2\n64 × 32 px (80 m)\n7.55 cm\n1.33%\n0.965 m\n+0.681 (RMSE 17.5 cm)\n\n\nNASA GOFF Layer 3\n128 × 64 px (80 m)\n6.26 cm\n0.03%\n0.829 m\n+0.829 (RMSE 14.6 cm)\n\n\n\nGOFF Layer 3 (128×64) and \\(K=4\\) MAI complement each other well: GOFF fills in completely decorrelated near-fault zones, while phase-based MAI avoids the ~5.5% gross correlation blunders seen in GOFF Layer 1 on steep Tibetan ridges and delivers lower far-field noise at matched 0.5 km resolution (3.52 cm vs. 6.26 cm MAD)."
-  },
-  {
-    "objectID": "blog/nisar-nagqu-m70-earthquake-4product-suite/index.html#practical-nisar-lessons-mixed-crid-ionosphere-and-truncated-frame-edges",
-    "href": "blog/nisar-nagqu-m70-earthquake-4product-suite/index.html#practical-nisar-lessons-mixed-crid-ionosphere-and-truncated-frame-edges",
-    "title": "Mapping the 2026 Mw 7.0 Nagqu, Tibet Earthquake with NISAR L-Band: InSAR, Complex Phase Gradients, Multi-Aperture MAI, and Offsets",
-    "section": "Practical NISAR lessons: Mixed CRID, ionosphere, and truncated frame edges",
-    "text": "Practical NISAR lessons: Mixed CRID, ionosphere, and truncated frame edges\nThree engineering details proved essential for clean L-band results on this pair:\n\nMixed-CRID (P05023 → P05036) Range/Azimuth Coregistration: The pre-earthquake RSLC (2026-10-18, Provisional P05023) and post-earthquake RSLC (2026-10-30, Validated P05036) had a large geometric shift (rshift = −71.30 px, ashift = −94.25 px plus affine stretch). Multiscale GPU ZNCC matching solved the 2D affine alignment across 330/480 forward–backward consistent far-field chips in 1.05 s on a Tesla V100 to 0.0307 px range / 0.0571 px azimuth held-out NMAD, followed by Doppler-aware 8-tap resampling (fdd1 = −554.2 Hz, 5.69 s). Frequency-A azimuth spectra retained 99.8% common bandwidth (1273.6 Hz), and because MAI is formed strictly within Frequency A, it is unaffected by the P05023 ↔︎ P05036 Frequency-B phase offset.\nIonospheric Correction Policy: Unwrapped InSAR LOS (Panel b) is ionosphere-corrected using NASA’s GUNW ionospherePhaseScreen. For along-track MAI (Panel e), mid-latitude Tibet (32.4°N) was ionospherically quiet (9.28 cm raw MAD), whereas differentiating the mixed-CRID GUNW ionospherePhaseScreen introduced 61.3 cm RMS derivative noise (attributable to the mixed-CRID Frequency-B offset and near-field unwrapping breaks). Rather than degrading a quiet scene, the clean K=4 MAI is kept as the primary product while the experimental iono-differentiated grid is archived separately in the dataset for transparency.\nTruncated POST Frame-Edge Guardrail: POST 2026-10-30 terminated 4 s earlier than PRE 2026-10-18 (123237 vs 123241), producing an ~8 km partial-aperture azimuth ramp along the southern border (−1.75 m in MAI and −1.91 m in NASA/JPL’s official Validated GUNW alongTrackOffset). Masking 8–10 km from truncated frame borders is essential when interpreting L-band azimuth products."
-  },
-  {
-    "objectID": "blog/nisar-nagqu-m70-earthquake-4product-suite/index.html#open-data-zenodo",
-    "href": "blog/nisar-nagqu-m70-earthquake-4product-suite/index.html#open-data-zenodo",
-    "title": "Mapping the 2026 Mw 7.0 Nagqu, Tibet Earthquake with NISAR L-Band: InSAR, Complex Phase Gradients, Multi-Aperture MAI, and Offsets",
-    "section": "Open Data (Zenodo)",
-    "text": "Open Data (Zenodo)\nAll GIS-ready GeoTIFFs (EPSG:4326 and 40 m EPSG:32646), unified HDF5 cubes, validation metrics, and 300-DPI GMT 6 figures are archived as an open CC-BY-4.0 dataset on Zenodo: https://zenodo.org/records/25703972 (DOI: 10.5281/zenodo.25703972).\n(NISAR L1 RSLC and L2 GUNW data courtesy of NASA/ISRO/ASF DAAC.)"
-  },
-  {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "Contact",
-    "section": "",
-    "text": "I am always glad to connect regarding radar remote sensing (InSAR/MAI), geospatial data science, open-source scientific software, or academic and industry R&D roles."
-  },
-  {
-    "objectID": "contact.html#direct-contact-affiliation",
-    "href": "contact.html#direct-contact-affiliation",
-    "title": "Contact",
-    "section": "Direct Contact & Affiliation",
-    "text": "Direct Contact & Affiliation\n\n \n \n Email & Location\n Electronic Mail\n \n Academic: mohseniaref@uni-potsdam.de\n Open-Source & General: mohseni.aref@gmail.com\n \n \n 📍 Current Base: Berlin / Potsdam, Germany\n ⏱️ Typical Response: Within 1–2 business days\n \n \n \n\n \n \n Institutional Address\n University of Potsdam\n \n Mohammad Mohseni Aref\n Institute of Geosciences\n University of Potsdam\n Karl-Liebknecht-Str. 24–25\n 14476 Potsdam, Germany"
-  },
-  {
-    "objectID": "contact.html#academic-developer-profiles",
-    "href": "contact.html#academic-developer-profiles",
-    "title": "Contact",
-    "section": "Academic & Developer Profiles",
-    "text": "Academic & Developer Profiles\n\n 💻 GitHub (@mohseniaref)\n 🎓 Google Scholar\n 🆔 ORCID (0000-0003-3735-178X)\n 🔗 LinkedIn\n 🦋 Bluesky\n 𝕏 X / Twitter"
-  },
-  {
-    "objectID": "contact.html#collaboration-consulting-themes",
-    "href": "contact.html#collaboration-consulting-themes",
-    "title": "Contact",
-    "section": "Collaboration & Consulting Themes",
-    "text": "Collaboration & Consulting Themes\n\n \n \n Scientific Collaboration\n Joint Research & Open Science\n \n Sentinel-1, NISAR L-band, and ALOS-2 deformation studies (landslides, earthquakes, subsidence)\n Tropospheric & ionospheric error mitigation in complex topography\n Open-source contributions around NavaSAR, Parvaneh, Tanin, and GMT-Farsi\n \n \n \n\n \n \n R&D & Advisory\n Roles & Technical Consulting\n \n Automated InSAR time-series and HPC/cloud SAR pipeline architecture\n Geospatial data engineering, validation, and ML/entity-resolution workflows\n Technical workshops on SAR interferometry, PyGMT/GMT 6, and scientific Python"
-  },
-  {
-    "objectID": "blog/phase-unwrapping-from-the-ground-up/index.html",
-    "href": "blog/phase-unwrapping-from-the-ground-up/index.html",
-    "title": "Phase Unwrapping from the Ground Up: Residues, Reliability, and Network Consistency",
-    "section": "",
-    "text": "An interferometric phase is an angle, so an instrument reports only its value modulo one turn. If the underlying phase is \\(\\phi\\), the measured wrapped phase is\n\\[w = \\operatorname{wrap}(\\phi) \\in [-\\pi,\\pi).\\]\nThe unwrapping problem is to recover a continuous phase field by estimating the missing integer \\(n\\) in\n\\[\\phi = w + 2\\pi n.\\]\nThe notebooks in Parvaneh make this idea concrete with small synthetic examples before applying the same reasoning to larger scenes."
-  },
-  {
-    "objectID": "blog/phase-unwrapping-from-the-ground-up/index.html#why-local-decisions-can-disagree",
-    "href": "blog/phase-unwrapping-from-the-ground-up/index.html#why-local-decisions-can-disagree",
-    "title": "Phase Unwrapping from the Ground Up: Residues, Reliability, and Network Consistency",
-    "section": "Why local decisions can disagree",
-    "text": "Why local decisions can disagree\nFor neighboring pixels \\(a\\) and \\(b\\), the shortest wrapped difference is\n\\[g_{ab}=W(w_b-w_a).\\]\nIf every measured difference came from a smooth scalar phase, integrating these differences around a closed cell would return zero. In practice, noise and steep gradients can produce a non-zero residue:\n\\[r = \\frac{g_{\\mathrm{top}}+g_{\\mathrm{right}}-g_{\\mathrm{bottom}}-g_{\\mathrm{left}}}{2\\pi}.\\]\nThe integer \\(r\\) is a useful diagnostic: it says that at least one edge in the loop needs an integer correction. Goldstein branch cuts isolate incompatible regions, while minimum-cost-flow methods distribute integer corrections so that the residue balance is respected."
-  },
-  {
-    "objectID": "blog/phase-unwrapping-from-the-ground-up/index.html#a-global-least-squares-view",
-    "href": "blog/phase-unwrapping-from-the-ground-up/index.html#a-global-least-squares-view",
-    "title": "Phase Unwrapping from the Ground Up: Residues, Reliability, and Network Consistency",
-    "section": "A global least-squares view",
-    "text": "A global least-squares view\nLet \\(D\\) be the edge-to-pixel incidence matrix and let \\(u\\) be the unknown unwrapped phase. A weighted least-squares reconstruction solves\n\\[\\hat u=\\arg\\min_u (Du-g)^TQ(Du-g),\\]\nwith normal equations\n\\[D^TQD\\,\\hat u=D^TQg.\\]\nThe least_squares_and_weights and minimum_cost_flow notebooks use four pixels so that every sign, residual, and loop can be checked by hand. This is useful because a visually plausible surface can still contain a hidden \\(2\\pi\\) offset or a path-dependent error."
-  },
-  {
-    "objectID": "blog/phase-unwrapping-from-the-ground-up/index.html#reliability-is-part-of-the-solution",
-    "href": "blog/phase-unwrapping-from-the-ground-up/index.html#reliability-is-part-of-the-solution",
-    "title": "Phase Unwrapping from the Ground Up: Residues, Reliability, and Network Consistency",
-    "section": "Reliability is part of the solution",
-    "text": "Reliability is part of the solution\nParvaneh also demonstrates why edge ordering matters. A simple pixel reliability score is\n\\[S_p=\\sum_{q\\in N(p)}\\left|W(w_q-w_p)\\right|,\\qquad R_p=\\frac{1}{1+S_p}.\\]\nSmooth neighborhoods have larger reliability, so a quality-guided method expands from trustworthy pixels first. The reliability_sorting notebook then shows a four-pixel example where two paths imply incompatible integer choices. The lesson is practical: phase unwrapping is not only “adding multiples of \\(2\\pi\\)”; it is deciding which observations deserve influence and how contradictions should be paid for.\nThe companion notebooks cover branch cuts, graph cuts, robust \\(L_p\\) fitting, multigrid correction, space-time priors, and three-dimensional cycle flows. Together they connect the geometry of wrapped angles to reproducible numerical experiments."
+    "objectID": "about.html#research-philosophy-availability",
+    "href": "about.html#research-philosophy-availability",
+    "title": "About Me",
+    "section": "Research Philosophy & Availability",
+    "text": "Research Philosophy & Availability\n\n“The best way to understand Earth’s dynamic processes is to observe them from space, process them with transparent code, and interpret them with physical rigor.”\n\n📍 Based in: Berlin / Potsdam, Germany (open to relocation and international collaborations)\n💼 Open to: Research scientist, R&D, and senior geospatial data science / Earth observation engineering roles across academia and industry.\n📧 Reach out: mohseniaref@uni-potsdam.de"
   },
   {
     "objectID": "blog/introducing-navasar/index.html",
@@ -259,46 +112,60 @@
     "text": "Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nMapping the 2026 Mw 7.0 Nagqu, Tibet Earthquake with NISAR L-Band: InSAR, Complex Phase Gradients, Multi-Aperture MAI, and Offsets\n\n\n\nNISAR\n\nInSAR\n\nMAI\n\nEarthquake\n\nPhase Gradient\n\nOpen Data\n\n\n\n\nCombining wrapped/unwrapped L-band InSAR, unwrapping-free complex phase gradients, K=4 circular-MLE MAI, and subpixel azimuth offsets on a mixed-CRID (P05023 to P05036) NISAR pair, with open GeoTIFFs on Zenodo.\n\n\n\n\n\n\nDec 28, 2026\n\n7 min\n\n\n\n\n\n\n\n\n\n\n\nFrom Fuzzy Strings to Reliable Geographic Entity Resolution\n\n\n\nPython\n\nData Quality\n\nEntity Resolution\n\nGeospatial\n\n\n\n\nAn example of combining string similarity, uncertainty, language-model review, and geographic proximity.\n\n\n\n\n\n\nSep 23, 2026\n\n2 min\n\n\n\n\n\n\n\n\n\n\n\nPhase Unwrapping from the Ground Up: Residues, Reliability, and Network Consistency\n\n\n\nInSAR\n\nPhase Unwrapping\n\nMathematics\n\nPython\n\n\n\n\nA mathematical and visual introduction to phase unwrapping using Parvaneh notebooks.\n\n\n\n\n\n\nSep 23, 2026\n\n2 min\n\n\n\n\n\n\n\n\n\n\n\nIntroducing NavaSAR: An Open Alpha for Physics-Based SAR Modeling\n\n\n\nSAR\n\nInSAR\n\nPython\n\nOpen Source\n\nRemote Sensing\n\n\n\n\nNavaSAR 0.1.0a1 brings dielectric models, SAR simulation, InSAR closure phase, polarimetry, and soil-moisture retrieval into one tested Python research library.\n\n\n\n\n\n\nSep 11, 2026\n\n2 min\n\n\n\n\nNo matching items\nCitationBibTeX citation:@misc{mohseni_aref,\n  author = {{Mohammad Mohseni Aref}},\n  title = {The {Notebook}},\n  url = {https://mohseniaref.github.io/blog/},\n  langid = {en}\n}\nFor attribution, please cite this work as:\nMohammad Mohseni Aref. n.d. “The Notebook.” Preprint. https://mohseniaref.github.io/blog/."
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About Me",
+    "objectID": "blog/fuzzy-matching-with-geographic-context/index.html",
+    "href": "blog/fuzzy-matching-with-geographic-context/index.html",
+    "title": "From Fuzzy Strings to Reliable Geographic Entity Resolution",
     "section": "",
-    "text": "Mohammad Mohseni Aref\n\n\n\nI am a Ph.D. candidate in Remote Sensing at the Institute of Geosciences, University of Potsdam (Germany), supervised by Prof. Dr. Bodo Bookhagen. My work sits at the intersection of spaceborne radar geodesy, geophysics, and geospatial data science.\nAcross mountainous belts, active fault zones, and coastal aquifers, I design scalable computational pipelines that transform multi-terabyte radar and optical satellite archives into millimeter-precision physical observables—making every modeling assumption, uncertainty estimate, and software component inspectable and reproducible."
+    "text": "Two records can refer to the same place even when spelling, transliteration, punctuation, or administrative naming differs. The challenge is that a high string score is not proof of identity. fuzzy_llm_matcher treats matching as a confidence problem rather than a single similarity calculation."
   },
   {
-    "objectID": "about.html#core-areas-of-practice",
-    "href": "about.html#core-areas-of-practice",
-    "title": "About Me",
-    "section": "Core Areas of Practice",
-    "text": "Core Areas of Practice\n\n \n \n Radar Remote Sensing\n InSAR & SAR Signal Physics\n \n Multi-temporal InSAR time-series processing (Sentinel-1, NISAR L-band, ALOS-2)\n Covariance phase linking, closure-phase analysis, and K = 4 circular-MLE MAI\n Tropospheric and ionospheric delay modeling (ERA5/ARCO-ERA5, MERRA-2)\n Physics-based dielectric and polarimetric SAR simulation (NavaSAR)\n \n \n \n\n \n \n Geospatial Data Science\n Scalable Pipelines & QA\n \n Reproducible data cubes and workflows with NumPy, pandas, GeoPandas, xarray, and Dask\n Spatial clustering and machine learning for deformation regime classification\n Deterministic + spatial + LLM entity resolution (fuzzy_llm_matcher)\n SLURM HPC and GPU-accelerated processing pipelines\n \n \n \n\n \n \n Earth System Applications\n Hazards & Hydrogeodesy\n \n Landslide kinematics: Slow-moving bedrock landslides and hydrological forcing in the Andes\n Earthquake geodesy: Multi-observable coseismic slip and fault inversion\n Coastal subsidence: Integrating InSAR, GRACE, and groundwater modeling\n Scientific cartography: Publication-grade GMT 6 & PyGMT automation (GMT-Farsi)"
+    "objectID": "blog/fuzzy-matching-with-geographic-context/index.html#a-small-example",
+    "href": "blog/fuzzy-matching-with-geographic-context/index.html#a-small-example",
+    "title": "From Fuzzy Strings to Reliable Geographic Entity Resolution",
+    "section": "A small example",
+    "text": "A small example\nSuppose a reference table contains Berlin Hauptbahnhof, while an incoming table contains Berlin Hbf. A token-based fuzzy score may identify the right candidate. But for two records named Springfield, the best text match can still be wrong if the coordinates are thousands of kilometres apart.\nThe matcher therefore combines several signals:\n\\[S_{\\mathrm{text}}=\\operatorname{WRatio}(x,y),\\]\nand, when coordinates are available, a distance score that declines to zero at a chosen maximum distance \\(d_{\\max}\\):\n\\[S_{\\mathrm{geo}}=100\\max\\left(0,1-\\frac{d(x,y)}{d_{\\max}}\\right).\\]\nThe final decision is supported by the score margin to the second-best candidate, reliability rules, and—only for ambiguous cases—an optional LLM review. This separation is important: the language model can explain an uncertain pair, but deterministic scores and coordinates keep the bulk workflow inspectable."
   },
   {
-    "objectID": "about.html#academic-professional-trajectory",
-    "href": "about.html#academic-professional-trajectory",
-    "title": "About Me",
-    "section": "Academic & Professional Trajectory",
-    "text": "Academic & Professional Trajectory\n\nEducation\n\nPh.D. Candidate in Remote Sensing — Institute of Geosciences, University of Potsdam, Germany (2020–2026)\nDissertation: Landslide Dynamics and Tropospheric Delay Mitigation in the Southern Central Andes (Supervisor: Prof. Dr. Bodo Bookhagen)\nM.Sc. in Water Resources Engineering — Azad University, Shiraz, Iran (2011)\nB.Sc. in Water Engineering — Shahid Bahonar University of Kerman, Iran (2007)\n\n\n\nProfessional Experience\n\nData Science Analytics (Working Student) — Statista Strategy, Berlin, Germany (Apr 2025 – Aug 2025)\nBuilt automated Python data-quality control, fuzzy/geospatial entity matching, schema validation, and reproducible CLI analytics pipelines.\nDoctoral Researcher & Student Research Assistant — University of Potsdam, Germany (2020–2026)\nMulti-temporal InSAR, HPC SAR processing workflows, tropospheric correction benchmarking, and multi-sensor geodetic integration.\nScientific Researcher — EFTAS Remote Sensing Technology, Münster, Germany (2020)\nApplied radar interferometry and operational deformation monitoring.\nVisiting Researcher — University of Potsdam, Germany (2018–2019)\nGeospatial Research Assistant — Istanbul Technical University (ITU), Turkey (2015–2018)\nGeodetic deformation monitoring, GNSS/levelling geoid determination, and InSAR fault-zone studies."
+    "objectID": "blog/fuzzy-matching-with-geographic-context/index.html#why-the-reliability-layer-matters",
+    "href": "blog/fuzzy-matching-with-geographic-context/index.html#why-the-reliability-layer-matters",
+    "title": "From Fuzzy Strings to Reliable Geographic Entity Resolution",
+    "section": "Why the reliability layer matters",
+    "text": "Why the reliability layer matters\nFor each left-hand record, the package returns the best candidates, fuzzy_score, the margin to the next candidate, geographic proximity, and a label such as high, medium_review, low, or reject. A match with score 96 and a large margin is different from a score 96 where three alternatives score 95.5.\nThe notebooks include synthetic benchmarks, company-name matching, multilingual place names, OpenStreetMap/Wikidata examples, and Iran administrative divisions. They also produce maps and reports so that accepted matches can be audited spatially instead of being trusted as an opaque join."
   },
   {
-    "objectID": "about.html#specialized-international-training",
-    "href": "about.html#specialized-international-training",
-    "title": "About Me",
-    "section": "Specialized International Training",
-    "text": "Specialized International Training\n\nGNSS Data Processing and Analysis — EarthScope Consortium (2024)\nComputer Vision for Earth Observation — IEEE GRSS Image Analysis and Data Fusion (IADF) (2022)\nGNSS Interferometric Reflectometry (GNSS-IR) — UNAVCO (2021)\nMachine Learning with AMD GPUs / ROCm — High-Performance Computing Center Stuttgart (HLRS) (2021)\nTechniques to Study Surface Deformation — RWTH Aachen University (2020)\nHPC for Computational Seismology — High-Performance Computing Center Stuttgart (HLRS) (2020)\nAdvanced Workshop on Earthquake Fault Mechanics — Abdus Salam ICTP, Trieste, Italy (2019)\nEarth Surface Dynamics Summer School — University of Potsdam (2018)"
+    "objectID": "blog/fuzzy-matching-with-geographic-context/index.html#a-useful-application",
+    "href": "blog/fuzzy-matching-with-geographic-context/index.html#a-useful-application",
+    "title": "From Fuzzy Strings to Reliable Geographic Entity Resolution",
+    "section": "A useful application",
+    "text": "A useful application\nHistorical gazetteers often contain inconsistent names across years: abbreviations, Persian/Latin transliterations, renamed districts, and changed administrative boundaries. A practical workflow is to generate a small candidate set with fuzzy text matching, block candidates spatially, use distance and score margins to assign reliability, and send only the ambiguous remainder for review. This makes the expensive part proportional to uncertainty rather than to the size of the whole table.\nThe broader principle is simple: similarity proposes; evidence decides."
   },
   {
-    "objectID": "about.html#technical-stack-languages",
-    "href": "about.html#technical-stack-languages",
-    "title": "About Me",
-    "section": "Technical Stack & Languages",
-    "text": "Technical Stack & Languages\n\n\n\n\n\n\n\nDomain\nTools & Ecosystem\n\n\n\n\nSAR & InSAR Toolchains\nISCE2, ISCE3, MintPy, MiaplPy, Dolphin, StaMPS, GMTSAR, SNAP, SARscape, PyAPS, TRAIN\n\n\nProgramming\nPython (expert), Bash, MATLAB, R, C/C++, IDL\n\n\nScientific Python & ML\nNumPy, SciPy, pandas, GeoPandas, xarray, rioxarray, Dask, scikit-learn, PyTorch, pytest\n\n\nGeodesy & Geophysics\nGAMIT/GLOBK, GNSS-IR (gnssrefl), Pyrocko, Kite, Grond, ObsPy\n\n\nGIS & Cartography\nGMT 6, PyGMT, QGIS, ArcGIS Pro, GDAL/OGR, LAStools, MicMac, Ames Stereo Pipeline, PostGIS\n\n\nLanguages\nPersian (Native) · English (Professional, C1) · Arabic (Intermediate, B1) · German (Elementary, A2)"
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "I am always glad to connect regarding radar remote sensing (InSAR/MAI), geospatial data science, open-source scientific software, or academic and industry R&D roles."
   },
   {
-    "objectID": "about.html#research-philosophy-availability",
-    "href": "about.html#research-philosophy-availability",
-    "title": "About Me",
-    "section": "Research Philosophy & Availability",
-    "text": "Research Philosophy & Availability\n\n“The best way to understand Earth’s dynamic processes is to observe them from space, process them with transparent code, and interpret them with physical rigor.”\n\n📍 Based in: Berlin / Potsdam, Germany (open to relocation and international collaborations)\n💼 Open to: Research scientist, R&D, and senior geospatial data science / Earth observation engineering roles across academia and industry.\n📧 Reach out: mohseniaref@uni-potsdam.de"
+    "objectID": "contact.html#direct-contact-affiliation",
+    "href": "contact.html#direct-contact-affiliation",
+    "title": "Contact",
+    "section": "Direct Contact & Affiliation",
+    "text": "Direct Contact & Affiliation\n\n \n \n Email & Location\n Electronic Mail\n \n Academic: mohseniaref@uni-potsdam.de\n Open-Source & General: mohseni.aref@gmail.com\n \n \n 📍 Current Base: Berlin / Potsdam, Germany\n ⏱️ Typical Response: Within 1–2 business days\n \n \n \n\n \n \n Institutional Address\n University of Potsdam\n \n Mohammad Mohseni Aref\n Institute of Geosciences\n University of Potsdam\n Karl-Liebknecht-Str. 24–25\n 14476 Potsdam, Germany"
+  },
+  {
+    "objectID": "contact.html#academic-developer-profiles",
+    "href": "contact.html#academic-developer-profiles",
+    "title": "Contact",
+    "section": "Academic & Developer Profiles",
+    "text": "Academic & Developer Profiles\n\n 💻 GitHub (@mohseniaref)\n 🎓 Google Scholar\n 🆔 ORCID (0000-0003-3735-178X)\n 🔗 LinkedIn\n 🦋 Bluesky\n 𝕏 X / Twitter"
+  },
+  {
+    "objectID": "contact.html#collaboration-consulting-themes",
+    "href": "contact.html#collaboration-consulting-themes",
+    "title": "Contact",
+    "section": "Collaboration & Consulting Themes",
+    "text": "Collaboration & Consulting Themes\n\n \n \n Scientific Collaboration\n Joint Research & Open Science\n \n Sentinel-1, NISAR L-band, and ALOS-2 deformation studies (landslides, earthquakes, subsidence)\n Tropospheric & ionospheric error mitigation in complex topography\n Open-source contributions around NavaSAR, Parvaneh, Tanin, and GMT-Farsi\n \n \n \n\n \n \n R&D & Advisory\n Roles & Technical Consulting\n \n Automated InSAR time-series and HPC/cloud SAR pipeline architecture\n Geospatial data engineering, validation, and ML/entity-resolution workflows\n Technical workshops on SAR interferometry, PyGMT/GMT 6, and scientific Python"
   },
   {
     "objectID": "cv.html",
@@ -357,6 +224,41 @@
     "text": "Languages\n\nPersian: Native · English: Professional proficiency (C1) · Arabic: Intermediate (B1) · German: Elementary (A2)"
   },
   {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "My research advances quantitative spaceborne radar geodesy to measure how Earth’s crust and hillslopes deform across timescales from seconds (coseismic rupture) to decades (slow bedrock landslides and aquifer compaction). A central theme of my work is separating genuine geophysical signal from propagation and estimator artifacts—whether stratified tropospheric delays in 4-km Andean relief, \\(2\\pi\\) phase-unwrapping ambiguities near fault ruptures, or closure-phase biases from soil-moisture transients."
+  },
+  {
+    "objectID": "research.html#research-vision",
+    "href": "research.html#research-vision",
+    "title": "Research",
+    "section": "",
+    "text": "My research advances quantitative spaceborne radar geodesy to measure how Earth’s crust and hillslopes deform across timescales from seconds (coseismic rupture) to decades (slow bedrock landslides and aquifer compaction). A central theme of my work is separating genuine geophysical signal from propagation and estimator artifacts—whether stratified tropospheric delays in 4-km Andean relief, \\(2\\pi\\) phase-unwrapping ambiguities near fault ruptures, or closure-phase biases from soil-moisture transients."
+  },
+  {
+    "objectID": "research.html#core-research-themes",
+    "href": "research.html#core-research-themes",
+    "title": "Research",
+    "section": "Core Research Themes",
+    "text": "Core Research Themes\n\n \n \n Ph.D. Dissertation · University of Potsdam\n 1. Slow-Moving Landslide Dynamics in the Central Andes\n Investigating deep-seated and slow-moving bedrock landslides across northwestern Argentina (2014–2026) using multi-temporal Sentinel-1 and ALOS-2 InSAR stacks.\n \n Covariance-aware phase linking (MiaplPy / MintPy) to boost coherent pixel density on steep, arid-to-semi-arid Andean hillslopes.\n 2D/3D velocity decomposition and spatial clustering to classify active kinematic domains.\n Linking seasonal acceleration pulses to precipitation, snowmelt, and hydrometeorological forcing.\n \n \n \n\n \n \n Atmospheric Mitigation · FRINGE 2026 & EGU\n 2. Tropospheric Delay Correction in High-Relief Terrain\n Topography-correlated tropospheric delays often mimic or mask millimeter-per-year hillslope creep in deep valleys and mountain fronts.\n \n Systematic evaluation of empirical phase-elevation models versus physics-based 3D ray-tracing and global weather reanalyses (ERA5, MERRA-2).\n Engineering credential-free cloud weather-model access (Google Research ARCO-ERA5 Zarr backend for PyAPS) to eliminate CDS queue bottlenecks.\n Quantifying uncertainty reduction across diverse hydroclimatic regimes.\n \n \n \n\n \n \n NISAR L-Band & Sentinel-1\n 3. Multi-Observable Earthquake Geodesy\n Resolving full 3D fault kinematics when conventional LOS InSAR suffers from near-fault decorrelation or north–south strike-slip blindness.\n \n 2026 Mw 7.0 Nagqu, Tibet (NISAR L-Band): Integrated wrapped/unwrapped InSAR, unwrapping-free complex phase gradients, K = 4 circular-MLE Multiple Aperture Interferometry (MAI), and subpixel offsets—cutting far-field azimuth noise by 16.3% and cross-validating against NASA/JPL GUNW & GOFF (Zenodo DOI).\n 2022 Zagros Sequence, Iran: Multi-sensor InSAR + seismological fault inversion in the southeastern Fars arc (published in Seismica, 2023).\n \n \n \n\n \n \n Hydrogeodesy · IAG ICCC 2025\n 4. Aquifer Depletion & Coastal Land Subsidence\n Quantifying irreversible aquifer-system compaction and coastal hazard exposure by coupling spaceborne geodesy with hydrogeological modeling.\n \n Multi-year Sentinel-1 InSAR subsidence time-series across the Minab Coastal Plain (southern Iran).\n Joint analysis with GRACE gravimetric storage anomalies and inverse aquifer mechanics to constrain skeletal storage parameters."
+  },
+  {
+    "objectID": "research.html#methodological-computational-infrastructure",
+    "href": "research.html#methodological-computational-infrastructure",
+    "title": "Research",
+    "section": "Methodological & Computational Infrastructure",
+    "text": "Methodological & Computational Infrastructure\n\nSAR Physics & Closure Phase: Developing open analytical and numerical models in NavaSAR to forward-simulate dielectric mixtures, speckle statistics, polarimetric covariance, and soil-moisture-induced closure-phase triplets.\nOptimization & Phase Unwrapping: Benchmarking local residue/branch-cut methods against global minimum-cost flow, graph-cut, robust \\(L_p\\), and 3D space-time unwrapping formulations in Parvaneh.\nGeodetic Spectral Analysis: xarray-native spectral and harmonic characterization of geodetic displacement time series in Tanin.\nHPC & GPU Acceleration: SLURM job-array pipelines and GPU ZNCC/Doppler-aware SLC coregistration capable of aligning mixed-CRID L-band RSLC pairs to &lt; 0.06 px held-out NMAD in seconds."
+  },
+  {
+    "objectID": "research.html#institutional-collaborations",
+    "href": "research.html#institutional-collaborations",
+    "title": "Research",
+    "section": "Institutional Collaborations",
+    "text": "Institutional Collaborations\n\nUniversity of Potsdam, Institute of Geosciences (Germany) — Earth surface dynamics, geomorphology, and radar remote sensing (Prof. Dr. Bodo Bookhagen, Prof. Dr. Manfred R. Strecker)\nGFZ Helmholtz Centre for Geosciences (Potsdam, Germany) — Earthquake seismology and tectonic geodesy\nEFTAS Remote Sensing Technology (Münster, Germany) — Operational SAR deformation monitoring\nIstanbul Technical University (ITU) (Turkey) — Astrogeodetic/GNSS geoid modeling and tectonic InSAR\n\nExplore Open-Source Software & Tools → View Publications & Datasets →"
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Mohammad Mohseni Aref",
@@ -397,5 +299,103 @@
     "title": "Mohammad Mohseni Aref",
     "section": "Selected Publications & Open Data",
     "text": "Selected Publications & Open Data\n\n \n \n Open Dataset · Zenodo\n 2026\n \n Four-Product NISAR L-Band Coseismic Geodetic Suite for the 22 October 2026 Mw 7.0 Nagqu, Tibet Earthquake (InSAR, Complex Phase Gradients, K=4 Circular-MLE MAI, and Offsets)\n M. Mohseni Aref\n DOI: 10.5281/zenodo.25703972\n \n \n \n ESA FRINGE\n 2026\n \n Evaluation of Tropospheric Delay Correction Methods for InSAR Time-Series Analysis in the Southern Central Andes\n M. Mohseni Aref and B. Bookhagen · ESA FRINGE 2026, Kraków, Poland\n \n \n \n Peer-Reviewed Journal · Seismica\n 2023\n \n The July–December 2022 earthquake sequence in the southeastern Fars arc of Zagros mountains, Iran\n M. Metz, B. Maleki Asayesh, M. Mohseni Aref, et al. · Seismica, 2(2)\n DOI: 10.26443/seismica.v2i2.953\n \n\nView complete publication list →"
+  },
+  {
+    "objectID": "blog/nisar-nagqu-m70-earthquake-4product-suite/index.html",
+    "href": "blog/nisar-nagqu-m70-earthquake-4product-suite/index.html",
+    "title": "Mapping the 2026 Mw 7.0 Nagqu, Tibet Earthquake with NISAR L-Band: InSAR, Complex Phase Gradients, Multi-Aperture MAI, and Offsets",
+    "section": "",
+    "text": "On 22 October 2026, a shallow Mw 7.0 oblique normal-faulting earthquake struck northeastern Nagqu, Tibet (USGS us6000u43g, 32.3805°N, 93.7900°E, depth 18 km, fault strike 192°, rake −118.7°, peak slip 5.53 m). Because the fault strikes nearly parallel to NISAR’s descending flight track (196.4°, only 4.4° apart), conventional LOS InSAR primarily captures the dominant normal dip-slip component while remaining nearly blind (&lt; 5% sensitivity) to fault-parallel strike-slip motion—whereas MAI directly captures ~99.7% (\\(\\cos 4.4^\\circ\\)) of the horizontal strike-slip component.\nFrom this single 12-day pair, we generated four complementary coseismic products:"
+  },
+  {
+    "objectID": "blog/nisar-nagqu-m70-earthquake-4product-suite/index.html#why-four-complementary-sar-products",
+    "href": "blog/nisar-nagqu-m70-earthquake-4product-suite/index.html#why-four-complementary-sar-products",
+    "title": "Mapping the 2026 Mw 7.0 Nagqu, Tibet Earthquake with NISAR L-Band: InSAR, Complex Phase Gradients, Multi-Aperture MAI, and Offsets",
+    "section": "Why four complementary SAR products?",
+    "text": "Why four complementary SAR products?\nConventional line-of-sight (LOS) InSAR provides high precision across the far field, yet near-field decorrelation, steep displacement gradients, and near-insensitivity to north–south fault slip often leave key rupture features obscured. Pairing four complementary observables resolves all three blind spots:\n\nWrapped & Unwrapped L-Band InSAR (Panels a–b): NISAR’s 24.4 cm L-band wavelength (12.2 cm/fringe) preserves crisp butterfly fringes right up to the high-strain fault core, capturing the ±0.8 m ionosphere-corrected LOS step across the rupture.\nUnwrapping-Free Complex Phase Gradients (Panels c–d): Following Sandwell & Price (1998) and Xu et al. (2020, Science), we differentiate the Gaussian-smoothed real and imaginary components \\((R_f, I_f)\\) of the wrapped complex interferogram directly via the chain rule:\n\n\\[g_x = \\frac{R_f I_x - I_f R_x}{R_f^2 + I_f^2}, \\qquad g_y = \\frac{R_f I_y - I_f R_y}{R_f^2 + I_f^2}\\]\nBecause this operates purely on wrapped complex numbers, it is completely immune to \\(2\\pi\\) unwrapping errors. High-pass background removal (detrend = 3.5 km, sigma = 100 m, 40 m posting) acts as a spatial strain filter that illuminates not only the main NNE-striking rupture trace in Panel (c), but also a razor-sharp ENE/E–W conjugate surface fracture south of the epicenter in Panel (d) that is barely visible in unwrapped LOS alone. - Multi-Sub-Aperture \\(K=4\\) Circular-MLE MAI (Panel e): Splitting NISAR’s 1273.6 Hz common azimuth bandwidth into \\(K=4\\) overlapping sub-apertures and solving in the complex circular domain cuts far-field azimuth noise by 16.3% relative to conventional \\(K=2\\) common-band MAI (11.09 → 9.28 cm raw MAD; 2.80 cm at 0.8 km posting) while preserving the sharp 0.91 m near-field fault step. - Subpixel Azimuth Offsets (Panel f): Independent pixel tracking (NASA/JPL Validated GUNW alongTrackOffset and GPU ZNCC offsets) provides an unwrapping-free cross-check confirming the exact same red-north / blue-south along-track slip lobes."
+  },
+  {
+    "objectID": "blog/nisar-nagqu-m70-earthquake-4product-suite/index.html#cross-validation-against-nasajpl-validated-gunw-usgs-finite-fault-model",
+    "href": "blog/nisar-nagqu-m70-earthquake-4product-suite/index.html#cross-validation-against-nasajpl-validated-gunw-usgs-finite-fault-model",
+    "title": "Mapping the 2026 Mw 7.0 Nagqu, Tibet Earthquake with NISAR L-Band: InSAR, Complex Phase Gradients, Multi-Aperture MAI, and Offsets",
+    "section": "Cross-validation against NASA/JPL Validated GUNW & USGS Finite-Fault Model",
+    "text": "Cross-validation against NASA/JPL Validated GUNW & USGS Finite-Fault Model\nTo verify both sign and scale independently, we compared the K=2 and K=4 MAI maps directly against NASA/JPL’s official Validated P05036 GUNW alongTrackOffset and the USGS finite-fault surface deformation model projected into NISAR’s descending flight azimuth (196.4°).\n\n\n\nComparison of K=2 Common-Band MAI, K=4 Circular-MLE MAI, NASA/JPL Validated GUNW alongTrackOffset, GUNW LOS, USGS Finite-Fault Model, and 12-day MAI coherence.\n\n\n\n\n\nAcross-fault swath profile A-A’ and near-field hexbin validation of K=4 Circular-MLE MAI versus NASA/JPL Validated GUNW alongTrackOffset.\n\n\n\n\n\n\n\n\n\n\n\nProduct / Estimator (T091D/F072, Clean Interior)\nFar-Field MAD (lat &gt; 32.65°N)\nNear-Field p99 − p01\nCorr. vs. NASA GUNW Az\n\n\n\n\nK=2 Common-Band MAI (142 m)\n11.09 cm\n1.04 m\n—\n\n\nK=4 Circular-MLE MAI (142 m raw)\n9.28 cm (−16.3%)\n0.910 m\n0.500 (unsmoothed)\n\n\nK=4 Circular-MLE MAI (0.8 km matched)\n2.80 cm\n0.596 m\n+0.868 (RMSE = 12.7 cm)\n\n\nNASA/JPL Official Validated GUNW alongTrackOffset\n3.17 cm\n0.591 m\n1.000 (benchmark)\n\n\nGPU ZNCC Azimuth Offset\n8.72 cm\n0.365 m\n—\n\n\nUSGS Finite-Fault Model (projected to azimuth)\n—\n0.545 m\n+0.548 (+0.496 vs K=4)\n\n\n\nAt matched 0.8 km spatial resolution, \\(K=4\\) circular-MLE MAI is slightly quieter than NASA/JPL’s official pixel-tracking offset (2.80 cm vs. 3.17 cm far-field MAD) and agrees with it to 0.8% in peak-to-peak near-field rupture amplitude (0.596 m vs. 0.591 m) with r = +0.868."
+  },
+  {
+    "objectID": "blog/nisar-nagqu-m70-earthquake-4product-suite/index.html#comparison-with-high-resolution-nasajpl-goff-layers-13",
+    "href": "blog/nisar-nagqu-m70-earthquake-4product-suite/index.html#comparison-with-high-resolution-nasajpl-goff-layers-13",
+    "title": "Mapping the 2026 Mw 7.0 Nagqu, Tibet Earthquake with NISAR L-Band: InSAR, Complex Phase Gradients, Multi-Aperture MAI, and Offsets",
+    "section": "Comparison with High-Resolution NASA/JPL GOFF (Layers 1–3)",
+    "text": "Comparison with High-Resolution NASA/JPL GOFF (Layers 1–3)\nBecause the pixelOffsets layer inside GUNW is computed with coarse windows to aid coregistration, we also benchmarked \\(K=4\\) circular-MLE MAI directly against NASA/JPL’s dedicated high-resolution Validated P05036 Geocoded Offsets (GOFF) product (80 m posting) across all three multi-window layers (layer1: 32×32, layer2: 64×32, layer3: 128×64).\n\n\n\nDirect comparison of K=4 Circular-MLE MAI against NASA/JPL Validated GOFF Layers 1-3, across-fault swath profile, and near-field scatter.\n\n\n\n\n\n\n\n\n\n\n\n\n\nProduct / Layer\nWindow / Posting\nFar-Field MAD\nBlunders (\\|d\\| ≥ 1.5 m)\nNear-Field p99 − p01\nCorr. vs K=4 MAI (0.5 km)\n\n\n\n\nK=4 Circular-MLE MAI (raw / 0.5 km)\n~142 m / 0.5 km\n9.28 cm / 3.52 cm\n0.00%\n0.910 m\n1.000\n\n\nNASA GOFF Layer 1\n32 × 32 px (80 m)\n9.36 cm\n5.51%\n1.131 m\n+0.581 (RMSE 20.7 cm)\n\n\nNASA GOFF Layer 2\n64 × 32 px (80 m)\n7.55 cm\n1.33%\n0.965 m\n+0.681 (RMSE 17.5 cm)\n\n\nNASA GOFF Layer 3\n128 × 64 px (80 m)\n6.26 cm\n0.03%\n0.829 m\n+0.829 (RMSE 14.6 cm)\n\n\n\nGOFF Layer 3 (128×64) and \\(K=4\\) MAI complement each other well: GOFF fills in completely decorrelated near-fault zones, while phase-based MAI avoids the ~5.5% gross correlation blunders seen in GOFF Layer 1 on steep Tibetan ridges and delivers lower far-field noise at matched 0.5 km resolution (3.52 cm vs. 6.26 cm MAD)."
+  },
+  {
+    "objectID": "blog/nisar-nagqu-m70-earthquake-4product-suite/index.html#practical-nisar-lessons-mixed-crid-ionosphere-and-truncated-frame-edges",
+    "href": "blog/nisar-nagqu-m70-earthquake-4product-suite/index.html#practical-nisar-lessons-mixed-crid-ionosphere-and-truncated-frame-edges",
+    "title": "Mapping the 2026 Mw 7.0 Nagqu, Tibet Earthquake with NISAR L-Band: InSAR, Complex Phase Gradients, Multi-Aperture MAI, and Offsets",
+    "section": "Practical NISAR lessons: Mixed CRID, ionosphere, and truncated frame edges",
+    "text": "Practical NISAR lessons: Mixed CRID, ionosphere, and truncated frame edges\nThree engineering details proved essential for clean L-band results on this pair:\n\nMixed-CRID (P05023 → P05036) Range/Azimuth Coregistration: The pre-earthquake RSLC (2026-10-18, Provisional P05023) and post-earthquake RSLC (2026-10-30, Validated P05036) had a large geometric shift (rshift = −71.30 px, ashift = −94.25 px plus affine stretch). Multiscale GPU ZNCC matching solved the 2D affine alignment across 330/480 forward–backward consistent far-field chips in 1.05 s on a Tesla V100 to 0.0307 px range / 0.0571 px azimuth held-out NMAD, followed by Doppler-aware 8-tap resampling (fdd1 = −554.2 Hz, 5.69 s). Frequency-A azimuth spectra retained 99.8% common bandwidth (1273.6 Hz), and because MAI is formed strictly within Frequency A, it is unaffected by the P05023 ↔︎ P05036 Frequency-B phase offset.\nIonospheric Correction Policy: Unwrapped InSAR LOS (Panel b) is ionosphere-corrected using NASA’s GUNW ionospherePhaseScreen. For along-track MAI (Panel e), mid-latitude Tibet (32.4°N) was ionospherically quiet (9.28 cm raw MAD), whereas differentiating the mixed-CRID GUNW ionospherePhaseScreen introduced 61.3 cm RMS derivative noise (attributable to the mixed-CRID Frequency-B offset and near-field unwrapping breaks). Rather than degrading a quiet scene, the clean K=4 MAI is kept as the primary product while the experimental iono-differentiated grid is archived separately in the dataset for transparency.\nTruncated POST Frame-Edge Guardrail: POST 2026-10-30 terminated 4 s earlier than PRE 2026-10-18 (123237 vs 123241), producing an ~8 km partial-aperture azimuth ramp along the southern border (−1.75 m in MAI and −1.91 m in NASA/JPL’s official Validated GUNW alongTrackOffset). Masking 8–10 km from truncated frame borders is essential when interpreting L-band azimuth products."
+  },
+  {
+    "objectID": "blog/nisar-nagqu-m70-earthquake-4product-suite/index.html#open-data-zenodo",
+    "href": "blog/nisar-nagqu-m70-earthquake-4product-suite/index.html#open-data-zenodo",
+    "title": "Mapping the 2026 Mw 7.0 Nagqu, Tibet Earthquake with NISAR L-Band: InSAR, Complex Phase Gradients, Multi-Aperture MAI, and Offsets",
+    "section": "Open Data (Zenodo)",
+    "text": "Open Data (Zenodo)\nAll GIS-ready GeoTIFFs (EPSG:4326 and 40 m EPSG:32646), unified HDF5 cubes, validation metrics, and 300-DPI GMT 6 figures are archived as an open CC-BY-4.0 dataset on Zenodo: https://zenodo.org/records/25703972 (DOI: 10.5281/zenodo.25703972).\n(NISAR L1 RSLC and L2 GUNW data courtesy of NASA/ISRO/ASF DAAC.)"
+  },
+  {
+    "objectID": "blog/phase-unwrapping-from-the-ground-up/index.html",
+    "href": "blog/phase-unwrapping-from-the-ground-up/index.html",
+    "title": "Phase Unwrapping from the Ground Up: Residues, Reliability, and Network Consistency",
+    "section": "",
+    "text": "An interferometric phase is an angle, so an instrument reports only its value modulo one turn. If the underlying phase is \\(\\phi\\), the measured wrapped phase is\n\\[w = \\operatorname{wrap}(\\phi) \\in [-\\pi,\\pi).\\]\nThe unwrapping problem is to recover a continuous phase field by estimating the missing integer \\(n\\) in\n\\[\\phi = w + 2\\pi n.\\]\nThe notebooks in Parvaneh make this idea concrete with small synthetic examples before applying the same reasoning to larger scenes."
+  },
+  {
+    "objectID": "blog/phase-unwrapping-from-the-ground-up/index.html#why-local-decisions-can-disagree",
+    "href": "blog/phase-unwrapping-from-the-ground-up/index.html#why-local-decisions-can-disagree",
+    "title": "Phase Unwrapping from the Ground Up: Residues, Reliability, and Network Consistency",
+    "section": "Why local decisions can disagree",
+    "text": "Why local decisions can disagree\nFor neighboring pixels \\(a\\) and \\(b\\), the shortest wrapped difference is\n\\[g_{ab}=W(w_b-w_a).\\]\nIf every measured difference came from a smooth scalar phase, integrating these differences around a closed cell would return zero. In practice, noise and steep gradients can produce a non-zero residue:\n\\[r = \\frac{g_{\\mathrm{top}}+g_{\\mathrm{right}}-g_{\\mathrm{bottom}}-g_{\\mathrm{left}}}{2\\pi}.\\]\nThe integer \\(r\\) is a useful diagnostic: it says that at least one edge in the loop needs an integer correction. Goldstein branch cuts isolate incompatible regions, while minimum-cost-flow methods distribute integer corrections so that the residue balance is respected."
+  },
+  {
+    "objectID": "blog/phase-unwrapping-from-the-ground-up/index.html#a-global-least-squares-view",
+    "href": "blog/phase-unwrapping-from-the-ground-up/index.html#a-global-least-squares-view",
+    "title": "Phase Unwrapping from the Ground Up: Residues, Reliability, and Network Consistency",
+    "section": "A global least-squares view",
+    "text": "A global least-squares view\nLet \\(D\\) be the edge-to-pixel incidence matrix and let \\(u\\) be the unknown unwrapped phase. A weighted least-squares reconstruction solves\n\\[\\hat u=\\arg\\min_u (Du-g)^TQ(Du-g),\\]\nwith normal equations\n\\[D^TQD\\,\\hat u=D^TQg.\\]\nThe least_squares_and_weights and minimum_cost_flow notebooks use four pixels so that every sign, residual, and loop can be checked by hand. This is useful because a visually plausible surface can still contain a hidden \\(2\\pi\\) offset or a path-dependent error."
+  },
+  {
+    "objectID": "blog/phase-unwrapping-from-the-ground-up/index.html#reliability-is-part-of-the-solution",
+    "href": "blog/phase-unwrapping-from-the-ground-up/index.html#reliability-is-part-of-the-solution",
+    "title": "Phase Unwrapping from the Ground Up: Residues, Reliability, and Network Consistency",
+    "section": "Reliability is part of the solution",
+    "text": "Reliability is part of the solution\nParvaneh also demonstrates why edge ordering matters. A simple pixel reliability score is\n\\[S_p=\\sum_{q\\in N(p)}\\left|W(w_q-w_p)\\right|,\\qquad R_p=\\frac{1}{1+S_p}.\\]\nSmooth neighborhoods have larger reliability, so a quality-guided method expands from trustworthy pixels first. The reliability_sorting notebook then shows a four-pixel example where two paths imply incompatible integer choices. The lesson is practical: phase unwrapping is not only “adding multiples of \\(2\\pi\\)”; it is deciding which observations deserve influence and how contradictions should be paid for.\nThe companion notebooks cover branch cuts, graph cuts, robust \\(L_p\\) fitting, multigrid correction, space-time priors, and three-dimensional cycle flows. Together they connect the geometry of wrapped angles to reproducible numerical experiments."
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications & Open Datasets",
+    "section": "",
+    "text": "🎓 Google Scholar Profile\n 🆔 ORCID: 0000-0003-3735-178X"
+  },
+  {
+    "objectID": "publications.html#peer-reviewed-journal-articles-archival-proceedings",
+    "href": "publications.html#peer-reviewed-journal-articles-archival-proceedings",
+    "title": "Publications & Open Datasets",
+    "section": "Peer-Reviewed Journal Articles & Archival Proceedings",
+    "text": "Peer-Reviewed Journal Articles & Archival Proceedings\n\n \n \n Seismica\n 2023\n \n The July–December 2022 earthquake sequence in the southeastern Fars arc of Zagros mountains, Iran\n M. Metz, B. Maleki Asayesh, M. Mohseni Aref, et al.\n Seismica, vol. 2, no. 2, Oct. 2023\n DOI: 10.26443/seismica.v2i2.953\n \n\n \n \n Geodesy and Geodynamics\n 2020\n \n Determination of Istanbul geoid using GNSS/levelling and valley cross levelling data\n M. Albayrak, M.T. Özlüdemir, M.M. Aref, and K. Halicioglu\n Geodesy and Geodynamics, vol. 11, 2020\n \n\n \n \n Boletim de Ciências Geodésicas\n 2020\n \n The use of the automated digital zenith camera system in Istanbul for the determination of astrogeodetic vertical deflection\n M. Albayrak, K. Halicioğlu, M.T. Özlüdemir, B. Başoğlu, R. Deniz, A.R.B. Tyler, and M.M. Aref\n Boletim de Ciências Geodésicas, vol. 25, no. 4, 2020\n \n\n \n \n ISPRS Archives\n 2015\n \n Automatic Ship Detection in Single-Pol SAR Images Using Texture Feature in Artificial Neural Networks\n E. Khesali, H. Enayati, M. Modiri, and M. Mohseni Aref\n Int. Arch. Photogramm. Remote Sens. Spat. Inf. Sci., vol. XL-1-W5, pp. 395–399, Dec. 2015\n \n\n \n \n ISPRS Archives\n 2015\n \n Multi-Band InSAR Analysis of Subsidence Development Based on the Long-Period Time Series\n F. Çomut, A. Üstün, M. Lazecký, and M. Mohseni Aref\n Int. Arch. Photogramm. Remote Sens. Spat. Inf. Sci., vol. XL-1-W5, pp. 115–121, Dec. 2015"
+  },
+  {
+    "objectID": "publications.html#open-scientific-datasets",
+    "href": "publications.html#open-scientific-datasets",
+    "title": "Publications & Open Datasets",
+    "section": "Open Scientific Datasets",
+    "text": "Open Scientific Datasets\n\n \n \n Zenodo · CC-BY-4.0\n 2026\n \n NISAR L-Band 4-Product Coseismic Geodetic Suite for the 22 October 2026 Mw 7.0 Nagqu, Tibet Earthquake (InSAR, Unwrapping-Free Complex Phase Gradients, K=4 Circular-MLE MAI, and Azimuth Offsets)\n M. Mohseni Aref\n Zenodo Open Repository (GeoTIFFs, HDF5 cubes, and validation benchmarks against NASA/JPL GUNW & GOFF)\n DOI: 10.5281/zenodo.25703972"
+  },
+  {
+    "objectID": "publications.html#conference-contributions-workshop-proceedings-20112026",
+    "href": "publications.html#conference-contributions-workshop-proceedings-20112026",
+    "title": "Publications & Open Datasets",
+    "section": "Conference Contributions & Workshop Proceedings (2011–2026)",
+    "text": "Conference Contributions & Workshop Proceedings (2011–2026)\n\n \n ESA FRINGE2026\n Evaluation of Tropospheric Delay Correction Methods for InSAR Time-Series Analysis in the Southern Central Andes\n M. Mohseni Aref and B. Bookhagen · ESA FRINGE 2026 Workshop, Kraków, Poland\n \n\n \n IAG ICCC2025\n Groundwater depletion and land subsidence in the Minab Coastal Plain: Insights from InSAR time-series and aquifer modelling\n M. Mohseni Aref and H. Kamali · 3rd ICCC Workshop: Geodesy for Climate Research, IAG\n \n\n \n EGU2024\n Impact of Tropospheric Delay Correction on the Quality of Landslide Mapping in the Southern Central Andes, Northwestern Argentina\n M. Mohseni Aref, B. Bookhagen, and M.R. Strecker · EGU General Assembly 2024, Vienna, Austria\n DOI: 10.5194/egusphere-egu24-12522\n \n\n \n EGU2023\n Using InSAR time series to characterize landslide deformation dynamics in the south-central Andes\n M. Mohseni Aref, B. Bookhagen, and M.R. Strecker · EGU General Assembly 2023, Vienna, Austria\n DOI: 10.5194/egusphere-egu23-11528\n \n\n \n EGU2022\n Kinematics Characterization of Slow-Moving Landslide using InSAR Time Series Analysis in the South-Central Andes of NW Argentina\n M. Mohseni Aref, B. Bookhagen, and M.R. Strecker · EGU General Assembly 2022, Vienna, Austria\n DOI: 10.5194/egusphere-egu22-10716\n \n\n \n SAR Interferometry2021\n Interpretation of Mw 6.8 Elazığ Earthquake (24.01.2020) Crisis Management System in terms of Satellite-Borne Radar Interferometry Observations\n F.C. Çomut and M. Mohseni Aref · Advances in the Science and Applications of SAR Interferometry, May–Jun 2021\n \n\n \n EGU2021\n Evolution of Large Bedrock Landslides in the South-Central Andes of NW Argentina\n M. Mohseni Aref, B. Bookhagen, and M.R. Strecker · EGU General Assembly 2021\n DOI: 10.5194/egusphere-egu21-14234\n \n\n \n EGU2020\n Seasonal active landsliding and hillslope activity in the southern Central Andes of NW Argentina\n M. Mohseni Aref, B. Bookhagen, T. Smith, and M.R. Strecker · EGU General Assembly 2020\n DOI: 10.5194/egusphere-egu2020-19679\n \n\n \n EGU2019\n Geodetic Observation and Analysis of Land Deformation in Northwest of Iran\n M. Mohseni Aref and E. Tari · EGU General Assembly Conference Abstracts, vol. 21, 2019\n \n\n \n Symposium2018\n Implementation of satellite SAR interferometry for digitalization of landslide-based disaster-prone areas: A pilot study of Denizli District\n F.C. Çomut and M. Mohseni Aref · 2nd National Landslide Symposium, 2018\n \n\n \n EGU2016\n Interseismic accumulation across the Khoy fault from InSAR measurement\n M. Mohseni Aref, Z. Çakır, and S. Karimzadeh · EGU General Assembly Conference Abstracts, vol. 18, p. 828, 2016\n \n\n \n AGU Fall Meeting2015\n Monitoring of Three Case Studies of Creeping Landslides in Ecuador Using L-band SAR Interferometry (InSAR)\n T. Torres and M. Mohseni Aref · AGU Fall Meeting, San Francisco, CA, 2015\n \n\n \n ESA FRINGE2011\n InSAR time series analysis of land deformation: northwest of Iran\n M. Mohseni Aref and M. Motagh · Advances in the Science and Applications of SAR Interferometry (FRINGE), Frascati (Rome), Italy, Sep. 2011"
   }
 ]
